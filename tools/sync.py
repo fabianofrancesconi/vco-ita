@@ -24,6 +24,32 @@ from vcoloc import (LOC_DIR, SOURCE_DIR, TODO_DIR, ROOT, SOURCE_HEADER, TODO_HEA
                     read_tsv, save_loc_table, write_tsv)
 
 
+
+def steam_time_updated(parent_path):
+    """Steam's update time for the parent version just synced, for
+    tools/parent_update.py. Taken from the Workshop only if Steam's file
+    size matches the local pack + preview (i.e. the local copy is the
+    current one); otherwise the previous value is kept."""
+    previous = None
+    pj = ROOT / "parent.json"
+    if pj.exists():
+        previous = json.loads(pj.read_text(encoding="utf-8")).get("steam_time_updated")
+    try:
+        from parent_update import workshop_details
+        d = workshop_details("3140200173")
+    except Exception as e:
+        print(f"note: could not ask Steam for VCO's update time ({e}); keeping the previous one")
+        return previous
+    local = parent_path.stat().st_size
+    png = parent_path.with_suffix(".png")
+    if png.exists():
+        local += png.stat().st_size
+    if int(d["file_size"]) != local:
+        print("note: the local VCO pack is not the Workshop's current version "
+              "(let Steam update it); keeping the previous update time")
+        return previous
+    return int(d["time_updated"])
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--parent", help="path to the parent mod's pack")
@@ -89,6 +115,7 @@ def main():
         "pack_size": parent_path.stat().st_size,
         "pack_mtime": datetime.datetime.fromtimestamp(parent_path.stat().st_mtime).isoformat(timespec="seconds"),
         "keys": len(parent_keys),
+        "steam_time_updated": steam_time_updated(parent_path),
     }, indent=2) + "\n", encoding="utf-8")
 
     print(f"merged from todo: {merged}")

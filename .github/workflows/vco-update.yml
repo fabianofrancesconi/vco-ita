@@ -1,0 +1,59 @@
+name: VCO update check
+
+# Once a day: has Victory Conditions Overhaul been updated on the Workshop
+# since the translation was last synced (parent.json)? If so, open an issue,
+# which GitHub emails to the repository owner. One open issue at a time.
+
+on:
+  schedule:
+    - cron: "17 7 * * *"   # every day at 07:17 UTC
+  workflow_dispatch: {}      # "Run workflow" button, for a manual check
+
+permissions:
+  contents: read
+  issues: write
+  actions: write             # to keep this schedule from being paused, see last step
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Ask Steam when VCO was last updated
+        id: vco
+        run: |
+          code=0
+          python3 tools/parent_update.py --github-output "$GITHUB_OUTPUT" || code=$?
+          if [ "$code" = 1 ]; then exit 1; fi
+
+      - name: Open an issue if VCO was updated
+        if: steps.vco.outputs.updated == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DATE: ${{ steps.vco.outputs.date }}
+          SYNCED: ${{ steps.vco.outputs.synced }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          gh label create vco-update --color FBCA04 \
+            --description "Victory Conditions Overhaul was updated" --force
+          open=$(gh issue list --label vco-update --state open --json number --jq length)
+          if [ "$open" != "0" ]; then
+            echo "An update issue is already open; not opening another."
+            exit 0
+          fi
+          gh issue create --label vco-update \
+            --title "VCO updated on $DATE: the translation needs a sync" \
+            --body "@$OWNER Victory Conditions Overhaul was updated on the Steam Workshop on **$DATE**. The translation was last synced to the version of **$SYNCED**.
+
+          - Change notes: https://steamcommunity.com/sharedfiles/filedetails/changelog/3140200173
+          - Next steps: let Steam download the update, run \`tools/sync.py\`, translate what lands in \`todo/\`, run \`tools/check.py\` and \`tools/build.py\`, then re-upload from the launcher.
+
+          Close this issue once the new version is published. (Opened automatically by .github/workflows/vco-update.yml.)"
+
+      # GitHub pauses scheduled workflows in a repository with no activity
+      # for 60 days. Re-enabling the workflow through the API resets that.
+      - name: Keep the daily schedule alive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/vco-update.yml/enable"

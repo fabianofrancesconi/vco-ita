@@ -40,7 +40,7 @@ Strings that are not translated yet fall back to VCO's English text.
 | `loc/<table>.tsv` | The translation: one file per VCO `.loc` table (`key`, `text`, `tooltip`). Becomes `text/db/!<table>.loc` in the pack. |
 | `source/<table>.tsv` | The English text each Italian string was translated from. When VCO changes a string, this is how the change is noticed. `?` means "unknown, needs review". |
 | `todo/<table>.tsv` | Strings waiting for translation: `new` ones, and `changed` ones with the old English and old Italian alongside. Fill the `italian` column. |
-| `parent.json` | The VCO pack the translation was last synced against. |
+| `parent.json` | The VCO pack the translation was last synced against, including its Steam update time (`steam_time_updated`). |
 | `tools/` | Python 3 scripts (no dependencies; `zstd` is needed only for `glossary.py build`). |
 
 Text in the TSV files is on one line per string: a newline is written `\n`, a tab `\t`,
@@ -48,6 +48,11 @@ a backslash `\\`. Keep VCO's markup untouched: `[[col:yellow]]…[[/col]]`, `[[i
 `[[url:…]]…[[/url]]`, `{{tr:…}}`, `%n`, `%s`, `%d`.
 
 ## Updating to a new VCO version
+
+A GitHub Actions workflow (`.github/workflows/vco-update.yml`) asks Steam once a day
+when VCO was last updated. If that is later than the version in `parent.json`, it
+opens an issue labelled `vco-update`, and GitHub emails it to the repository owner.
+To check by hand: `python3 tools/parent_update.py`.
 
 ```sh
 # the subscribed workshop copy is used by default; WH3_WORKSHOP / WH3_DATA override the paths
