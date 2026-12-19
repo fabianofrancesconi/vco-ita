@@ -1,4 +1,4 @@
-# Victory Conditions Overhaul — Traduzione in Italiano
+# Victory Conditions Overhaul — Traduzione in Italiano by Franz
 
 Italian translation of [Victory Conditions Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=3140200173)
 (VCO) for Total War: WARHAMMER III, kept in step with the current version of the mod.
@@ -23,7 +23,7 @@ Released under the Apache License 2.0, like VCO itself (see `LICENSE`).
 
 ## Install / Installazione
 
-Subscribe on the Steam Workshop (link coming soon), and enable it in the launcher together with
+Subscribe on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3858772742), and enable it in the launcher together with
 VCO. The pack is named `!vco_ita.pack`, so it loads before the parent mod and
 before the old translation pack (`!victory_conditions_overhaul_ita.pack`).
 You can disable the old one.
