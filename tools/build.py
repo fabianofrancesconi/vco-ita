@@ -18,7 +18,7 @@ from vcoloc import DIST_DIR, LOC_PREFIX, PACK_NAME, ROOT, encode_loc, load_loc_d
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--out", type=Path, default=DIST_DIR / PACK_NAME)
-    ap.add_argument("--copy-to", type=Path, help="also copy the pack into this folder (e.g. the game's data folder)")
+    ap.add_argument("--copy-to", type=Path, help="also copy the pack and its preview image into this folder (e.g. the game's data folder)")
     args = ap.parse_args()
 
     files = {"license.txt": (ROOT / "LICENSE").read_bytes()}
@@ -33,6 +33,10 @@ def main():
     if args.copy_to:
         shutil.copy2(args.out, args.copy_to / args.out.name)
         print(f"copied to {args.copy_to / args.out.name}")
+        preview = ROOT / "workshop" / (args.out.stem + ".png")
+        if preview.exists():
+            shutil.copy2(preview, args.copy_to / preview.name)
+            print(f"copied the preview image to {args.copy_to / preview.name}")
 
 
 if __name__ == "__main__":

@@ -11,9 +11,12 @@ Italian translation of [Victory Conditions Overhaul](https://steamcommunity.com/
   ([workshop 3586561916](https://steamcommunity.com/sharedfiles/filedetails/?id=3586561916), up to VCO 6.7.1).
   This project starts from that work: almost all of the existing text is theirs,
   and its terminology is the reference for everything added since.
+  The Workshop preview image (`workshop/!vco_ita.png`) is also bonzo's.
+- **franz**: update to the current VCO (December 2026): new texts, the Trophy Vault,
+  and revision of the strings VCO changed after 6.7.1.
 - **OhMan** and **Wolfy**: Victory Conditions Overhaul itself.
-- Names of lords, factions, regions, units and items follow Creative Assembly's
-  official Italian localisation of the game.
+- Where bonzo had no established term, Creative Assembly's official Italian
+  localisation of the game is followed.
 
 Released under the Apache License 2.0, like VCO itself (see `LICENSE`).
 
