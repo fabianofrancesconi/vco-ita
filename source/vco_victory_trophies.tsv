@@ -1,0 +1,382 @@
+key	english
+uied_component_texts_localised_string_vco_trophy_ui_panel_title	Trophy Vault
+uied_component_texts_localised_string_vco_trophy_ui_placeholder_title	Trophy Vault
+uied_component_texts_localised_string_vco_trophy_ui_placeholder_text	Welcome to the Trophy Vault. Here you can inspect the trophies you have earned by achieving Ultimate Victory with each Legendary Lord.\n\nClick a locked trophy to see which Legendary Lord it belongs to, or click an unlocked one to explore its lore.\n\nBeta Alert: Trophies for factions without an Ultimate Victory will instead unlock upon completing three routes or a Long Victory.
+uied_component_texts_localised_string_vco_trophy_toast_header	TROPHY UNLOCKED
+uied_component_texts_localised_string_vco_trophy_race_bst	Beastmen
+uied_component_texts_localised_string_vco_trophy_race_brt	Bretonnia
+uied_component_texts_localised_string_vco_trophy_race_chd	Chaos Dwarfs
+uied_component_texts_localised_string_vco_trophy_race_dae	Daemons of Chaos
+uied_component_texts_localised_string_vco_trophy_race_def	Dark Elves
+uied_component_texts_localised_string_vco_trophy_race_dwf	Dwarfs
+uied_component_texts_localised_string_vco_trophy_race_emp	The Empire
+uied_component_texts_localised_string_vco_trophy_race_cth	Grand Cathay
+uied_component_texts_localised_string_vco_trophy_race_grn	Greenskins
+uied_component_texts_localised_string_vco_trophy_race_hef	High Elves
+uied_component_texts_localised_string_vco_trophy_race_kho	Khorne
+uied_component_texts_localised_string_vco_trophy_race_ksl	Kislev
+uied_component_texts_localised_string_vco_trophy_race_lzd	Lizardmen
+uied_component_texts_localised_string_vco_trophy_race_nor	Norsca
+uied_component_texts_localised_string_vco_trophy_race_nur	Nurgle
+uied_component_texts_localised_string_vco_trophy_race_ogr	Ogre Kingdoms
+uied_component_texts_localised_string_vco_trophy_race_skv	Skaven
+uied_component_texts_localised_string_vco_trophy_race_sla	Slaanesh
+uied_component_texts_localised_string_vco_trophy_race_tmb	Tomb Kings
+uied_component_texts_localised_string_vco_trophy_race_tze	Tzeentch
+uied_component_texts_localised_string_vco_trophy_race_nag	Undead Legions
+uied_component_texts_localised_string_vco_trophy_race_cst	Vampire Coast
+uied_component_texts_localised_string_vco_trophy_race_vmp	Vampire Counts
+uied_component_texts_localised_string_vco_trophy_race_chs	Warriors of Chaos
+uied_component_texts_localised_string_vco_trophy_race_wef	Wood Elves
+vco_trophy_ui_button_tooltip	Victory Trophies
+vco_trophy_ui_home_tooltip	Return to previous menu
+vco_trophy_ui_locked_name	???
+vco_trophy_ui_locked_flavour	Achieve Ultimate Victory with this faction to collect this trophy.
+vco_trophy_ui_earned_counter	Trophies Earned %d/%d
+vco_trophy_ui_difficulty_label	Difficulty: %s
+vco_trophy_ui_turns_label	Turns: %s
+vco_trophy_ui_unknown	Unknown
+vco_trophy_diff_easy	Easy
+vco_trophy_diff_normal	Normal
+vco_trophy_diff_hard	Hard
+vco_trophy_diff_very_hard	Very Hard
+vco_trophy_diff_legendary	Legendary
+vco_trophy_toast_desc_full	Added to Trophy Vault (%s, Turn %d)
+vco_trophy_toast_desc_diff_only	Added to Trophy Vault (%s)
+vco_trophy_toast_desc_turns_only	Added to Trophy Vault (Turn %d)
+vco_trophy_toast_desc_plain	Added to Trophy Vault
+vco_toast_click_to_dismiss	Click to dismiss
+vco_ach_toast_default_desc	Ultimate Victory objective completed!
+vco_trophy_lord_wh_dlc03_bst_beastmen	Khazrak the One-Eye
+vco_trophy_name_wh_dlc03_bst_beastmen	Todbringer's Other Eye
+vco_trophy_lore_wh_dlc03_bst_beastmen	After years of bloody skirmishes throughout the Drakwald, Khazrak finally cornered the Old Wolf on the outskirts of Middenheim and cut him down in single combat. The city fell soon thereafter, though not before he claimed this grisly trophy from his hated nemesis.
+vco_trophy_lord_wh2_dlc17_bst_malagor	Malagor the Dark Omen
+vco_trophy_name_wh2_dlc17_bst_malagor	King's Cup
+vco_trophy_lore_wh2_dlc17_bst_malagor	A crude drinking vessel fashioned from the skull of a Tomb King whose name and deeds have long faded from living memory. It was claimed by the Crowfather during his conquest of the Land of the Dead, and he was wont to raise it in a mocking toast whenever his brayherd toppled another pyramid into the dunes.
+vco_trophy_lord_wh_dlc05_bst_morghur_herd	Morghur the Shadowgave
+vco_trophy_name_wh_dlc05_bst_morghur_herd	Deific Feast
+vco_trophy_lore_wh_dlc05_bst_morghur_herd	The Mage-Queen sealed her doom when she first challenged Morghur centuries ago. Ever since, the immortal Shadowgave has tracked her scent, his urge to despoil and destroy eclipsed only by his thirst for her divine blood. At the climax of the Secret War, he confronted her beneath the dying boughs of the Oak of Ages. Alas, she was long in the dying – for the Corruptor savoured every bite.
+vco_trophy_lord_wh2_dlc17_bst_taurox	Taurox the Brass Bull
+vco_trophy_name_wh2_dlc17_bst_taurox	Rune-Tortured Axes
+vco_trophy_lore_wh2_dlc17_bst_taurox	Carving a path of unending slaughter across the frozen expanse of Naggaroth, the Brass Bull shattered the spine of the Druchii empire as he claimed the whole continent as his Blood-Ground. These runic axes were the instruments of his butchery – and even the rivers of spilled elven blood could not quench their infernal heat.
+vco_trophy_lord_wh_main_brt_bretonnia	Louen Leoncoeur
+vco_trophy_name_wh_main_brt_bretonnia	Crown of Bretonnia
+vco_trophy_lore_wh_main_brt_bretonnia	When the traitor Mallobaude plunged the realm into a bloody civil war, it was King Louen who led the loyal dukedoms to victory and ended his son’s dark rebellion. Throughout the bitter conflict, this gleaming crown shone as an unyielding beacon of chivalry upon the field, and now rests upon the brow of a ruler whose united kingdom stands stronger than ever.
+vco_trophy_lord_wh_main_brt_bordeleaux	Alberic de Bordeleaux
+vco_trophy_name_wh_main_brt_bordeleaux	Trident of Manaan
+vco_trophy_lore_wh_main_brt_bordeleaux	Having finally completed his long-delayed Grail Quest upon the banks of Lustria’s Sacred Pools, Alberic transformed the outpost of Bregonne into a bustling metropolis linking the Old World and the New. Wielding this sacred trident, the Duke of Bordeleaux now patrols the vital sea lanes, calling down the tempestuous wrath of Manann upon any who dare threaten Bretonnian waters.
+vco_trophy_lord_wh_main_brt_carcassonne	The Fay Enchantress
+vco_trophy_name_wh_main_brt_carcassonne	The Grail
+vco_trophy_lore_wh_main_brt_carcassonne	For centuries, it has been the sacred duty of the Fay Enchantress to guide only the purest knights to sip from this holy vessel. Just as a single draught from the Grail bestows unmatched strength and mends any mortal wound, so too has her divine guidance finally healed a scarred Bretonnia, ushering in a new age of peace and chivalry.
+vco_trophy_lord_wh2_dlc14_brt_chevaliers_de_lyonesse	Repanse de Lyonesse
+vco_trophy_name_wh2_dlc14_brt_chevaliers_de_lyonesse	Fleur de Lys Banner
+vco_trophy_lore_wh2_dlc14_brt_chevaliers_de_lyonesse	Borne proudly across the shifting dunes of Nehekhara, this sacred standard became a symbol of righteous purification as Repanse’s crusade shattered the legions of the undead. With light and succour brought to that benighted realm, the banner still flies high over the conquered desert – even as endless shipments of gleaming spoils of war make their way back to Lyonesse.
+vco_trophy_lord_wh3_dlc23_chd_astragoth	Astragoth Ironhand
+vco_trophy_name_wh3_dlc23_chd_astragoth	Hand of Hashut
+vco_trophy_lore_wh3_dlc23_chd_astragoth	After overcoming a great labourer rebellion orchestrated by Grimgor Ironhide, Astragoth drove a titanic drill deep into Hashut’s dark domain to harvest his boiling blood – a potent alchemical substance. Infusing his walker-rig with this divine essence, the High Priest halted the Curse of Stone in perpetuity and gained the godlike might to rule Zharr-Naggrund unopposed.
+vco_trophy_lord_wh3_dlc23_chd_legion_of_azgorh	Drazhoath the Ashen
+vco_trophy_name_wh3_dlc23_chd_legion_of_azgorh	Daemonspite Crucible
+vco_trophy_lore_wh3_dlc23_chd_legion_of_azgorh	Having finally broken their hated western kin and reduced Karaz-a-Karak to ruin, Drazhoath marched back to Zharr-Naggrund in triumph at the head of a mighty legion. The schemers who had once exiled him were swift to feel his wrath, incinerated by the score with this hell-bound crucible and their ashen remains cast to the howling winds of the Dark Lands.
+vco_trophy_lord_wh3_dlc23_chd_zhatan	Zhatan the Black
+vco_trophy_name_wh3_dlc23_chd_zhatan	Sadistic Snare
+vco_trophy_lore_wh3_dlc23_chd_zhatan	Countless captives have been dragged screaming to the slave pits and foundries of the Dark Lands in the grip of this brutal snare. Yet Zhatan the Black’s crowning triumph came in the East, where he shattered the Great Bastion, reduced Nan-Gau’s mightiest walls to rubble, and brought the Storm Dragon herself low with these very chains.
+vco_trophy_lord_wh3_main_dae_daemon_prince	The Daemon Prince
+vco_trophy_name_wh3_main_dae_daemon_prince	Faith Forsaken
+vco_trophy_lore_wh3_main_dae_daemon_prince	Driven by a desperate obsession to save his dying homeland, Yuri Barkov fired this cursed flintlock at the trapped Bear God, Ursun – a single, hateful shot that marked his fall from grace and rebirth as a Daemon Prince known as the Godslayer. Having consumed the divinity of his slain patron and laid waste to the realms of mortal and daemon alike, he keeps this spent weapon as a reminder to never abide weakness again.
+vco_trophy_lord_wh2_main_def_naggarond	Malekith
+vco_trophy_name_wh2_main_def_naggarond	Circlet of Eternity
+vco_trophy_lore_wh2_main_def_naggarond	After absorbing the surging magics of the Great Vortex, Malekith became truly unstoppable. Marching at the head of a mighty host, he toppled the slender spires of Ulthuan’s majestic cities and reduced the forest of Athel Loren to an ashen wasteland. He now claims the mantle of Eternity King and rules over a united, albeit brutally subjugated, elven empire from his throne in Lothern.
+vco_trophy_lord_wh2_main_def_cult_of_pleasure	Morathi
+vco_trophy_name_wh2_main_def_cult_of_pleasure	Dreamwine
+vco_trophy_lore_wh2_main_def_cult_of_pleasure	Morathi employed countless dark arts to spread her Cults of Pleasure across the globe, yet none proved as insidious as this narcotic vintage. From the opulent spires of Ghrond to the shadowed courts of the Old World and Ulthuan, entire nations willingly surrendered their souls to Slaanesh, enthralled by the intoxicating sweetness of Dreamwine.
+vco_trophy_lord_wh2_main_def_har_ganeth	Crone Hellebron
+vco_trophy_name_wh2_main_def_har_ganeth	Heart of Avelorn
+vco_trophy_lore_wh2_main_def_har_ganeth	Following the brutal sack of the Gaean Vale, Crone Hellebron tore the beating heart from the Everqueen herself, and in so doing, unlocked the ultimate secret to eternal youth. Preserved through dark Khainite sorcery, the severed relic pulses with stolen life-magic, ensuring the Bride of Khaine will never again wither into decrepitude.
+vco_trophy_lord_wh2_dlc11_def_the_blessed_dread	Lokhir Fellheart
+vco_trophy_name_wh2_dlc11_def_the_blessed_dread	Scaled Cloak
+vco_trophy_lore_wh2_dlc11_def_the_blessed_dread	After slaying Sea Lord Aislinn and harpooning the great merwyrm Amanar off the coast of Eataine, Lokhir Fellheart claimed the leviathan’s impenetrable hide as the ultimate prize of his maritime conquests. Fashioned from those abyssal scales, this cloak marks the Krakenlord as the undisputed terror of every ocean.
+vco_trophy_lord_wh2_main_def_hag_graef	Malus Darkblade
+vco_trophy_name_wh2_main_def_hag_graef	Eternal Elixir
+vco_trophy_lore_wh2_main_def_hag_graef	Distilled from arcane reagents plundered across the Chaos Wastes, this perfected draught far surpasses the crude sleeping potions Malus Darkblade once relied upon. With this single vial granting him absolute dominion over Tz’arkan, the Tyrant of Hag Graef now wields the daemon’s hellish might as a shackled weapon rather than a curse.
+vco_trophy_lord_wh2_twa03_def_rakarth	Rakarth
+vco_trophy_name_wh2_twa03_def_rakarth	Whip of Agony
+vco_trophy_lore_wh2_twa03_def_rakarth	Throughout his brutal campaign across the steaming jungles of Lustria, Rakarth filled his menageries with the rarest and deadliest creatures in the world. Countless apex predators – from towering Carnosaurs to venomous Troglodons – were broken and brought to heel beneath the relentless lash of this barbed whip.
+vco_trophy_lord_wh_main_dwf_dwarfs	Thorgrim Grudgebearer
+vco_trophy_name_wh_main_dwf_dwarfs	The Great Book of Grudges
+vco_trophy_lore_wh_main_dwf_dwarfs	For millennia, the Dammaz Kron recorded every slight and betrayal suffered by the Dawi, its blood-inked pages heavy with unavenged shame. Through Thorgrim Grudgebearer’s relentless campaigns of retribution, the ancient wrongs have finally been struck out in the blood of greenskins, skaven, and daemons alike. The Age of Reckoning has now ended, and a new age – an Age of Peace – has begun.
+vco_trophy_lord_wh_main_dwf_karak_kadrin	Ungrim Ironfist
+vco_trophy_name_wh_main_dwf_karak_kadrin	Slayer Crown
+vco_trophy_lore_wh_main_dwf_karak_kadrin	Worn by the monarchs of Karak Kadrin, this heavy golden circlet binds a king’s sacred duty to the tragic oath of the Slayer Cult. Having purged the Dark Lands of his fell kin, and slain the deadliest monsters that made their lairs in the Worlds Edge Mountains, Ungrim Ironfist proved that a glorious death paled in comparison to a glorious reign. If such a failing meant his honour was forfeit – then so be it. He would gladly pay that price to protect his kingdom and his people.
+vco_trophy_lord_wh_main_dwf_karak_izor	Belegar Ironhammer
+vco_trophy_name_wh_main_dwf_karak_izor	Clan Angrund Oath Stone
+vco_trophy_lore_wh_main_dwf_karak_izor	After generations of bitter exile, Belegar Ironhammer finally drove the grobi and thaggoraki filth from Karak Eight Peaks and reclaimed the ancestral throne of his clan. Today, this ancient Oath Stone holds pride of place within the restored citadel – anchored directly atop the unmarked graves of both Skarsnik and Queek Headtaker.
+vco_trophy_lord_wh3_main_dwf_the_ancestral_throng	Grombrindal
+vco_trophy_name_wh3_main_dwf_the_ancestral_throng	Rune Axe of Grimnir
+vco_trophy_lore_wh3_main_dwf_the_ancestral_throng	Hefted by the White Dwarf himself, this legendary heirloom cleaved through legions of Druchii until Naggaroth lay broken in ruin. At the bitter climax of his vengeance, Grombrindal confronted the traitor Malekith and pronounced his final judgment – a curse of ancestral wrath that turned the Witch King to lifeless stone, before the White Dwarf vanished into legend once more.
+vco_trophy_lord_wh2_dlc17_dwf_thorek_ironbrow	Thorek Ironbrow
+vco_trophy_name_wh2_dlc17_dwf_thorek_ironbrow	Master Rune of Waking
+vco_trophy_lore_wh2_dlc17_dwf_thorek_ironbrow	Following long-lost clues across the scorching Southlands, Thorek Ironbrow finally uncovered the mythical hold of Karak Zorn and claimed its greatest forgotten secrets. Carving this master rune into the towering stone sentinels of the ancients, the Master Runelord roused the Rune Guardians of old to march once more in defence of the Karaz Ankor.
+vco_trophy_lord_wh3_dlc25_dwf_malakai	Malakai Makaisson
+vco_trophy_name_wh3_dlc25_dwf_malakai	Makaisson's Repeater Handgun
+vco_trophy_lore_wh3_dlc25_dwf_malakai	Defying the rigid orthodoxy of the Engineers Guild, Malakai Makaisson put his eccentric blackpowder creations to the ultimate test across the frozen north. Firing salvo after thunderous salvo from this triple-barrelled masterpiece, the Slayer-Engineer led his throng of death-mad Slayers on a bloody crusade deep into the Chaos Wastes, cutting down hordes of Chaos worshippers and leaving a trail of smoking corpses in their wake.
+vco_trophy_lord_wh_main_emp_empire	Emperor Karl Franz
+vco_trophy_name_wh_main_emp_empire	Ghal Maraz
+vco_trophy_lore_wh_main_emp_empire	Having forged an unprecedented alliance of Men, Dwarfs, and Elves, Karl Franz marched north to confront the End Times head-on. At the climax of that legendary campaign, the Emperor shattered the Everchosen’s skull with a single, thunderous blow from this legendary warhammer, averting the apocalypse and ushering in a new golden age for the Empire.
+vco_trophy_lord_wh2_dlc13_emp_golden_order	Balthasar Gelt
+vco_trophy_name_wh2_dlc13_emp_golden_order	Orb of Chamon
+vco_trophy_lore_wh2_dlc13_emp_golden_order	Balthasar Gelt’s eastern expedition proved a resounding triumph, forging an unbreakable bond between the Empire and Grand Cathay against the encroaching tide of Chaos. Wielding this radiant sphere of golden magic, the Supreme Patriarch reduced legions of daemons and fell champions to motionless statues of pure gold – glittering testaments to the ruthless lengths to which he will go to safeguard the Empire.
+vco_trophy_lord_wh3_main_emp_cult_of_sigmar	Volkmar the Grim
+vco_trophy_name_wh3_main_emp_cult_of_sigmar	Jade Griffon
+vco_trophy_lore_wh3_main_emp_cult_of_sigmar	Worn upon the chest of Volkmar the Grim, this sacred talisman blazed like a beacon of righteous fury across the scorching dunes of Nehekhara, rallying the faithful of Sigmar amid the chaos of battle. Through tireless crusades against the undying legions of the desert, the Grand Theogonist claimed and sealed away the cursed Books of Nagash, sparing the mortal world from the Great Necromancer’s dark designs.
+vco_trophy_lord_wh2_dlc13_emp_the_huntmarshals_expedition	Markus Wulfhart
+vco_trophy_name_wh2_dlc13_emp_the_huntmarshals_expedition	Amber Bow
+vco_trophy_lore_wh2_dlc13_emp_the_huntmarshals_expedition	Carved from a sturdy Drakwald oak and enchanted by a powerful Amber Wizard, this legendary weapon felled countless apex predators across the steaming jungles of Lustria. Markus Wulfhart’s perilous expedition brought untold renown and exotic riches back to Altdorf, expanding the Empire’s reach while securing the Huntsmarshal’s legacy as the greatest monster-slayer of his age.
+vco_trophy_lord_wh_main_emp_wissenland	Elspeth von Draken
+vco_trophy_name_wh_main_emp_wissenland	Graveyard Rose
+vco_trophy_lore_wh_main_emp_wissenland	Plucked from the death-steeped soil of the Gardens of Morr, this pale blossom is one of many that bloom across the battlefields of Elspeth von Draken’s campaigns. Having torn the souls from entire armies that dared threaten the Empire’s borders, the Dark Lady of Nuln sometimes stops to admire these macabre trophies – often the only living things left behind in the wake of her righteous wrath.
+vco_trophy_lord_wh_main_emp_middenland	Boris Todbringer
+vco_trophy_name_wh_main_emp_middenland	Talisman of Ulric
+vco_trophy_lore_wh_main_emp_middenland	Leading the Knights of the White Wolf deep into the shadowed depths of the Drakwald, Boris Todbringer finally cornered and slew his hated nemesis, Khazrak One-Eye. Returning to Middenheim with the beastlord’s head, the Elector Count reignited the fierce fires of Ulrican faith across the north, proving himself worthy of his family’s ancient silver heirloom.
+vco_trophy_lord_wh3_main_cth_the_northern_provinces	Miao Ying
+vco_trophy_name_wh3_main_cth_the_northern_provinces	Storm Wind Coronal
+vco_trophy_lore_wh3_main_cth_the_northern_provinces	Bestowed upon Miao Ying by the Celestial Dragon Emperor, this ornate headdress serves as a potent magical locus through which she wields the Storm Winds of Ghyran with effortless mastery. Channelling its fury, the Storm Dragon broke through the gibbering tides of daemons and Northmen that crashed against the Great Bastion and led an expedition deep into the Chaos Wastes to rescue her long lost sister, Shen-Zoo.
+vco_trophy_lord_wh3_main_cth_the_western_provinces	Zhao Ming
+vco_trophy_name_wh3_main_cth_the_western_provinces	Warpstone Elixir
+vco_trophy_lore_wh3_main_cth_the_western_provinces	Concocted in secret within subterranean alchemical labs in Shang-Yang, this volatile draught fuelled Zhao Ming’s triumphant campaign across the Western Provinces. Though the whispers of the Great Maw grew ever louder in his mind, its mutagenic potency granted the Iron Dragon an unmatched might with which he crushed every tyrant and slaver who dared threaten the crucial caravan lanes.
+vco_trophy_lord_wh3_dlc24_cth_the_celestial_court	Yuan Bo
+vco_trophy_name_wh3_dlc24_cth_the_celestial_court	Dragon's Fang
+vco_trophy_lore_wh3_dlc24_cth_the_celestial_court	Crafted from one of the Celestial Dragon Emperor’s own teeth, this double-edged jian is the sacred weapon of his executioner, Yuan Bo. Wielding it with unyielding authority, the Jade Dragon led an ambitious expedition into Lustria, where he successfully redirected the primordial energies of the Geomantic Web into the Wu Xing Compass. Such a feat has elevated Cathay to new heights of power – power enough to strike directly at the heart of Chaos.
+vco_trophy_lord_wh3_cp1_cth_tiger_warriors	Bhashiva
+vco_trophy_name_wh3_cp1_cth_tiger_warriors	Heaven's Gate
+vco_trophy_lore_wh3_cp1_cth_tiger_warriors	Brought to Cathay centuries ago from an unknown land, this ancient brooch grants its bearer the ability to tear open holes in reality. The White Tiger made use of this magic many times throughout her years of leal service to the Iron Dragon, culminating in her greatest triumph during the Skeinshaper’s siege of Shang-Yang. Years later, she set off for Ind at the head of a mighty Tiger Warrior host, intent on reclaiming her ancestral lands from the hated servants of Chi’an Chi.
+vco_trophy_lord_wh_main_grn_greenskins	Grimgor Ironhide
+vco_trophy_name_wh_main_grn_greenskins	Gitsnik
+vco_trophy_lore_wh_main_grn_greenskins	Swung with relentless fury, Grimgor’s massive axe severed countless labourer chains and Chaos Dwarf necks alike, sparking a cataclysmic slave uprising that shattered the Dawi-Zharr empire from within. With Zharr-Naggrund reduced to smoking rubble, the Black Orc warlord stood atop a mountain of broken iron and bone, proved beyond all doubt to be “da best”.
+vco_trophy_lord_wh2_dlc15_grn_bonerattlaz	Azhag the Slaughterer
+vco_trophy_name_wh2_dlc15_grn_bonerattlaz	The Crown of Sorcery
+vco_trophy_lore_wh2_dlc15_grn_bonerattlaz	Resting heavily upon Azhag the Slaughterer’s thick skull, this cursed iron diadem whispered dark strategic genius into the warlord’s mind, guiding his Waaagh! to victories far beyond ordinary Greenskin cunning. Having laid waste to the Empire and resisted the ancient necromantic will trapped within the metal, Azhag now rules his conquered realm with a terrifying blend of orcish brutality and sinister foresight.
+vco_trophy_lord_wh_main_grn_crooked_moon	Skarsnik
+vco_trophy_name_wh_main_grn_crooked_moon	Skarsnik's Prodder
+vco_trophy_lore_wh_main_grn_crooked_moon	Wreathed in the pulsating magical energy of the Waaagh!, this devious spear served the Warlord of the Eight Peaks well as he outmanoeuvred, backstabbed, and butchered every rival standing between him and the dwarfhold he so coveted. With Belegar Ironhammer incinerated by its crackling magic and Queek Headtaker fed alive to his trusty pet Squig, Gobbla, Skarsnik now rules the cavernous depths of Karak Eight Peaks unopposed.
+vco_trophy_lord_wh_main_grn_orcs_of_the_bloody_hand	Wurrzag
+vco_trophy_name_wh_main_grn_orcs_of_the_bloody_hand	Orcscalibur
+vco_trophy_lore_wh_main_grn_orcs_of_the_bloody_hand	Of crude make, yet covered in jagged etchings that pulse with raw Waaagh! magic, this choppa was supposedly forged when the Greenskins reigned supreme – if Wurrzag’s ecstatic claims are to be believed. Whether drawn from the Gaffastone to crown the Once and Future Git, or cast aside when the boulder was shattered to instead anoint a Fist of Gork and a Hand of Mork, the Prophet’s vision held true: a cataclysmic Waaagh! that rose to smash the world asunder.
+vco_trophy_lord_wh2_dlc15_grn_broken_axe	Grom the Paunch
+vco_trophy_name_wh2_dlc15_grn_broken_axe	Waystone Shard
+vco_trophy_lore_wh2_dlc15_grn_broken_axe	Claimed from the ruins of Tor Yvresse after Grom the Paunch’s massive Waaagh! finally overwhelmed the city’s ancient defences, this broken fragment pulses with fading elven magic. With Eltharion’s fortress toppled and Ulthuan brought to its knees, the Immensity of Misty Mountain keeps the glittering shard as a trophy to remind him that no tower, no matter how tall, is beyond his reach.
+vco_trophy_lord_wh3_dlc26_grn_gorbad_ironclaw	Gorbad Ironclaw
+vco_trophy_name_wh3_dlc26_grn_gorbad_ironclaw	Claw of Command
+vco_trophy_lore_wh3_dlc26_grn_gorbad_ironclaw	Encasing Gorbad Ironclaw’s scarred fist, this blood-red gauntlet was raised high across the Old World to direct sweeping, intricate battle plans hitherto unheard of among Greenskin warlords. Though his bellowed tactical formations often left his dim-witted boyz scratching their heads, enough of his cunning orders got through to crush the Empire’s finest armies and cement his legacy as the greatest Orc general of all time.
+vco_trophy_lord_wh2_main_hef_eataine	Tyrion
+vco_trophy_name_wh2_main_hef_eataine	Widowmaker & Sunfang
+vco_trophy_lore_wh2_main_hef_eataine	Scholars remain divided over how the elven civil war truly ended. In Naggarond, whispers endure of an Asur hero wielding a shining sword, who cut down the tyrants of the Six Cities and slew the Witch King in single combat. Meanwhile, the elves of Ulthuan tell of a crazed tyrant, haunted by the dark sacrifices he was forced to commit to safeguard his realm, who turned his cursed blade upon any who dared to stand in his way. The truth, perhaps, lies somewhere in between...
+vco_trophy_lord_wh2_main_hef_order_of_loremasters	Teclis
+vco_trophy_name_wh2_main_hef_order_of_loremasters	Moon Staff of Lileath
+vco_trophy_lore_wh2_main_hef_order_of_loremasters	Lileath’s light flows through this staff, and through Teclis in turn, lending strength to a body that has never had enough of its own. Calling on its full power left him spent, yet he leaned on it through every trial: thwarting Tzeentch’s designs on the Fortress of Dawn, forging an unprecedented alliance with the Lizardmen, and reinforcing the Great Warding at their side. Thanks to his efforts, the Great Vortex is now safe from the predations of Chaos forevermore.
+vco_trophy_lord_wh2_main_hef_avelorn	Alarielle the Radiant
+vco_trophy_name_wh2_main_hef_avelorn	Avelornian Sapling
+vco_trophy_lore_wh2_main_hef_avelorn	Nurtured within the restored glades of the Gaean Vale, this tender shoot stands as living proof of Alarielle’s greatest triumph. Having purged the ancient corruption afflicting Ariel and claiming her mantle as Isha’s avatar, the Everqueen ushered in a new spring, and in so doing, was privileged to witness the first new forest spirits born to this world – a feat even Oakheart failed to accomplish in all the long years of his life.
+vco_trophy_lord_wh2_main_hef_nagarythe	Alith Anar
+vco_trophy_name_wh2_main_hef_nagarythe	Moonbow
+vco_trophy_lore_wh2_main_hef_nagarythe	Blessed by Lileath herself, this spectral bow sang a relentless dirge of vengeance as Alith Anar hunted the Druchii across the frozen wastes of Naggaroth. At the climax of his shadow war, a single silver shaft pierced the black heart of Malekith, ending the Witch King’s reign of terror once and for all.
+vco_trophy_lord_wh2_main_hef_yvresse	Eltharion the Grim
+vco_trophy_name_wh2_main_hef_yvresse	Warden's Keyring
+vco_trophy_lore_wh2_main_hef_yvresse	Rattling softly at Eltharion’s hip, these heavy iron keys unlock the deepest, darkest cells beneath Athel Tamarha. Having led his grim crusade across the Badlands to topple the greenskin fortress of Black Crag, the Warden of Tor Yvresse ensured that Grom the Paunch and his foul lieutenants would rot in silence until the end of days.
+vco_trophy_lord_wh2_dlc15_hef_imrik	Imrik
+vco_trophy_name_wh2_dlc15_hef_imrik	Dragonhorn of Caledor
+vco_trophy_lore_wh2_dlc15_hef_imrik	Sounded across the ash-choked plains of the Dark Lands, this ancient heirloom roused the slumbering wyrms of old to rage against the dying of the world. With fire and fangs, the Prince of Caledor slew every rival who stood against him and brought peace to those lands. Even the aloof Dragons of Cathay, who long scorned those western wyrms who deigned to serve as mere mounts, were forced to admit the sheer strength of Imrik’s dragonflight rivalled even their own.
+vco_trophy_lord_wh3_dlc27_hef_aislinn	Sea Lord Aislinn
+vco_trophy_name_wh3_dlc27_hef_aislinn	Ensorcelled Gardbrace
+vco_trophy_lore_wh3_dlc27_hef_aislinn	After Lokhir Fellheart threw him overboard during a naval skirmish in the Sea of Serpents, this arcane bracer blazed to life with eldritch glyphs, marking Sea Lord Aislinn as Mathlann’s true chosen. Rising from the abyss with the ocean’s fury at his command, the High Elf admiral went on to shatter the Druchii fleets and rouse the great merwyrm, Amanar, in defence of the Ten Kingdoms.
+vco_trophy_lord_wh3_main_kho_exiles_of_khorne	Skarbrand
+vco_trophy_name_wh3_main_kho_exiles_of_khorne	Slaughter & Carnage
+vco_trophy_lore_wh3_main_kho_exiles_of_khorne	Bound with the snarling essences of two greater daemons, these twin daemon-axes carved a crimson swath across the Badlands as Skarbrand butchered greenskins, dwarfs, and undead alike in a blind frenzy. Yet no matter how many rivers of blood he spilled or mountains of skulls he piled before the Skull Throne, Khorne’s wrath remained unappeased, leaving the fallen Bloodthirster eternally denied the forgiveness he so desperately sought.
+vco_trophy_lord_wh3_dlc26_kho_skulltaker	Skulltaker
+vco_trophy_name_wh3_dlc26_kho_skulltaker	Skull of the Vanquished
+vco_trophy_lore_wh3_dlc26_kho_skulltaker	Wreathed in blazing hellfire, this skull is but one of countless trophies claimed by Skulltaker during his relentless purge of Lustria’s steaming jungles. Crusading Bretonnian knights, ancient Saurus champions, and towering deathless abominations alike fell before the Slayer Sword, each severed head laid at the foot of the Skull Throne in grisly tribute to the Blood God. Lustria is now an infernal wasteland – and the Blooded Wanderer is king of the ashes.
+vco_trophy_lord_wh3_dlc26_kho_arbaal	Arbaal the Undefeated
+vco_trophy_name_wh3_dlc26_kho_arbaal	Indan Bloodstone
+vco_trophy_lore_wh3_dlc26_kho_arbaal	As the shadow of the End Times fell across the world, Arbaal the Undefeated led a ravenous warpack deep into the fabled Kingdoms of Ind. After tearing this pulsing gem from the brow of an Indan King, the once mighty warrior collapsed to the dirt – exposed as naught but a mewling weakling who sought in vain to save himself with sorcerous strength. The Destroyer of Khorne butchered him in disdain, before leading his snarling host onwards to the next kingdom.
+vco_trophy_lord_wh3_main_ksl_the_ice_court	Tzarina Katarin
+vco_trophy_name_wh3_main_ksl_the_ice_court	Ice Crown of Kislev
+vco_trophy_lore_wh3_main_ksl_the_ice_court	Resting upon Tzarina Katarin’s brow, this regal headdress channels the biting fury of the Motherland itself. After the Chaos hordes were driven back into the wastes and Kislev’s ancient borders secured, Katarin was overjoyed to discover her father, Boris Ursus, alive and well. His strength and wisdom remain a steady comfort as the Ice Queen continues her reign from Bokha Palace. Kislev endures, now and forever – a glacial bulwark against the ever-encroaching dark.
+vco_trophy_lord_wh3_main_ksl_the_great_orthodoxy	Kostaltyn
+vco_trophy_name_wh3_main_ksl_the_great_orthodoxy	Brazier Mace of Ursun
+vco_trophy_lore_wh3_main_ksl_the_great_orthodoxy	Blazing with righteous flame taken from the Temple of Ursun at Praag, this heavy censer was swung with fanatical zeal as Kostaltyn purged Kislev of heretics, witches, and Chaos worshippers alike. Having broken the power of the Ice Court and united the Motherland under the iron grip of the Great Orthodoxy, the Supreme Patriarch keeps the fires burning bright – immolating every infidel who dares question Ursun’s will.
+vco_trophy_lord_wh3_main_ksl_ursun_revivalists	Boris Ursus
+vco_trophy_name_wh3_main_ksl_ursun_revivalists	Shard Blade
+vco_trophy_lore_wh3_main_ksl_ursun_revivalists	Carved from ice hewn from the glaciers of Norsca, this mighty polearm cut a bloody path across the Eastern Steppes as Boris Ursus strove to reclaim his people’s ancestral homelands. By shattering the thralls of Chaos and reopening the northern trade corridor between Kislev and Grand Cathay, the Red Tzar has even earned the eternal respect of the Celestial Dragon Emperor himself.
+vco_trophy_lord_wh3_dlc24_ksl_daughters_of_the_forest	Mother Ostankya
+vco_trophy_name_wh3_dlc24_ksl_daughters_of_the_forest	Cauldron of Power
+vco_trophy_lore_wh3_dlc24_ksl_daughters_of_the_forest	Bubbling with foul hexes and ancient forest magics, this blackened vessel allowed Mother Ostankya to unleash ruinous curses upon all who threatened her wards. Operating unseen from the shadowed woods of the New World, the Hag Witch safeguarded a fledgling Kislevite outpost on the harsh shores of Naggaroth, watching from afar as her remorseless crusade helped it grow into a thriving new empire.
+vco_trophy_lord_wh2_main_lzd_hexoatl	Lord Mazdamundi
+vco_trophy_name_wh2_main_lzd_hexoatl	Solar Core of Hexoatl
+vco_trophy_lore_wh2_main_lzd_hexoatl	Life and death flow in equal measure from Hexoatl’s central nexus, where this blazing jewel focuses the sun’s rays to warm the blessed incubators below. When a great host of daemons marched upon the city, Mazdamundi channelled its light to incinerate them by the score. Having purged the Ancient Enemy from the Isthmus and realigned the Geomantic Web, the Lord of the Solar City has brought the world into perfect alignment with the Great Plan. All is as the Old Ones foretold.
+vco_trophy_lord_wh2_main_lzd_last_defenders	Kroq-Gar
+vco_trophy_name_wh2_main_lzd_last_defenders	Hand of Gods
+vco_trophy_lore_wh2_main_lzd_last_defenders	Lord Mazdamundi charged Kroq-Gar with a sacred task: exterminating every creature outside the Old Ones' Great Plan. From the palm of this ancient gauntlet, the Last Defender unleashed beams of searing light to fulfil this mandate, scouring the noisome warmbloods that infested the jungles. His greatest achievement, however, was his reclamation of the Dragon Isles, where, with a single roar from his Carnosaur mount, Grymloq, he brought his wayward kin back into the fold.
+vco_trophy_lord_wh2_dlc12_lzd_cult_of_sotek	Tehenhauin
+vco_trophy_name_wh2_dlc12_lzd_cult_of_sotek	Plaque of Sotek
+vco_trophy_lore_wh2_dlc12_lzd_cult_of_sotek	Inscribed with the sacred prophecies of the Serpent God, this stone tablet guided Tehenhauin’s relentless crusade from Lustria’s jungles to the foul heart of Skavendom itself. With Skavenblight drowned in vermin blood and endless captives sacrificed atop gore-drenched altars, the Red-Crested Prophet fulfilled the ancient scripture – calling forth Sotek himself to usher in the Age of the Serpent.
+vco_trophy_lord_wh2_main_lzd_tlaqua	Tiktaq'to
+vco_trophy_name_wh2_main_lzd_tlaqua	Mask of Heavens
+vco_trophy_lore_wh2_main_lzd_tlaqua	Merging Tiktaq’to’s mind with the instincts of his Terradons, this ancient mask allowed him to command an entire aerial armada as one living weapon. Sent by Lord Mazdamundi to reinforce Kroq-Gar’s warhost to the east, the Skink chief guided his flocks through craggy peaks and dense jungle canopies, cleansing the Southlands in a flurry of snapping beaks, rending talons and bone-crushing drop rocks.
+vco_trophy_lord_wh2_dlc13_lzd_spirits_of_the_jungle	Nakai the Wanderer
+vco_trophy_name_wh2_dlc13_lzd_spirits_of_the_jungle	Sacred Mace of Quetzl
+vco_trophy_lore_wh2_dlc13_lzd_spirits_of_the_jungle	Centuries in Nakai’s grip have awakened a fierce sentience within this humming mace. The Skinks claim this is a manifestation of the war god Quetzl, for it parries unseen blows and guides every strike. Across distant lands, it crushed the skulls of those who defied the Great Plan, forestalled Cathayan interference with the Geomantic Web and thwarted Markus Wulfhart’s attempt to plunder the temple-city of Itza. With his work done, the Spirit of the Jungle vanished once more into the primordial mists.
+vco_trophy_lord_wh2_main_lzd_itza	Gor-Rok
+vco_trophy_name_wh2_main_lzd_itza	Shield of Aeons
+vco_trophy_lore_wh2_main_lzd_itza	Hewn from the volcanic heart of the Fire Islands, hauled ashore by a dozen Kroxigor, and carved over generations by master Skink artisans, this colossal bulwark stood unbroken at the heart of Itza’s defence. With it, Gor-Rok held the First City against impossible odds, shattering wave after wave of enemies and proving once more why the Great White Lizard is an unyielding rock upon which all foes break.
+vco_trophy_lord_wh2_dlc17_lzd_oxyotl	Oxyotl
+vco_trophy_name_wh2_dlc17_lzd_oxyotl	Golden Blowpipe of P'Toohee
+vco_trophy_lore_wh2_dlc17_lzd_oxyotl	Wrought in the star-forges of Pahuax and wielded with lethal precision, this sacred weapon allowed Oxyotl to strike down the greatest champions of the Dark Gods from the shadows. Having hunted the Ancient Enemy and their servants across both the Realms of Chaos and the mortal world, the Chameleon Skink returned to the silent canopy – leaving the forces of Ruin terrified of every rustling leaf.
+vco_trophy_lord_wh_dlc08_nor_norsca	Wulfrik the Wanderer
+vco_trophy_name_wh_dlc08_nor_norsca	Seafang
+vco_trophy_lore_wh_dlc08_nor_norsca	Bound to the will of the Dark Gods, this enchanted longship bore Wulfrik the Wanderer across the world’s oceans to hunt down the greatest champions of every nation. Having laid low kings, daemons, and beasts alike to sate his eternal curse, the World Walker embraced the End Times on his own terms, defying the whims of gods and men to bring the world to ruin.
+vco_trophy_lord_wh_dlc08_nor_wintertooth	Throgg
+vco_trophy_name_wh_dlc08_nor_wintertooth	Wintertooth Crown
+vco_trophy_lore_wh_dlc08_nor_wintertooth	Wedged tightly around one of Throgg’s tusks, this battered heirloom is all that remains of a mighty champion whose quest ended inside the Troll King’s gullet. Pulsing with ancient sorcery, or by the grace of the Dark Gods themselves, the relic bent every monstrous creature to his barked commands. With a bestial horde at his back, Throgg humbled the so-called ‘civilised’ races of the Old World and brought about an age of ice and darkness that would endure forevermore.
+vco_trophy_lord_wh3_dlc27_nor_sayl	Sayl the Faithless
+vco_trophy_name_wh3_dlc27_nor_sayl	Viperous Staff
+vco_trophy_lore_wh3_dlc27_nor_sayl	Coiling with dark sorcery and serpentine malice, this twisted staff channelled Sayl the Faithless’s treacherous magics against all who would oppose him. Having played rival tribes and patrons against one another to carve out his own dominion across the Eastern Steppes, the Dolgan sorcerer rules from his throne in Wei-Jin, wielding the godlike might of a corrupted Wu Xing Compass – and answering to no master save his own ambition.
+vco_trophy_lord_wh3_main_nur_poxmakers_of_nurgle	Ku'gath Plaguefather
+vco_trophy_name_wh3_main_nur_poxmakers_of_nurgle	The Brewmaster's Cauldron
+vco_trophy_lore_wh3_main_nur_poxmakers_of_nurgle	Bubbling with the most virulent contagions ever brewed in Nurgle’s Garden, this titanic vessel accompanied Ku’gath across the mortal world as he sought the ultimate disease. Having reduced the gleaming cities of Grand Cathay and the dwarfholds of the Worlds Edge Mountains into weeping gardens of rot, the Plaguefather finally perfected his Godblight. After nursing a grudge for centuries, there could be only one target for this new concoction. Now, where were those Ancestor Gods hiding?
+vco_trophy_lord_wh3_dlc25_nur_tamurkhan	Tamurkhan the Maggot Lord
+vco_trophy_name_wh3_dlc25_nur_tamurkhan	The Black Cleaver
+vco_trophy_lore_wh3_dlc25_nur_tamurkhan	Hefted by Tamurkhan as he marched from the eastern wastes at the head of a bloated host, this smouldering weapon of Chaos Dwarf make cleaved through flesh, bone and armour with equal ease. After lopping off the heads of Nuln’s greatest champions, he desecrated the Abbey of the Lilies and waited patiently as Nuln was reduced to a festering necropolis. Victorious at last, the Maggot Lord sat upon the Throne of Chaos and embraced the apotheosis he had so desperately sought.
+vco_trophy_lord_wh3_dlc25_nur_epidemius	Epidemius
+vco_trophy_name_wh3_dlc25_nur_epidemius	Tally of Pestilence
+vco_trophy_lore_wh3_dlc25_nur_epidemius	A seemingly endless scroll of filth-stained parchment, cramped with crude etchings recording every blossoming growth and rotting corpse the servants of Nurgle sowed across the world. From atop his ponderous palanquin, Epidemius chronicled the slaughter with pedantic precision as his tallymen unleashed a deluge of decay upon the mortal realms. By the time the last proud kingdoms dissolved into bloated ruin, the swollen roll stood as indisputable proof of his devotion to Grandfather Nurgle.
+vco_trophy_lord_wh3_main_ogr_goldtooth	Greasus Goldtooth
+vco_trophy_name_wh3_main_ogr_goldtooth	Overtyrant's Crown
+vco_trophy_lore_wh3_main_ogr_goldtooth	Having beaten every rival Tyrant into submission across the Mountains of Mourn, Greasus consolidated his rule over the Ogre Kingdoms and seized a stranglehold on the Ivory Road. Settled upon his massive brow, this gem-encrusted crown was a gift from one of his many debtors from the Empire – a fitting tribute for the wealthiest creature to ever walk the world.
+vco_trophy_lord_wh3_main_ogr_disciples_of_the_maw	Skrag the Slaughterer
+vco_trophy_name_wh3_main_ogr_disciples_of_the_maw	Cauldron of the Sea Maw
+vco_trophy_lore_wh3_main_ogr_disciples_of_the_maw	What Skrag found in the depths of Galleon’s Graveyard was a shocking revelation to all Ogrekind: a second Maw, as ravenous and relentless as the first. The Slaughtermaster was the first to embrace this new god, and had this cauldron built so he could pay tribute the only way he knew how.
+vco_trophy_lord_wh3_dlc26_ogr_golgfag	Golgfag Maneater
+vco_trophy_name_wh3_dlc26_ogr_golgfag	The Order of Reikland
+vco_trophy_lore_wh3_dlc26_ogr_golgfag	Pinned to the burly chest of Golgfag Maneater by Emperor Karl Franz himself, this gilded medal was awarded in recognition of the Maneater Captain’s heroic actions during the Siege of Altdorf. To the men of the Empire, it marked the salvation of their capital; to the legendary mercenary, it was merely one more shiny trinket to be tossed atop a much larger chest of gold.
+vco_trophy_lord_wh2_main_skv_clan_mors	Queek Headtaker
+vco_trophy_name_wh2_main_skv_clan_mors	Warpstone Crown
+vco_trophy_lore_wh2_main_skv_clan_mors	Queek Headtaker commissioned this cruel circlet of blackened gromril, studded with crackling warpstone shards, to celebrate his bloody triumph at Karak Eight Peaks. Both Skarsnik and Belegar Ironhammer now rot as severed heads upon his trophy rack, leaving the mad ratman to rule the City of Pillars as its undisputed king – albeit still sworn to Warlord Gnawdwell of Clan Mors. Yet this status quo is tenuous, for Queek’s ambition knows no surcease, and there is always further to climb...
+vco_trophy_lord_wh2_main_skv_clan_pestilens	Lord Skrolk
+vco_trophy_name_wh2_main_skv_clan_pestilens	Liber Bubonicus
+vco_trophy_lore_wh2_main_skv_clan_pestilens	Every nightmare ever conceived by Clan Pestilens festers within this foul tome, its rotting pages bound in flayed skin and inked with dried blood and pus. When Lord Skrolk unleashed these virulent poxes upon the Lizardmen, their great temple-cities fell one-by-one, until all that remained of their once majestic empire was a vast morass of putrefying flesh and crumbling stone. To the Plaguelord’s blind eyes, it was the most beautiful thing he had ever seen.
+vco_trophy_lord_wh2_dlc09_skv_clan_rictus	Tretch Craventail
+vco_trophy_name_wh2_dlc09_skv_clan_rictus	Lucky Skullhelm
+vco_trophy_lore_wh2_dlc09_skv_clan_rictus	Tretch Craventail owes his unnatural survival to this grim helm, which has turned aside countless killing blows through uncannily good fortune. Outliving every rival who sought to cross him, the treacherous chieftain made the steep ascent up the bloody slopes of ambition, until arriving at its pinnacle: Skavenblight. After his historic victories over the Dwarfs of the Worlds Edge Mountains, none could deny Clan Rictus its rightful place amongst the Great Clans.
+vco_trophy_lord_wh2_main_skv_clan_skryre	Ikit Claw
+vco_trophy_name_wh2_main_skv_clan_skryre	Ikit's Claw
+vco_trophy_lore_wh2_main_skv_clan_skryre	Grafted directly onto his mangled body, Ikit’s mechanical exoskeleton boasts a vicious iron claw and a flesh-melting warpfire projector. Once the gleaming spires of Ulthuan were reduced to radioactive ash, the mad tinker-rat used its buzzing conduits to corrupt the island’s ancient Waystones – siphoning the Great Vortex directly into his Machine of Doom and Curses to summon the Great Horned Rat into the mortal realm.
+vco_trophy_lord_wh2_main_skv_clan_eshin	Deathmaster Snikch
+vco_trophy_name_wh2_main_skv_clan_eshin	The Fellblade
+vco_trophy_lore_wh2_main_skv_clan_eshin	Having plunged Grand Cathay into the Year of the Rat and ripped Tz’arkan’s daemonic essence from the twitching corpse of Malus Darkblade, Deathmaster Snikch claimed this infamous weapon for his ultimate contract. So lethal is the cursed blade that it slowly poisons the very paw that wields it, yet Snikch endured its agony long enough to deliver a single fateful strike – straight through the heart of the Celestial Dragon Emperor.
+vco_trophy_lord_wh2_main_skv_clan_moulder	Throt the Unclean
+vco_trophy_name_wh2_main_skv_clan_moulder	Mutagenic Concoction
+vco_trophy_lore_wh2_main_skv_clan_moulder	In the lightless depths of Hell Pit, the Master Moulders reshaped countless horrors with syringes such as these. Injected with a potent blend of warp-ichor, Throt’s greatest creation, Ghoritch, shrugged off the Mage-Queen Ariel’s sorceries – allowing the Master Mutator to capture and devour the immortal goddess himself. Glutted on her divine flesh, Throt loosed a twisted vermintide from the north that swallowed the realms of Men in a frenzy of claws and teeth.
+vco_trophy_lord_wh3_dlc29_skv_clan_scruten	Thanquol
+vco_trophy_name_wh3_dlc29_skv_clan_scruten	Treasured Mementos
+vco_trophy_lore_wh3_dlc29_skv_clan_scruten	Gotrek and Felix’s storied luck finally ran out when they failed to halt Grey Seer Thanquol’s grandest scheme, meeting hideous ends as he tore Morrslieb down from the heavens with his Morskittar Engine. Stripped of flesh and inset with gleaming warpstone gems, their defiled skulls now serve as the greatest Seer’s most prized possessions – silent witnesses to his continued atrocities and ongoing rise to ultimate power.
+vco_trophy_lord_wh3_main_sla_seducers_of_slaanesh	N'Kari
+vco_trophy_name_wh3_main_sla_seducers_of_slaanesh	The Last Sons of Aenarion
+vco_trophy_lore_wh3_main_sla_seducers_of_slaanesh	Three pulsing soul snares thrum within the Arch-Tempter’s grip, each gem heavy with the agonised essence of Elvenkind’s greatest warriors. Only after shattering both Ulthuan and Naggaroth did N’Kari finally snare the proud souls of Tyrion, Teclis, and Malekith, condemning the trio to an eternity of torment at the Keeper of Secrets’ whim.
+vco_trophy_lord_wh3_dlc27_sla_the_tormentors	Dechala the Denied One
+vco_trophy_name_wh3_dlc27_sla_the_tormentors	Elixir of Damnation
+vco_trophy_lore_wh3_dlc27_sla_the_tormentors	Grand Cathay did not fall to blades alone, but to the sweet, intoxicating poison decanted within this delicate crystal phial – a draught that strips away free will in favour of fanatical devotion. Once soldiers, officials, and merchants alike had been force-fed the concoction and broken into willing thralls, Dechala the Denied One was free to turn her cruel gaze southward – toward the Snakemen of Khuresh.
+vco_trophy_lord_wh3_dlc27_sla_masque_of_slaanesh	The Masque of Slaanesh
+vco_trophy_name_wh3_dlc27_sla_masque_of_slaanesh	The Staff of Masks
+vco_trophy_lore_wh3_dlc27_sla_masque_of_slaanesh	Shifting visages crown each end of this enchanted stave, beguiling or alluring the Masque’s foes with each flick of her wrist. As the cursed herald swept through Lustria in a whirlwind of fatal grace, she stoked such feverish passions that even the cold-blooded Lizardmen swayed to her tune, leaving their temple-cities' sacred baubles ripe for the plunder, much to the Dark Prince’s delight.
+vco_trophy_lord_wh2_dlc09_tmb_khemri	Settra the Imperishable
+vco_trophy_name_wh2_dlc09_tmb_khemri	Blessed Blade of Ptra
+vco_trophy_lore_wh2_dlc09_tmb_khemri	The blinding fury of the sun god radiates from this sacred khopesh, reducing all who stand before its blazing edge to drifting ash. After cutting down the upstart Nagash and his irksome thralls, Settra marched his skeletal legions across the globe in an unstoppable tide. Yet when the King of Kings beheld the breadth of his domain, he wept – for there were no more lands to conquer.
+vco_trophy_lord_wh2_dlc09_tmb_lybaras	High Queen Khalida
+vco_trophy_name_wh2_dlc09_tmb_lybaras	Venom Staff
+vco_trophy_lore_wh2_dlc09_tmb_lybaras	Crafted in the likeness of a venomous asp and blessed by Asaph herself, this enchanted rod served as the deadliest instrument of High Queen Khalida’s relentless crusade against the children of darkness. Countless vampires fell to its lethal fangs before the warrior-queen at last claimed her long-awaited vengeance, ending Neferata’s cursed existence once and for all.
+vco_trophy_lord_wh2_dlc09_tmb_exiles_of_nehek	Grand Hierophant Khatep
+vco_trophy_name_wh2_dlc09_tmb_exiles_of_nehek	Scroll of Awakening
+vco_trophy_lore_wh2_dlc09_tmb_exiles_of_nehek	Forbidden hieroglyphs crackle with dark potency across this weathered papyrus, holding the true secrets of mastery over death. To claim them, Grand Hierophant Khatep scoured the ancient ruins of Naggarond and ripped free the Dark Coven’s vilest secrets, returning from his bitter exile in triumph to restore Nehekhara to its long-promised Golden Age.
+vco_trophy_lord_wh2_dlc09_tmb_followers_of_nagash	Arkhan the Black
+vco_trophy_name_wh2_dlc09_tmb_followers_of_nagash	Heart of Shiyama
+vco_trophy_lore_wh2_dlc09_tmb_followers_of_nagash	Bolstered by a sliver of his newly ascended master’s godly might, the Liche King forded the Dragon River and laid siege to the Ten Courts of Shyish. This withered organ was ripped free from the Spirit Dragon’s breast at the culmination of their duel, and the scores of Cathayan souls she once safeguarded were claimed as spoils of war.
+vco_trophy_lord_wh3_main_tze_oracles_of_tzeentch	Kairos Fateweaver
+vco_trophy_name_wh3_main_tze_oracles_of_tzeentch	Defiled Plaque
+vco_trophy_lore_wh3_main_tze_oracles_of_tzeentch	Every word etched into this stone tablet is a lie, an exquisitely wrought forgery planted centuries ago to be ‘discovered’ by the Lizardmen in the modern era. His feathers still ruffled from the ignominy of his failures in Lustria during the Great Catastrophe, Kairos Fateweaver ultimately proved worthy of his moniker. As their temple-cities were devoured by Tzeentchian firestorms, the Mocking Watcher unveiled this supreme humiliation. There was no ‘Great Plan’. There was only Chaos.
+vco_trophy_lord_wh3_dlc24_tze_the_deceivers	The Changeling
+vco_trophy_name_wh3_dlc24_tze_the_deceivers	Guise of the False Empress
+vco_trophy_lore_wh3_dlc24_tze_the_deceivers	Donning this ornate visage of silken robes and golden finery, the Changeling amassed a fanatical cult known as the Children of Yin Quai. Through whispered lies and shrewd truths, the trickster sowed disharmony and dissent across the Dragon Emperor’s realm before denouncing the Moon Empress Quai Yin as false, sparking a cataclysmic duel that saw the two shapeshifters flit between a thousand different forms. Only one emerged triumphant, but which one?
+vco_trophy_lord_wh3_dlc29_nag_host_of_nagash	Nagash
+vco_trophy_name_wh3_dlc29_nag_host_of_nagash	Necrotopia
+vco_trophy_lore_wh3_dlc29_nag_host_of_nagash	At last, the slaughter ended. Without mortals to feed upon, the Ruinous Powers starved in the void. From the shattered spires of Ulthuan to the crumbling ruins of Cathay, all was silence. Not a single being drew breath, not a single blade of grass stirred. Scores of the dead worked with eerie synchrony beneath the weeping skies. Atop his Black Pyramid, the Undying King gazed out across his perfect empire. Death had conquered even the gods. All were finally one in Nagash.
+vco_trophy_lord_wh2_dlc11_cst_vampire_coast	Luthor Harkon
+vco_trophy_name_wh2_dlc11_cst_vampire_coast	Lustrian Mindstone
+vco_trophy_lore_wh2_dlc11_cst_vampire_coast	Ever since a magical backlash fractured his mind into a dozen warring personalities and severed him from the Winds of Magic, Luthor Harkon had plundered Lustria’s jungles for a cure. After decades of maddening dead ends, his undead crews finally united the two halves of a geomantic seal beneath The Awakening. With the ancient relic made whole, so too was his shattered psyche. The cacophony fell silent, leaving only a single lucid intellect hellbent once more on total maritime dominion.
+vco_trophy_lord_wh2_dlc11_cst_noctilus	Count Noctilus
+vco_trophy_name_wh2_dlc11_cst_noctilus	Aion Astrolabe
+vco_trophy_lore_wh2_dlc11_cst_noctilus	Rather than tracking the ocean's tides, this impossible instrument of etched brass and aetheric lodestone maps the swirling currents of eternity. Count Noctilus crafted it after harnessing the raw energy of the Great Vortex, allowing him to ply the seas of time and mould history like clay to suit his whims.
+vco_trophy_lord_wh2_dlc11_cst_pirates_of_sartosa	Aranessa Saltspite
+vco_trophy_name_wh2_dlc11_cst_pirates_of_sartosa	Ship in a Bottle
+vco_trophy_lore_wh2_dlc11_cst_pirates_of_sartosa	After defeating the Golden Magus, who had revealed himself as a scheming servant of Tzeentch, Aranessa seized a strange device from the smoking ruins of his ship. Incredibly, it allows the wielder to compress an entire vessel down to the size of a trinket, trapping it forever within a glass bottle. Saltspite now keeps a growing collection in her cabin, using it to imprison any rival vessel foolish enough to challenge her pirate empire.
+vco_trophy_lord_wh2_dlc11_cst_the_drowned	Cylostra Direfin
+vco_trophy_name_wh2_dlc11_cst_the_drowned	The Drowned King
+vco_trophy_lore_wh2_dlc11_cst_the_drowned	This sodden skull is all that remains of the last Phoenix King: Finubar the Seafarer. After Cylostra slew the great merwyrm Amanar and bound it to her will, she embarked on a rampage across Ulthuan, bringing ruin to Finubar's mightiest fleets and casting entire cities into the abyss. At Lothern, she treated the king and his court to a command performance that was long overdue – and truly to die for!
+vco_trophy_lord_wh_main_vmp_vampire_counts	Mannfred von Carstein
+vco_trophy_name_wh_main_vmp_vampire_counts	Eye of Khemri
+vco_trophy_lore_wh_main_vmp_vampire_counts	One of many such treasures plundered from the tombs of Nehekhara, this accursed talisman was crafted by Nagash himself and imbues its wielder with the strength to dominate the will of any Vampire. Bolstered by such stolen sorceries, Mannfred returned to Sylvania and deposed his sire, before leading a vast horde of undead on a relentless march through the lands of the living. He now sits upon the throne of Altdorf, reigning over a nation of kine as their Eternal Emperor.
+vco_trophy_lord_wh2_dlc11_vmp_the_barrow_legion	Heinrich Kemmler
+vco_trophy_name_wh2_dlc11_vmp_the_barrow_legion	Chaos Tomb Blade
+vco_trophy_lore_wh2_dlc11_vmp_the_barrow_legion	With but a single swing, this Chaos-forged blade can entrap the souls of the living and bind their twitching remains into eternal servitude. With its unholy might, Kemmler reduced fair Bretonnia to a charnel kingdom, ruled through a crowned corpse bound to his will. Driven east by an inexplicable urge, the Lichemaster laid waste to Athel Loren, cackling madly amidst the dying glades as Krell’s Black Axe hewed the Treeman Durthu into matchwood.
+vco_trophy_lord_wh3_main_vmp_caravan_of_blue_roses	Helman Ghorst
+vco_trophy_name_wh3_main_vmp_caravan_of_blue_roses	Hangman's Noose
+vco_trophy_lore_wh3_main_vmp_caravan_of_blue_roses	A coarse length of frayed rope that nearly ended Helman Ghorst’s life on the gallows, had a desperate stroke of dark sorcery not spared him the drop. He has kept it coiled around his neck ever since – a constant reminder of just how thin the line between life and death truly is. Though his ultimate fate remains unknown, legends tell of the empire of undeath he carved out of Cathay, and of his final vengeance upon Ku’gath Plaguefather for the plague that slew his family.
+vco_trophy_lord_wh_main_vmp_schwartzhafen	Vlad von Carstein
+vco_trophy_name_wh_main_vmp_schwartzhafen	The Carstein Ring
+vco_trophy_lore_wh_main_vmp_schwartzhafen	Pulsing with black magic, this ancient heirloom of the twisted house of Sylvania defies Morr himself, restoring its bearer back into unlife no matter how grievous the wounds to their physical form. Returned once more from the grave, Vlad marched alongside his beloved Isabella to wage the fourth and final Vampire War against the men of the Empire. They emerged victorious, and now the eternal lovers reign supreme as Emperor and Empress over a land cast in eternal shadow.
+vco_trophy_lord_wh_pro02_vmp_isabella_von_carstein	Isabella von Carstein
+vco_trophy_name_wh_pro02_vmp_isabella_von_carstein	Blood Chalice of Bathori
+vco_trophy_lore_wh_pro02_vmp_isabella_von_carstein	Brimming with the stolen vitality of countless innocents, this bewitched goblet mends every wound and enlivens the drinker with a dark and surging vigour. Sustained by its crimson draughts, Isabella stood beside her resurrected lord through the fourth and final Vampire War against the men of the Empire. Now, from the heart of a conquered realm, she raises the chalice anew as Empress of the Night, eternal consort to Vlad upon the Imperial throne.
+vco_trophy_lord_wh3_dlc29_vmp_neferata	Neferata
+vco_trophy_name_wh3_dlc29_vmp_neferata	Ruby of Lahmia
+vco_trophy_lore_wh3_dlc29_vmp_neferata	Coiled in beaten gold upon Neferata’s brow, this serpentine diadem clutches a crimson jewel pulsing with eternal unlife and boundless sorcery. Bearing the ancient mark of her dominion, the Queen of Mysteries wove her intrigues across the sands until her long-lost birthright fell once more into her grasp. Now enthroned within reclaimed Lahmia, she weaves her web of lies further still – a timeless sovereign of an empire risen from dust and blood.
+vco_trophy_lord_wh_main_vmp_mousillon	The Red Duke
+vco_trophy_name_wh_main_vmp_mousillon	Bound Djinn
+vco_trophy_lore_wh_main_vmp_mousillon	Plundered from the sun-scorched sands of Araby during an ill-advised crusade, this golden lamp holds a djinn of terrible, ancient might. Twice before has the Red Duke called upon its power – once to break the proud king of Couronne, and again to drown Asuryan’s Sacred Flame in blood. One wish remains, but the Scourge of Aquitaine bides his time, waiting for a foe worthy of its ruinous price.
+vco_trophy_lord_wh_main_chs_chaos	Archaon the Everchosen
+vco_trophy_name_wh_main_chs_chaos	The End of All
+vco_trophy_lore_wh_main_chs_chaos	Standing alone upon a jagged precipice, Archaon watched the cracked earth sink slowly into a sea of molten fire. Above the storm-wreathed sky, the Dark Gods howled in impotent fury, for they had never meant for their pawn to triumph so utterly. With every mortal soul extinguished, they would be left to starve in the void. The world was unmade, the gods condemned. The Everchosen stretched his arms wide – and embraced the oblivion he had wrought.
+vco_trophy_lord_wh3_dlc20_chs_kholek	Kholek Suneater
+vco_trophy_name_wh3_dlc20_chs_kholek	Starcrusher
+vco_trophy_lore_wh3_dlc20_chs_kholek	Hammered from volcanic fury and enchanted to shatter titans, Starcrusher descends in Kholek’s twin-handed grip like a falling star. Beneath its cataclysmic weight, the Herald of the Tempest assailed the Great Bastion, where he matched his storm with Miao Ying’s own and emerged triumphant. With the Dragon’s Spine snapped, and the nine walls of Nan-Gau reduced to rubble, nothing stood between the Heralds of the Tempest and the verdant heartlands of Cathay.
+vco_trophy_lord_wh3_dlc20_chs_sigvald	Prince Sigvald the Magnificent
+vco_trophy_name_wh3_dlc20_chs_sigvald	Immaculate Greaves
+vco_trophy_lore_wh3_dlc20_chs_sigvald	Wrought from ensorcelled gold, these untarnished greaves suspend Sigvald a hair’s breadth above the earth, reshaping the very ground so neither mire nor gore may mar his stride. Gliding unsullied across Naggaroth and Ulthuan, the Geld-Prince offered the exquisitely tormented souls of countless Elves to Slaanesh’s insatiable hunger. Through such peerless artistry, he transcended mortal frailty and embraced his final, perfect form as the Horned Prince.
+vco_trophy_lord_wh3_main_chs_shadow_legion	Be'lakor
+vco_trophy_name_wh3_main_chs_shadow_legion	Shroudworld
+vco_trophy_lore_wh3_main_chs_shadow_legion	The Soul Lathe spun without mercy, reaping countless souls to fuel Be’lakor’s ascension. Deprived of their sustenance, the Chaos Gods withered while his own power swelled, until he consumed them all in a cataclysmic conflict that nearly tore the world to ruin and saw their precious ‘Everchosen’ cast into the abyss. Spreading his wings, the Shadowlord cast the entire world into darkness. He now reigns supreme over the entire planet, every mortal and daemon alike mere trifles for his amusement.
+vco_trophy_lord_wh3_dlc20_chs_azazel	Azazel
+vco_trophy_name_wh3_dlc20_chs_azazel	Sigmar's Bane
+vco_trophy_lore_wh3_dlc20_chs_azazel	Wrought in grotesque filigree, this ornate crown marks Azazel’s blasphemous ascension as Emperor over the conquered lands of Sigmar. No sweeter triumph could the Prince of Damnation claim than to defile every corner of the God-King’s realm. Beneath his leering gaze, the once-proud Empire now writhes in unending debasement and debauchery – a living monument to the Damned Prince’s ultimate revenge and Sigmar’s eternal shame.
+vco_trophy_lord_wh3_dlc20_chs_festus	Festus the Leechlord
+vco_trophy_name_wh3_dlc20_chs_festus	Pestilent Potion
+vco_trophy_lore_wh3_dlc20_chs_festus	Sloshing within glass vials upon Festus’s bloated frame, these foul draughts mend the plague-blessed whilst rotting mortals from within. Uncorking vial after vial, the Leechlord ravaged the lands of the Empire so thoroughly that a hole in reality tore open in Altdorf’s heart, allowing Nurgle’s Garden to take root in the mortal realm. With the Great Tribulation now at hand, Nurgle was well-pleased, and Festus disappeared in a flash of green-white light as he ascended to daemonhood.
+vco_trophy_lord_wh3_dlc20_chs_valkia	Valkia the Bloody
+vco_trophy_name_wh3_dlc20_chs_valkia	The Spear Slaupnir
+vco_trophy_lore_wh3_dlc20_chs_valkia	Barbed and pitiless, Slaupnir has slain kings and paupers alike, plucking out their hearts or striking off their heads with a single deft blow. With this dread spear in hand, the Gorequeen marched her host south from the Chaos Wastes into Naggaroth, toppling the Druchii’s watchtowers and besieging Naggarond itself. High above the burning city, she skewered the Witch King in a furious aerial duel, claiming his skull for Khorne’s throne and ascending as his favoured Daemon Princess.
+vco_trophy_lord_wh3_dlc20_chs_vilitch	Vilitch the Curseling
+vco_trophy_name_wh3_dlc20_chs_vilitch	Wu Xing Gauntlet
+vco_trophy_lore_wh3_dlc20_chs_vilitch	Forged in the corrupted heart of Wei-Jin’s famed compass, this arcane gauntlet crackles with reality-warping sorceries unlike any the world has ever seen. Marching his lockstep legion past the shattered Great Bastion, Vilitch loosed daemons across Cathay before claiming its capital in a cataclysmic siege that saw the Celestial City cast down by Chi’an Chi himself. Now, the Curseling can unmake entire regiments, reducing them to bubbling heaps of iridescent sludge with a single languid wave of his hand.
+vco_trophy_lord_wh3_dlc29_chs_host_of_the_triplets	The Glottkin
+vco_trophy_name_wh3_dlc29_chs_host_of_the_triplets	Plague Urn
+vco_trophy_lore_wh3_dlc29_chs_host_of_the_triplets	Ku’gath Plaguefather entrusted the Brothers Glott with three urns, each containing one of Nurgle’s most potent creations. The first held an explosive growth of grave-moss that could crumble the walls of any castle into sludge. The second unleashed pustulent deluges that could flood entire cities. The third could mutate any woodland into a writhing thicket of sentient throttlevines hungry for blood. All three were unleashed during the Glottkin’s quest for vengeance against the hated southrons.
+vco_trophy_lord_wh_dlc05_wef_wood_elves	Orion
+vco_trophy_name_wh_dlc05_wef_wood_elves	Horn of the Wild Hunt
+vco_trophy_lore_wh_dlc05_wef_wood_elves	Worn smooth by ages since Kurnous first gifted it to mortal kind, this ancient horn imbues a portion of the Hunter God’s untamed strength in all who hear its blare. When its call last echoed, it did not merely herald the Wild Hunt – it sounded the final death knell of the Shadowgave. With his wife Ariel and the skink Oxyotl at his side, Orion pursued Cyanathair past the mortal veil and into the Realm of Chaos itself, banishing the Corruptor once and for all.
+vco_trophy_lord_wh_dlc05_wef_argwylon	Durthu
+vco_trophy_name_wh_dlc05_wef_argwylon	Acorn of the Ages
+vco_trophy_lore_wh_dlc05_wef_argwylon	Thrumming with the Wind of Ghyran, this single seed shed by the Oak of Ages holds enough wild vitality to raise a canopy in mere moments. Durthu bore such treasures across the Worldroots to Athel Avelorn, sowing them in the fertile soil of those lands. With the aid of the Everqueen, Alarielle, they grew to become the first of a new generation of Treemen – a feat not seen since the elder days.
+vco_trophy_lord_wh2_dlc16_wef_sisters_of_twilight	Sisters of Twilight
+vco_trophy_name_wh2_dlc16_wef_sisters_of_twilight	Vaul's Anvil
+vco_trophy_lore_wh2_dlc16_wef_sisters_of_twilight	Three anvils once rang for Vaul: beneath Caledor’s smouldering peaks, in Naggaroth’s cold shadow, and among the trees of Athel Loren. Naestra and Arahan claimed all three, along with the Hammer of Vaul that Hotek once stole from Caledor to forge Malekith’s armour. Now every forge burns for the twins, and at the Starlight Forge, Lord Daith – the blind smith who dotes upon the pair in the manner of a proud uncle – hammers out wonders no other hands could shape.
+vco_trophy_lord_wh2_dlc16_wef_drycha	Drycha
+vco_trophy_name_wh2_dlc16_wef_drycha	Shattered Waystone
+vco_trophy_lore_wh2_dlc16_wef_drycha	This waystone was one of many that once kept the malevolent spirits of the Wildwood caged. For centuries the wards held, until Drycha came from Gryphon Wood with glamoured thralls and beasts at her heel, and tore them down one by one. Coeddil and his raging kin poured free, and together they drove the Elves from Athel Loren. No longer shackled to mortal whim and fate, the forest spirits, for the first time in centuries, are free to choose their own destiny.
