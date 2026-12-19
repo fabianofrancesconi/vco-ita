@@ -16,8 +16,8 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_skv_mdr_dilemma_ul
 cdir_events_dilemma_choice_details_localised_choice_label_vco_vmp_man_dilemma_ossified_portalFIRST	Oltrepassa la Soglia	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_vmp_man_dilemma_ossified_portalSECOND	Non È Ancora il Momento	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_vmp_man_dilemma_ossified_portalTHIRD	Non Mi Importa	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_brt_alb_dilemma_mananns_favourFIRST	Alberic offre il suo tridente al suo dio, giurando che continuerà a cacciare i nemici di Manann ovunque le tempeste infurino più forte.	true
-cdir_events_dilemma_choice_details_localised_choice_title_vco_brt_alb_dilemma_mananns_favourSECOND	Cadendo in ginocchio, Alberic si umilia davanti al suo dio e prega per il passaggio sicuro delle flotte della Bretonnia.	true
+cdir_events_dilemma_choice_details_localised_choice_title_vco_brt_alb_dilemma_mananns_favourFIRST	Alberico offre il suo tridente al suo dio, giurando che continuerà a cacciare i nemici di Manann ovunque le tempeste infurino più forte.	true
+cdir_events_dilemma_choice_details_localised_choice_title_vco_brt_alb_dilemma_mananns_favourSECOND	Cadendo in ginocchio, Alberico si umilia davanti al suo dio e prega per il passaggio sicuro delle flotte della Bretonnia.	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_arc_dilemma_slayer_kingsFIRST	"Sei libero, demone. Libero di servire come mio animale da soma. Ora vai, cerca tra i cadaveri degli uccisi. Porta indietro qualsiasi cosa di valore trovi."	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_arc_dilemma_slayer_kingsSECOND	"Ho detto che ti avrei liberato, possente demone. Non ho mai detto quando."	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cth_miao_dilemma_sister_rescuedFIRST	Vieni sorella, hai sofferto abbastanza in queste lande immonde. Viaggia con me verso i Giardini del Paradiso. Madre sarà piena di gioia per il tuo ritorno.	true
@@ -30,17 +30,17 @@ cdir_events_dilemma_choice_details_localised_choice_title_vco_ksl_kat_dilemma_ca
 cdir_events_dilemma_choice_details_localised_choice_title_vco_ksl_kat_dilemma_call_for_aidTHIRD	Siamo lo scudo dell'Impero, tutto ciò che sta tra loro e le vaste legioni del Caos. I Conti Elettori litigiosi farebbero bene a ricordarlo. È nel loro interesse reciproco prestarci supporto.	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_skv_mdr_dilemma_ultimate_harvestFIRST	Per lunghi anni, ogni pensiero di Throt, ogni azione, è stata dominata dalla fame rodente. Mentre la polpa divina della Regina Maga raggiunge il suo stomaco ribollente, la sua mente si schiarisce e si rivolge immediatamente al prossimo immondo esperimento. Delle foreste e di coloro al loro interno, Throt non si preoccupa. Che il Caos li prenda.	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_skv_mdr_dilemma_ultimate_harvestSECOND	Mentre la polpa divina della Regina Maga bolle allegramente nel calderone, Throt considera se accumulare la carne divina sia nel miglior interesse del suo clan. Sicuramente altri clan pagherebbero un riscatto regale per avere anche solo una singola fiala del prezioso liquido...	true
-cdir_events_dilemma_choice_details_localised_choice_title_vco_vmp_man_dilemma_ossified_portalFIRST	Devo tornare al Castello Drakenhof e studiare ulteriormente questi libri. Mio sire sicuramente rinuncerà alla sua pretesa una volta che assisterà al mio nuovo potere. Se no... allora subirà lo stesso destino dei Diavoli di Swartzhafen.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_vmp_man_dilemma_ossified_portalFIRST	Devo tornare al Castel Drakenhof e studiare ulteriormente questi libri. Mio sire sicuramente rinuncerà alla sua pretesa una volta che assisterà al mio nuovo potere. Se no... allora subirà lo stesso destino dei Diavoli di Schwartzhafen.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_vmp_man_dilemma_ossified_portalSECOND	Queste dune nascondono ancora molti tesori. I miei affari non sono conclusi qui.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_vmp_man_dilemma_ossified_portalTHIRD	Sylvania al momento non è motivo di preoccupazione. Devo concentrare i miei sforzi altrove.	false
-cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_aza_dilemma_supplicants_comeFIRST	Khazrak Occhio Unico	true
+cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_aza_dilemma_supplicants_comeFIRST	Khazrak il Monocolo	true
 cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_aza_dilemma_supplicants_comeSECOND	Il Re della Bretonnia	true
 cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_aza_dilemma_supplicants_comeTHIRD	La Briarmaven del Dolore	true
-cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_aza_dilemma_supplicants_comeFOURTH	La Regina del Ghiaccio	true
+cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_aza_dilemma_supplicants_comeFOURTH	La Regina dei Ghiacci	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_aza_dilemma_supplicants_comeFIRST	Questo Signore Bestia muggisce forte per tutti da sentire. È un suono di lussuria primordiale, una promessa di molte notti di accoppiamento presto a venire.	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_aza_dilemma_supplicants_comeSECOND	Il Bretonniano ti implora di mozzargli la testa con la sua stessa lama, completamente convinto della giustificazione dell'atto.	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_aza_dilemma_supplicants_comeTHIRD	Una Driade delle foreste si inginocchia davanti a te, mascherata nell'allettante forma di una bellissima elfa snella. Si dice che le sue abilità di seduzione rivaleggino persino con le tue...	true
-cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_aza_dilemma_supplicants_comeFOURTH	La Tzarina di Kislev promette una notte di meraviglia nel suo Palazzo di Ghiaccio. Chiede solo che tu le conceda un erede.	true
+cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_aza_dilemma_supplicants_comeFOURTH	La Zarina di Kislev promette una notte di meraviglia nel suo Palazzo di Ghiaccio. Chiede solo che tu le conceda un erede.	true
 cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_fes_dilemma_lustrian_plagueFIRST	Contamina le Acque	true
 cdir_events_dilemma_choice_details_localised_choice_label_vco_chs_fes_dilemma_lustrian_plagueSECOND	Contamina l'Aria	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_chs_fes_dilemma_lustrian_plagueFIRST	Versa i contenuti del Calderone delle Mille Pustole nel Fiume Reik. Il contagio scorrerà attraverso l'Impero, portando morte e miseria a molti.	true
@@ -67,7 +67,7 @@ cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_cyl_dilemma_fi
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_cyl_dilemma_finest_hourFOURTH	Una grandiosa rappresentazione operistica completa di scenografie elaborate, zombi in costume, e persino un cameo di Cymbals, la scimmia domestica di Cylostra.	true
 cdir_events_dilemma_choice_details_localised_choice_label_vco_brt_rep_dilemma_eternal_warFIRST	La Crociata delle Terre del Sud	true
 cdir_events_dilemma_choice_details_localised_choice_label_vco_brt_rep_dilemma_eternal_warSECOND	La Crociata delle Malelande	true
-cdir_events_dilemma_choice_details_localised_choice_title_vco_brt_rep_dilemma_eternal_warFIRST	Repanse alza la sua spada al cielo e dichiara che i Chevaliers de Lyonesse marciano verso sud, nelle giungle afose delle Terre del Sud. I contadini sussurrano preghiere e tengono stretti i loro amuleti, perché queste terre ricordano fortemente Athel Loren a casa.	true
+cdir_events_dilemma_choice_details_localised_choice_title_vco_brt_rep_dilemma_eternal_warFIRST	Repanse alza la sua spada al cielo e dichiara che i Cavalieri di Lyonesse marciano verso sud, nelle giungle afose delle Terre del Sud. I contadini sussurrano preghiere e tengono stretti i loro amuleti, perché queste terre ricordano fortemente Athel Loren a casa.	true
 cdir_events_dilemma_choice_details_localised_choice_title_vco_brt_rep_dilemma_eternal_warSECOND	Repanse punta la sua lama sacra a nord, in direzione delle Malelande. I Bretonniani non sono estranei ai Pelleverde. Un'opportunità di colpire la loro madrepatria li fa fremere dall'impazienza.	true
 cdir_events_dilemma_choice_details_localised_choice_label_vco_chd_ast_dilemma_old_foeFIRST	Schiavizza Grimgor	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_chd_ast_dilemma_old_foeSECOND	Giustizia Grimgor	false
@@ -110,10 +110,10 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_mar_dilemma_hu
 cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_mar_dilemma_hunting_trophyTHIRD	Bracchus	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_mar_dilemma_hunting_trophyFOURTH	La Bestia Marina di Harkon	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophyFIRST	Lo scheletro riassemblato del grande Carnosauro che gli Scinchi chiamavano 'Gargantulzan' torreggia sulle altre esposizioni. Ci volle il fuoco sostenuto di non meno di tre batterie d'artiglieria per abbatterlo.	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophySECOND	Questo colossale Ratto Orco puzza ancora di morte, nonostante i migliori sforzi del tassidermista. La bestia fu abbattuta da un singolo colpo lacerante di un Luminark di Hysh.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophySECOND	Questo colossale Ratto Orco puzza ancora di morte, nonostante i migliori sforzi del tassidermista. La bestia fu abbattuta da un singolo colpo lacerante di una Luminarca di Hysh.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophyTHIRD	La testa conservata del Drago Nero, Bracchus, fissa dall'alto tutti coloro che entrano nella Sala dei Trofei, il suo orrendo aspetto ancora congelato in un ruggito terrificante.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophyFOURTH	Un esoscheletro di crostaceo iridescente, le cui dimensioni sono paragonabili a quelle di un piccolo edificio, è tutto ciò che rimane del temibile mostro marino che un tempo predava le navi lungo la Costa dei Vampiri.	false
-cdir_events_dilemma_choice_details_localised_choice_label_vco_skv_tre_dilemma_ambush_everpeakFIRST	Prendi la Leadership	false
+cdir_events_dilemma_choice_details_localised_choice_label_vco_skv_tre_dilemma_ambush_everpeakFIRST	Prendi il comando	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_skv_tre_dilemma_ambush_everpeakSECOND	Fingi Fedeltà	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_skv_tre_dilemma_ambush_everpeakFIRST	"Sono il Signore della Guerra Supremo della Vetta Eterna! Se Doomclaw vuole il mio posto, può venire a rivendicarlo!"	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_skv_tre_dilemma_ambush_everpeakSECOND	"Che sfortunata serie di eventi! Oh, se solo Tretch fosse stato lì per salvarli..."	false
@@ -133,7 +133,7 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_dwf_ungr_dilemma_a
 cdir_events_dilemma_choice_details_localised_choice_label_vco_dwf_ungr_dilemma_ambush_dukhyls_forestSECOND	Dissipa la Magia di Drycha	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_dwf_ungr_dilemma_ambush_dukhyls_forestFIRST	"Gli elgi hanno ritenuto opportuno gettare la loro sorte con gli spiriti traditori del bosco. Ora pagano il prezzo per la loro follia!"	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_dwf_ungr_dilemma_ambush_dukhyls_forestSECOND	Ungrim colpisce i suoi bracciali runici insieme, scatenando un potente scoppio di magia che libera gli Elfi dalla stregoneria di Drycha.	false
-cdir_events_dilemma_choice_details_localised_choice_label_vco_vmp_vla_dilemma_last_standFIRST	Risveglia i Morti	false
+cdir_events_dilemma_choice_details_localised_choice_label_vco_vmp_vla_dilemma_last_standFIRST	Evocazione dei Morti	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_vmp_vla_dilemma_last_standSECOND	Saccheggia le Volte	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_vmp_vla_dilemma_last_standFIRST	"Dobbiamo rifornire i nostri numeri per le guerre a venire. Cercate i loro morti e liberateli dalle loro tombe!"	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_vmp_vla_dilemma_last_standSECOND	"Le nostre casse sono vuote. Dobbiamo saccheggiare la ricchezza della montagna, prima di tutto."	false
@@ -149,7 +149,7 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_skv_mor_dilemma_cr
 cdir_events_dilemma_choice_details_localised_choice_label_vco_skv_mor_dilemma_crimson_conspiraciesSECOND	Servi Gnawdwell	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_skv_mor_dilemma_crimson_conspiraciesFIRST	Tali deliri di grandezza possono venire solo da uno Skaven che è vissuto troppo a lungo. È giunto il momento per il Clan Mors di avere un nuovo Re della Guerra Generale-Tiranno!	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_skv_mor_dilemma_crimson_conspiraciesSECOND	Grande sarà lo spargimento di sangue a venire. Queek è pronto a massacrare tutti coloro che osano opporsi al nuovo regime.	false
-cdir_events_dilemma_choice_details_localised_choice_label_vco_def_malus_dilemma_mirror_mirrorFIRST	Darkblade Sfidante	false
+cdir_events_dilemma_choice_details_localised_choice_label_vco_def_malus_dilemma_mirror_mirrorFIRST	Lamanera Sfidante	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_malus_dilemma_mirror_mirrorSECOND	Schiavo Obbediente	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_malus_dilemma_mirror_mirrorFIRST	"Tz'arkan ha ragione. Non servirò più oltre!"	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_malus_dilemma_mirror_mirrorSECOND	Un altro sorso dal suo elisir, e il demone è imbavagliato... per ora.	false
@@ -204,7 +204,7 @@ cdir_events_dilemma_choice_details_localised_choice_title_vco_skv_skrolk_dilemma
 cdir_events_dilemma_choice_details_localised_choice_label_vco_bst_kha_dilemma_borisFIRST	Uccidilo	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_bst_kha_dilemma_borisSECOND	Risparmialo	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_bst_kha_dilemma_borisFIRST	Quante frustate può sopportare il Vecchio Lupo? È tempo di scoprirlo.	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_bst_kha_dilemma_borisSECOND	Perché concedere a Todbringer la pietà della morte? Lascialo andare, a vagare cieco e solo finché non arrivino i Tempi della Fine.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_bst_kha_dilemma_borisSECOND	Perché concedere a Todbringer la pietà della morte? Lascialo andare, a vagare cieco e solo finché non arrivi la Fine dei Tempi.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_bst_kha_dilemma_hashutFIRST	Servi il Dio Toro	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_bst_kha_dilemma_hashutSECOND	Sfida il Dio Toro	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_bst_kha_dilemma_hashutFIRST	Khazrak fissa il toro per quella che sembra un'eternità, ma alla fine abbassa la testa in sottomissione.	false
@@ -239,7 +239,7 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lokhir_great_g
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lokhir_great_game_choose_target_dilemmaSECOND	Norsca	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lokhir_great_game_choose_target_dilemmaTHIRD	Bretonnia	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lokhir_great_game_choose_target_dilemmaFOURTH	L'Impero	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lokhir_great_game_choose_target_dilemmaFIRST	Le antiche piramidi dei Re delle Tombe sono piene di mucchi d'oro e gemme preziose, ma aggirare le loro difese arcane non sarà un'impresa da poco.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lokhir_great_game_choose_target_dilemmaFIRST	Le antiche piramidi dei Re dei Sepolcri sono piene di mucchi d'oro e gemme preziose, ma aggirare le loro difese arcane non sarà un'impresa da poco.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lokhir_great_game_choose_target_dilemmaSECOND	Il nord gelido è la casa dei Norscani, bruti ben muscolosi che si venderanno a caro prezzo nei mercati degli schiavi.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lokhir_great_game_choose_target_dilemmaTHIRD	Le terre verdeggianti della Bretonnia sono mature per la conquista, ma è all'interno dei loro castelli di pietra dove si trova la parte del leone del bottino.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lokhir_great_game_choose_target_dilemmaFOURTH	Sotto la leadership effeminata dell'Imperatore Karl Franz, le squallide cittadine del Vecchio Mondo saranno prede facili.	false
@@ -253,22 +253,22 @@ cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lokhir_dilemma
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lokhir_dilemma_game_reavers_defeatSECOND	Quando giochi al Gioco dei Predoni, vinci o muori!	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_everchosens_summonsFIRST	Un Patto di Sangue e Anime	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_everchosens_summonsSECOND	Rifiuta il Re dai Tre Occhi	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_everchosens_summonsFIRST	Una scelta saggia. Meglio essere parte della grande invasione - combattere al fianco del Prescelto - che essere spazzati via prima ancora che inizi.	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_everchosens_summonsSECOND	Se i Tempi della Fine arrivano, dovresti essere tu a portarli! Perché essere subalterno a questo sciocco presuntuoso? Rifiuta la sua offerta e non curarti della sua ira.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_everchosens_summonsFIRST	Una scelta saggia. Meglio essere parte della grande invasione - combattere al fianco del Prescelto Eterno - che essere spazzati via prima ancora che inizi.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_everchosens_summonsSECOND	Se la Fine dei Tempi arriva, dovresti essere tu a portarla! Perché essere subalterno a questo sciocco presuntuoso? Rifiuta la sua offerta e non curarti della sua ira.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_final_challengeFIRST	Rivendica il Manto	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_final_challengeSECOND	Respingi gli Dei	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_final_challengeFIRST	Mentre Be'lakor abbassa la Corona del Dominio sulla sua fronte, Wulfrik sente il potere scorrere attraverso la sua carne, bruciando via la maledizione che lo ha perseguitato per così tanto tempo. Quando si solleva, è come il Vero Prescelto – colui che guiderà le schiere del Caos nell'età finale del mondo.	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_final_challengeSECOND	Lascia che gli dei si lamentino e infurino; a Wulfrik non importa. In piedi sopra il Prescelto caduto, giura che il mondo finirà alle sue condizioni – e al suo tempo – senza il guinzaglio di alcun dio al suo collo.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_final_challengeSECOND	Lascia che gli dei si lamentino e infurino; a Wulfrik non importa. In piedi sopra il Prescelto Eterno caduto, giura che il mondo finirà alle sue condizioni – e al suo tempo – senza il guinzaglio di alcun dio al suo collo.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_end_times_allyFIRST	Catai	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_end_times_allySECOND	Il Vecchio Mondo	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_end_times_allyTHIRD	Montagne del Margine del Mondo	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_nor_wul_dilemma_end_times_allyFOURTH	Naggaroth	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_end_times_allyFIRST	Oltre il Grande Bastione giace una terra ricca e antica matura per il saccheggio – e nessuna carenza di bestie strane e meravigliose per il Vagabondo da cacciare.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_end_times_allySECOND	I meridionali sono diventati molli dietro le loro mura. Coloro che non induriscono i loro corpi contro il diluvio sono destinati ad essere spazzati via da esso. Lo impareranno, abbastanza presto.	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_end_times_allyTHIRD	Non importa quanto in profondità scavino i Nani, non c'è modo di nascondersi dai Tempi della Fine. Wulfrik li trascinerà dall'oscurità e li porterà urlando nell'ultima luce.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_end_times_allyTHIRD	Non importa quanto in profondità scavino i Nani, non c'è modo di nascondersi dalla Fine dei Tempi. Wulfrik li trascinerà dall'oscurità e li porterà urlando nell'ultima luce.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_nor_wul_dilemma_end_times_allyFOURTH	Gli Elfi sono troppo assorti nella loro meschina guerra civile per montare qualsiasi difesa efficace. Impareranno cosa succede a coloro che voltano le spalle al loro nemico.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_mar_dilemma_hunting_trophyFIFTH	Guardiano delle Pozze Sacre	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophyFIFTH	Il cadavere carbonizzato di un Uomo-Albero, la sua corteccia incisa in cento punti, siede contro il muro lontano della Sala dei Trofei. Il suo petto è stato svuotato e scolpito in un liscio trono di quercia, e il suo volto rimane congelato in un urlo finale di agonia.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophyFIFTH	Il cadavere carbonizzato di un Uomoalbero, la sua corteccia incisa in cento punti, siede contro il muro lontano della Sala dei Trofei. Il suo petto è stato svuotato e scolpito in un liscio trono di quercia, e il suo volto rimane congelato in un urlo finale di agonia.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_mar_dilemma_hunting_trophySIXTH	Arsenale Demoniaco	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_mar_dilemma_hunting_trophySIXTH	Un tetro assortimento di lame forgiate da demoni e reliquie arcane giacciono disposte sotto vetro rinforzato, ogni pezzo sequestrato dopo che il suo portatore si è dissolto di nuovo nell'etere. Molti tremano o brillano di una luce sinistra, come se qualche frammento del demone rimanesse ancora intrappolato all'interno.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lok_dilemma_gr_tomb_king_ambushFIRST	Taglia la Corda e Scappa	false
@@ -276,7 +276,7 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lok_dilemma_gr
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lok_dilemma_gr_tomb_king_ambushTHIRD	Scatena le Bestie	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lok_dilemma_gr_tomb_king_ambushFOURTH	Gira e Combatti	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lok_dilemma_gr_tomb_king_ambushFIRST	I morti non si stancano, e persino Lokhir sa quando la marea è cambiata. Meglio svanire oltre l'orizzonte che essere inchiodati tra due rivali.	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lok_dilemma_gr_tomb_king_ambushSECOND	Il Conclave Oscuro può operare le sue magie per fermare i Re delle Tombe sul posto – ma tale operazione richiederà il sangue vitale di molti schiavi.	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lok_dilemma_gr_tomb_king_ambushSECOND	Il Conclave Oscuro può operare le sue magie per fermare i Re dei Sepolcri sul posto – ma tale operazione richiederà il sangue vitale di molti schiavi.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lok_dilemma_gr_tomb_king_ambushTHIRD	Il nostro serraglio di orrori famelici ci comprerà il tempo necessario per seminare i nostri inseguitori, ma rimpiazzare tali perdite non sarà un'impresa da poco.	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_def_lok_dilemma_gr_tomb_king_ambushFOURTH	Questi miserabili immortali non sono motivo di preoccupazione. Facci virare!	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_def_lok_dilemma_gr_norsca_ambushFIRST	Taglia la Corda e Scappa	false
@@ -455,8 +455,8 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_cth_bha_dilemma_zh
 cdir_events_dilemma_choice_details_localised_choice_label_vco_cth_bha_dilemma_zhao_ogresSECOND	Placa gli Ogre	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cth_bha_dilemma_zhao_ogresFIRST	La Tigre Bianca ha ragione. Non ci si può fidare dei selvaggi per la difesa dell'Impero Celeste. Fate risuonare i tamburi di guerra; marceremo sulle montagne!	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cth_bha_dilemma_zhao_ogresSECOND	Il pragmatismo del Drago di Ferro prevale. Inviate carovane cariche d'oro e bestiame ai tiranni, e rivolgete la loro fame insaziabile contro i nostri veri nemici.	false
-cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_dreadfleet_swordfyshFIRST	Recluta Aranessa Saltspite 	false
-cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_dreadfleet_swordfyshFIRST	"Mi sei scappata una volta, Saltspite. Ma questa volta Manann non potrà salvarti!"	false
+cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_dreadfleet_swordfyshFIRST	Recluta Aranessa Sprezzodimare 	false
+cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_dreadfleet_swordfyshFIRST	"Mi sei scappata una volta, Sprezzodimare. Ma questa volta Manann non potrà salvarti!"	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_dreadfleet_skabrusFIRST	Recluta il Signore della Guerra Skretch	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_dreadfleet_skabrusFIRST	"Stromfels ha cercato di reclamarti, ma ora sei mio, verme. Servimi bene, e tutta la pietra warp che potresti mai desiderare sarà tua!"	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_dreadfleet_black_krakenFIRST	Recluta Tordrek Hackhart	false
@@ -469,13 +469,13 @@ cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctil
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_noctilus_tides_of_timeFIRST	Il Conte Noctilus concederà a Sigmar il Bacio di Sangue, impedendo così la fondazione dell'Impero degli Uomini.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctilus_tides_of_timeSECOND	Gilles l'Unificatore	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_noctilus_tides_of_timeSECOND	Il Conte Noctilus abbatterà il Sacremor prima che possa fondare la Bretonnia.	false
-cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctilus_tides_of_timeTHIRD	Archaon l'Eletto	false
+cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctilus_tides_of_timeTHIRD	Archaon il Prescelto Eterno	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_noctilus_tides_of_timeTHIRD	Il Conte Noctilus impedirà a Diederick Kastner di cadere nel Caos.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctilus_tides_of_timeFOURTH	Nagash – il Grande Necromante	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_noctilus_tides_of_timeFOURTH	Il Conte Noctilus impedirà la resurrezione di Nagash nell'epoca attuale.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctilus_tides_of_timeFIFTH	Tehenhauin – il Profeta di Sotek	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_noctilus_tides_of_timeFIFTH	Il Conte Noctilus assassinerà il Profeta di Sotek. Senza la sua influenza, Lustria cadrà in mano agli Skaven.	false
-cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctilus_tides_of_timeSIXTH	Thorgrim Portatore di Rancore	false
+cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_noctilus_tides_of_timeSIXTH	Thorgrim Portarancore	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_noctilus_tides_of_timeSIXTH	Il Conte Noctilus manipolerà gli eventi per provocare la caduta del Karaz Ankor e rafforzare i loro parenti orientali.	false
 cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_dilemma_cylostra_undersea_encounterFIRST	Continua	false
 cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_dilemma_cylostra_undersea_encounterFIRST	Sarebbe potuta andare molto peggio...	false

@@ -43,7 +43,7 @@ victory_types_display_name_vco_victory_type_alternative_3_miscelany	Percorso III
 victory_types_display_name_vco_victory_type_alternative_3_naval_supremacy	Percorso III - Supremazia Navale	true
 victory_types_display_name_vco_victory_type_alternative_3_threat_elimination	Percorso III - Eliminazione delle Minacce	true
 victory_types_display_name_vco_victory_type_alternative_3_unification	Percorso III - Unificazione	true
-victory_types_display_name_vco_victory_type_brt_bdx_1_alberic_grail_quest	Percorso I - La Ricerca del Graal di Alberic	true
+victory_types_display_name_vco_victory_type_brt_bdx_1_alberic_grail_quest	Percorso I - La Ricerca del Graal di Alberico	true
 victory_types_display_name_vco_victory_type_brt_bdx_2_no_ocean_for_dead_men	Percorso II - Nessun Oceano per Uomini Morti	true
 victory_types_display_name_vco_victory_type_brt_bdx_3_home_sweet_home	Percorso III - Casa Dolce Casa	true
 victory_types_display_name_vco_victory_type_bst_tau_1_banebeast_naggaroth	Percorso I - Bestia Maledetta di Naggaroth	true
@@ -51,7 +51,7 @@ victory_types_display_name_vco_victory_type_bst_tau_2_beastpaths_ruin	Percorso I
 victory_types_display_name_vco_victory_type_bst_tau_3_heart_dark	Percorso III - Il Cuore dell'Oscurità	true
 victory_types_display_name_vco_victory_type_chs_arc_1_beginning_end	Percorso I - L'Inizio della Fine	true
 victory_types_display_name_vco_victory_type_chs_arc_2_slayer_kings	Percorso II - Uccisore di Re	true
-victory_types_display_name_vco_victory_type_chs_arc_3_end_times	Percorso III - I Tempi della Fine	true
+victory_types_display_name_vco_victory_type_chs_arc_3_end_times	Percorso III - La Fine dei Tempi	true
 victory_types_display_name_vco_victory_type_cst_sar_1_captain_of_the_swordfysh	Percorso I - Mari Rossi Sotto Cieli Rossi	true
 victory_types_display_name_vco_victory_type_cst_sar_2_daughter_of_manann	Percorso II - Figlia di Manann	true
 victory_types_display_name_vco_victory_type_cst_sar_3_dead_man_s_vengeance	Percorso III - Vendetta dell'Uomo Morto	true
@@ -82,7 +82,7 @@ victory_types_display_name_vco_victory_type_def_gan_2_suffer_not_another_queen	P
 victory_types_display_name_vco_victory_type_def_gan_3_eternity_awaits	Percorso III - Il Viaggio di Ritorno	true
 victory_types_display_name_vco_victory_type_dwf_gro_1_malekith_grudge	Percorso I - Il Rancore Finale di Snorri Whitebeard	true
 victory_types_display_name_vco_victory_type_dwf_gro_2_high_elf_decision	Percorso II - Il Destino degli Elfi	true
-victory_types_display_name_vco_victory_type_dwf_gro_3_age_reckoning	Percorso III - L'Era della Resa dei Conti	true
+victory_types_display_name_vco_victory_type_dwf_gro_3_age_reckoning	Percorso III - L'Era della Punizione	true
 victory_types_display_name_vco_victory_type_economic	Vittoria Economica	true
 victory_types_display_name_vco_victory_type_emp_kar_1_protector_empire	Percorso I - Protettore dell'Impero	true
 victory_types_display_name_vco_victory_type_emp_kar_2_defier_dark	Percorso II - Sfidante dell'Oscurità	true
@@ -93,7 +93,7 @@ victory_types_display_name_vco_victory_type_emp_the_3_it_is_round	Percorso III -
 victory_types_display_name_vco_victory_type_grn_gri_1_boss_east	Percorso I - Il Re della Montagna	true
 victory_types_display_name_vco_victory_type_grn_gri_2_burn_badlands	Percorso II - Zpetzatore di Katene	true
 victory_types_display_name_vco_victory_type_grn_gri_3_unfinished_business	Percorso III - Oltre il Bastione	true
-victory_types_display_name_vco_victory_type_hef_tyr_1_defender_ulthuan	Percorso I - Difensore di Ulthuan	true
+victory_types_display_name_vco_victory_type_hef_tyr_1_defender_ulthuan	Percorso I - Difensore dell'Ulthuan	true
 victory_types_display_name_vco_victory_type_hef_tyr_2_love_and_war	Percorso II - In Amore e in Guerra Tutto È Lecito	true
 victory_types_display_name_vco_victory_type_hef_tyr_3_fate_of_the_soul	Percorso III - Il Destino dell'Anima	true
 victory_types_display_name_vco_victory_type_kho_ska_1_great_game	Percorso I - Il Grande Gioco	true
@@ -147,7 +147,7 @@ victory_types_display_name_vco_victory_type_ogr_skr_2_age_of_ogres	Percorso II -
 victory_types_display_name_vco_victory_type_ogr_skr_2_age_of_ogres_roc	Percorso II - Arriva il Massacratore	true
 victory_types_display_name_vco_victory_type_ogr_skr_3_hunger_power	Percorso III - Sotterranea	true
 victory_types_display_name_vco_victory_type_ogr_skr_3_hunger_power_roc	Percorso III - Sotterranea	true
-victory_types_display_name_vco_victory_type_short	Vittoria di Campagna Breve	true
+victory_types_display_name_vco_victory_type_short	Vittoria campagna breve	true
 victory_types_display_name_vco_victory_type_skv_mdr_1_yes_yes_prepare_the_lab	Percorso I - La Conquista di Norsca	true
 victory_types_display_name_vco_victory_type_skv_mdr_2_the_vermintide_comes	Percorso II - Per Chi Suona la Campana	true
 victory_types_display_name_vco_victory_type_skv_mdr_3_the_frozen_dead	Percorso III - Il Raccolto Supremo	true
@@ -192,7 +192,7 @@ victory_types_display_name_vco_victory_type_chs_vil_1_the_reckoning	Percorso I -
 victory_types_display_name_vco_victory_type_chs_vil_2_puppet_state	Percorso II - Stato Fantoccio	true
 victory_types_display_name_vco_victory_type_chs_vil_3_yueyins_diamond	Percorso III - Il Diamante di Yueyin	true
 victory_types_display_name_vco_victory_type_chs_vil_1_the_reckoning_roc	Percorso I - La Resa dei Conti	true
-victory_types_display_name_vco_victory_type_chs_vil_2_master_puppets_roc	Percorso II - Maestro di Marionette	true
+victory_types_display_name_vco_victory_type_chs_vil_2_master_puppets_roc	Percorso II - Burattinaio	true
 victory_types_display_name_vco_victory_type_chs_vil_3_doubters_folly_roc	Percorso III - La Follia del Dubbioso	true
 victory_types_display_name_vco_victory_type_chs_val_1_blood_snow	Percorso I - Sangue nella Neve	true
 victory_types_display_name_vco_victory_type_chs_val_2_bringer_glory	Percorso II - Portatore di Gloria	true
@@ -213,7 +213,7 @@ victory_types_display_name_vco_victory_type_brt_rep_1_desert_crusades	Percorso I
 victory_types_display_name_vco_victory_type_brt_rep_2_cleansing_the_land	Percorso II - Purificare la Terra	true
 victory_types_display_name_vco_victory_type_brt_rep_3_lyonesse_lawbringer	Percorso III - Il Portatore della Legge di Lyonesse	true
 victory_types_display_name_vco_victory_type_chd_ast_1_steel_sky	Percorso I - Sotto un Cielo d'Acciaio	true
-victory_types_display_name_vco_victory_type_chd_ast_2_the_culling	Percorso II - L'Abbattimento	true
+victory_types_display_name_vco_victory_type_chd_ast_2_the_culling	Percorso II - Il Massacro	true
 victory_types_display_name_vco_victory_type_chd_ast_3_hashut_wakes	Percorso III - Hashut Si Sveglia	true
 victory_types_display_name_vco_victory_type_chd_dra_1_show_of_strength	Percorso I - Una Dimostrazione di Forza	true
 victory_types_display_name_vco_victory_type_chd_dra_2_trial_by_fire	Percorso II - Prova del Fuoco	true
@@ -222,7 +222,7 @@ victory_types_display_name_vco_victory_type_chd_zha_1_storms_end	Percorso I - Fi
 victory_types_display_name_vco_victory_type_chd_zha_2_the_harrowing	Percorso II - Lo Strazio	true
 victory_types_display_name_vco_victory_type_chd_zha_3_hashuts_ascent	Percorso III - L'Ascesa di Hashut	true
 victory_types_display_name_vco_victory_type_chd_ast_1_steel_sky_roc	Percorso I - Sotto un Cielo d'Acciaio	true
-victory_types_display_name_vco_victory_type_chd_ast_2_the_culling_roc	Percorso II - L'Abbattimento	true
+victory_types_display_name_vco_victory_type_chd_ast_2_the_culling_roc	Percorso II - Il Massacro	true
 victory_types_display_name_vco_victory_type_chd_ast_3_hashut_wakes_roc	Percorso III - Hashut Si Sveglia	true
 victory_types_display_name_vco_victory_type_chd_dra_1_show_of_strength_roc	Percorso I - Una Dimostrazione di Forza	true
 victory_types_display_name_vco_victory_type_chd_dra_2_trial_by_fire_roc	Percorso II - Prova del Fuoco	true
@@ -233,7 +233,7 @@ victory_types_display_name_vco_victory_type_chd_zha_3_hashuts_ascent_roc	Percors
 victory_types_display_name_vco_victory_type_emp_vol_1_restless_dunes	Percorso I - Le Dune Irrequiete	true
 victory_types_display_name_vco_victory_type_emp_vol_2_face_your_daemons	Percorso II - Affronta i Tuoi Demoni	true
 victory_types_display_name_vco_victory_type_emp_vol_3_bibliophobe	Percorso III - Bibliofobo	true
-victory_types_display_name_vco_victory_type_chs_bel_1_shadows_albion	Percorso I - Ombre su Albion	true
+victory_types_display_name_vco_victory_type_chs_bel_1_shadows_albion	Percorso I - Ombre su Albione	true
 victory_types_display_name_vco_victory_type_chs_bel_2_no_strings_on_me	Percorso II - Non Ho Fili su di Me	true
 victory_types_display_name_vco_victory_type_chs_bel_3_aetherophasic_engine	Percorso III - Il Tornio delle Anime	true
 victory_types_display_name_vco_victory_type_bst_mal_1_badlands_bloodground	Percorso I - Sangue nelle Malelande	true
@@ -258,7 +258,7 @@ victory_types_display_name_vco_victory_type_lzd_nak_3_the_wanderer	Percorso III 
 victory_types_display_name_vco_victory_type_skv_esh_1_shadow_and_blade	Percorso I - L'Ombra e la Lama	true
 victory_types_display_name_vco_victory_type_skv_esh_2_knives_in_the_dark	Percorso II - Coltelli nell'Oscurità	true
 victory_types_display_name_vco_victory_type_skv_esh_3_year_of_the_rat	Percorso III - Anno del Ratto	true
-victory_types_display_name_vco_victory_type_dwf_ung_1_last_slayer_king	Percorso I - L'Ultimo Re Ammazzatroci	true
+victory_types_display_name_vco_victory_type_dwf_ung_1_last_slayer_king	Percorso I - L'Ultimo Re Sventratore	true
 victory_types_display_name_vco_victory_type_dwf_ung_2_wayward_sons	Percorso II - Figli Smarriti	true
 victory_types_display_name_vco_victory_type_dwf_ung_3_reunification	Percorso III - Riunificazione	true
 victory_types_display_name_vco_victory_type_vmp_vla_1_fourth_vampire_war	Percorso I - La Quarta Guerra dei Vampiri	true
@@ -279,7 +279,7 @@ victory_types_display_name_vco_victory_type_dwf_bel_3_karak_eight_peaks	Percorso
 victory_types_display_name_vco_victory_type_grn_ska_1_worlds_edge_warlord	Percorso I - Signore della Guerra del Margine del Mondo	true
 victory_types_display_name_vco_victory_type_grn_ska_2_squig_feast	Percorso II - Una Crociata Culinaria	true
 victory_types_display_name_vco_victory_type_grn_ska_3_karak_eight_peaks	Percorso III - La Guerra per le Otto Cime	true
-victory_types_display_name_vco_victory_type_skv_mor_1_the_chorus_grows	Percorso I - Prenditeste	true
+victory_types_display_name_vco_victory_type_skv_mor_1_the_chorus_grows	Percorso I - Mozzateste	true
 victory_types_display_name_vco_victory_type_skv_mor_2_withering_idol	Percorso II - L'Idolo Appassente	true
 victory_types_display_name_vco_victory_type_skv_mor_3_karak_eight_peaks	Percorso III - La Guerra per le Otto Cime	true
 victory_types_display_name_vco_victory_type_def_hag_1_shadow_blade	Percorso I - L'Ombra e la Lama	true
@@ -295,7 +295,7 @@ victory_types_display_name_vco_victory_type_dwf_thogrim_1_black_dwarf	Percorso I
 victory_types_display_name_vco_victory_type_dwf_thogrim_2_badlands_bash	Percorso II - La Grande Resa dei Conti	true
 victory_types_display_name_vco_victory_type_dwf_thogrim_3_age_of_reckoning	Percorso III - L'Era della Rivendicazione	true
 victory_types_display_name_vco_victory_type_emp_bal_1_southern_realms	Percorso I - Oltre la Strada dell'Avorio	true
-victory_types_display_name_vco_victory_type_emp_bal_2_search_badlands	Percorso II - Le Pietre di Potere	true
+victory_types_display_name_vco_victory_type_emp_bal_2_search_badlands	Percorso II - Le Pietre del Potere	true
 victory_types_display_name_vco_victory_type_emp_bal_3_auric_bastion	Percorso III - La Sottile Linea d'Oro	true
 victory_types_display_name_vco_victory_type_nur_tam_1_cathay	Percorso I - Signore della Putrefazione dell'Estremo Oriente	true
 victory_types_display_name_vco_victory_type_nur_tam_2_mountains_of_mourn	Percorso II - Portatore di Desolazione	true
@@ -347,7 +347,7 @@ victory_types_display_name_vco_victory_type_grn_aza_2_winters_end	Percorso II - 
 victory_types_display_name_vco_victory_type_grn_aza_3_whispers_crown	Percorso III - Sussurri della Corona	true
 victory_types_display_name_vco_victory_type_grn_gor_1_old_times_sake	Percorso I - Per i Vecchi Tempi	true
 victory_types_display_name_vco_victory_type_grn_gor_2_blood_badlands	Percorso II - Sangue nelle Malelande	true
-victory_types_display_name_vco_victory_type_grn_gor_3_southern_realms	Percorso III - La Marea Verde	true
+victory_types_display_name_vco_victory_type_grn_gor_3_southern_realms	Percorso III - L'Ondata Verde	true
 victory_types_display_name_vco_victory_type_kho_sku_1_lustria_lizardmen	Percorso I - La Caduta di Lustria	true
 victory_types_display_name_vco_victory_type_kho_sku_2_star_metal_forge	Percorso II - Forgiato nel Fuoco	true
 victory_types_display_name_vco_victory_type_kho_sku_3_sorcerer_slaughter	Percorso III - Il Raccolto dei Teschi	true
@@ -399,9 +399,9 @@ victory_types_display_name_vco_victory_type_nor_say_3	Percorso III	true
 victory_types_display_name_vco_victory_type_nor_wul_1_lustria	Percorso I - Il Nuovo Mondo	true
 victory_types_display_name_vco_victory_type_nor_wul_2_eternal_challenger	Percorso II - Lo Sfidante Eterno	true
 victory_types_display_name_vco_victory_type_nor_wul_3_sea_fang	Percorso III - Mari Rossi Sotto Cieli Rossi	true
-victory_types_display_name_vco_victory_type_cst_sar_1_press_gang	Percorso I - Regina dei Reami Meridionali	true
+victory_types_display_name_vco_victory_type_cst_sar_1_press_gang	Percorso I - Regina dei Regni Meridionali	true
 victory_types_display_name_vco_victory_type_cst_sar_2_southlands_soujourn	Percorso II - La Marea Nera	true
-victory_types_display_name_vco_victory_type_cst_sar_3_norsca_vengeance	Percorso III - Saltspite	true
+victory_types_display_name_vco_victory_type_cst_sar_3_norsca_vengeance	Percorso III - Sprezzodimare	true
 victory_types_display_name_vco_victory_type_cth_bha_1_ogres	Percorso I - In agguato sui Pendii	true
 victory_types_display_name_vco_victory_type_cth_bha_2_chaos_dwarfs	Percorso II - Spezzacatene	true
 victory_types_display_name_vco_victory_type_cth_bha_3_cathay	Percorso III - La Profezia	true

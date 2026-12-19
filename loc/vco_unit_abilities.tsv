@@ -8,7 +8,7 @@ unit_abilities_tooltip_text_vco_wh3_main_army_abilities_fozzriks_verdant_burst	L
 unit_abilities_onscreen_name_vco_lord_abilities_lustrian_concoction	Intrugli Lustriani	false
 unit_abilities_tooltip_text_vco_lord_abilities_lustrian_concoction	Una potente miscela di umori estratti di larve Itxi, foglie schiacciate di Loto della Giungla e piume di Coatl garantisce a chi la beve rinnovata vitalità e una padronanza impareggiabile dei Venti della Magia... almeno finché gli effetti non svaniscono.	false
 unit_abilities_onscreen_name_vco_lord_abilities_cathayan_concoction	Intrugli del Catai	false
-unit_abilities_tooltip_text_vco_lord_abilities_cathayan_concoction	Una potente miscela di corno di Ki-rin in polvere, denti schiacciati di Leone di Giada e piume di Uomini Corvo d'Onice garantisce a chi la beve rinnovata vitalità e una padronanza impareggiabile dei Venti della Magia... almeno finché gli effetti non svaniscono.	false
+unit_abilities_tooltip_text_vco_lord_abilities_cathayan_concoction	Una potente miscela di corno di Ki-rin in polvere, denti schiacciati di Leone di Giada e piume di Uomini corvo di onice garantisce a chi la beve rinnovata vitalità e una padronanza impareggiabile dei Venti della Magia... almeno finché gli effetti non svaniscono.	false
 unit_abilities_onscreen_name_vco_unit_passive_everqueens_touch	Tocco della Regina Eterna	false
 unit_abilities_tooltip_text_vco_unit_passive_everqueens_touch	Il tocco di Alarielle, così lenitivo per i puri di cuore, è anatema per coloro che hanno anche solo una macchia di corruzione nei loro cuori.	false
 unit_abilities_onscreen_name_vco_lord_passive_withering_idol	Impulso Appassente	false
@@ -23,7 +23,7 @@ unit_abilities_onscreen_name_vco_effect_army_ability_soteks_wrath	Ira di Sotek	f
 unit_abilities_tooltip_text_vco_effect_army_ability_soteks_wrath	Il veleno di Sotek spruzza dai cieli, condannando i nemici del Culto Rosso a una morte lenta e agonizzante.	false
 unit_abilities_onscreen_name_vco_effect_army_ability_crimson_crusade	Crociati Cremisi	false
 unit_abilities_tooltip_text_vco_effect_army_ability_crimson_crusade	Evocata sul campo di battaglia dall'impressionante potere della Rete Geomantica, questa coorte di Creste Rosse è pronta a fare la volontà del Profeta.	false
-unit_abilities_additional_ui_effects_localised_text_vco_army_ability_summon_red_crests	[[col:green]]Evoca un'unità di Scinchi Cresta Rossa[[/col]]	false
+unit_abilities_additional_ui_effects_localised_text_vco_army_ability_summon_red_crests	[[col:green]]Evoca un'unità di Scinchi a cresta rossa[[/col]]	false
 unit_abilities_onscreen_name_vco_effect_ability_writhing_swarm	Sciame Contorto	false
 unit_abilities_tooltip_text_vco_effect_ability_writhing_swarm	Una massa contorta di serpenti fuoriesce dalle giunture arrugginite del Golem di Ferro, le loro zanne gocciolanti che affondano profonde nella carne tenera.	false
 unit_abilities_onscreen_name_vco_effect_ability_cleansing_blast	Onda Purificatrice	false
@@ -40,38 +40,38 @@ unit_abilities_onscreen_name_vco_effect_ability_eldritch_summoning	Evocazione Ar
 unit_abilities_tooltip_text_vco_effect_ability_eldritch_summoning	Il potere arcano del Motore del Mondo traghetta la Fratellanza Pestilenziale attraverso vaste distanze in un batter d'occhio.	false
 unit_abilities_onscreen_name_vco_effect_ability_miasmic_aura	Aura Miasmatica	false
 unit_abilities_tooltip_text_vco_effect_ability_miasmic_aura	L'aura pestilenziale di Lord Skrolk è ora così potente che persino stare in sua presenza è sufficiente a indurre accessi di conati emorragici.	false
-unit_abilities_additional_ui_effects_localised_text_vco_army_ability_summon_plague_censer_bearers	[[col:green]]Evoca un'unità di Monaci della Pestilenza Portatori di Incensiere[[/col]]	false
+unit_abilities_additional_ui_effects_localised_text_vco_army_ability_summon_plague_censer_bearers	[[col:green]]Evoca un'unità di Monaci della Peste Portatori di Incensiere[[/col]]	false
 unit_abilities_onscreen_name_vco_greasus_ironguts_darkforged_blades	Lame Forgiate nell'Oscurità	false
 unit_abilities_tooltip_text_vco_greasus_ironguts_darkforged_blades	Forgiate dai Fucinaldemoni delle Terre Oscure, queste armi del terrore esploderanno in fiamme una volta che sono intrise del sangue del nemico.	false
 unit_abilities_onscreen_name_vco_greasus_effect_ability_hell_on_wheels	Inferno su Ruote	false
 unit_abilities_tooltip_text_vco_greasus_effect_ability_hell_on_wheels	Dopo aver montato un motore demoniaco sul retro del suo carro, l'Overtiranno può lanciarsi attraverso distanze incredibili.	false
 unit_abilities_onscreen_name_vco_ogr_skr_custom_ability_gnoblar_bloodthirsty	Frenesia di Sangue	false
-unit_abilities_tooltip_text_vco_ogr_skr_custom_ability_gnoblar_bloodthirsty	La fame vorace della Grande Fauci domina le menti semplici degli Gnoblar, spingendoli a una frenesia omicida.	false
+unit_abilities_tooltip_text_vco_ogr_skr_custom_ability_gnoblar_bloodthirsty	La fame vorace delle Grandi Fauci domina le menti semplici degli Gnoblar, spingendoli a una frenesia omicida.	false
 unit_abilities_onscreen_name_vco_ogr_skr_custom_ability_hungry_tide	Marea Affamata	false
 unit_abilities_tooltip_text_vco_ogr_skr_custom_ability_hungry_tide	La Fauci del Mare vomita un torrente di acqua marina per spazzare via i nemici di Skrag.	false
 unit_abilities_onscreen_name_vco_ogr_skr_custom_ability_spiked_carapace	Carapace Spinato	false
 unit_abilities_tooltip_text_vco_ogr_skr_custom_ability_spiked_carapace	Questi Gorger sono protetti da un carapace spesso tempestato di dozzine di spine uncinate.	false
 unit_abilities_onscreen_name_vco_khazrak_effect_alluring_glamour	Fascino Seducente	false
 unit_abilities_tooltip_text_vco_khazrak_effect_alluring_glamour	"Posso darti ciò che desideri. Posso guidarti lungo i sentieri oscuri che serpeggiano e si attorcigliano..."	false
-unit_abilities_onscreen_name_vco_effect_ability_azhags_raise_dead	Risveglia i Morti	false
+unit_abilities_onscreen_name_vco_effect_ability_azhags_raise_dead	Evocazione dei Morti	false
 unit_abilities_tooltip_text_vco_effect_ability_azhags_raise_dead	In vita, respinsero il freddo dell'inverno. Nella morte, marciano alla volontà di Azhag.	false
 unit_abilities_onscreen_name_vco_ability_golgfag_imperial_raiment	Benedizione dell'Imperatore	false
 unit_abilities_tooltip_text_vco_ability_golgfag_imperial_raiment	"Come ho ottenuto queste medaglie? Beh, è una lunga storia..."	false
 unit_abilities_onscreen_name_vco_passive_ability_azhag_bane_dead	Flagello dei Morti	false
-unit_abilities_tooltip_text_vco_passive_ability_azhag_bane_dead	Persino l'anima Non-Morta più risoluta si rannicchia terrorizzata alla vista di Azhag il Massacratore, colui che sconfisse il Grande Negromante in singolar tenzone!	false
+unit_abilities_tooltip_text_vco_passive_ability_azhag_bane_dead	Persino l'anima Non-Morta più risoluta si rannicchia terrorizzata alla vista di Azhag il Mazzakratore, colui che sconfisse il Grande Negromante in singolar tenzone!	false
 unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_lost_sons	I Figli Perduti	false
 unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_lost_sons	"Figli della Bretonnia, ascoltate la chiamata della Dama!"	false
 unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_fay_enchantress_lost_sons	[[col:green]]Evoca un'unità di Figli Perduti della Bretonnia[[/col]]	false
 unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_spiteful_glance	Sguardo Dispettoso	false
-unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_spiteful_glance	Coloro che attirano l'ira dell'Incantatrice Fatata corrono il rischio di vivere il resto dei loro giorni come una rana, mentre coloro che l'hanno particolarmente irritata sono più propensi a cadere morti sul posto!	false
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_spiteful_glance	Coloro che attirano l'ira della Fata Incantatrice corrono il rischio di vivere il resto dei loro giorni come una rana, mentre coloro che l'hanno particolarmente irritata sono più propensi a cadere morti sul posto!	false
 unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_doom_dol	Il Destino di Dol	false
-unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_doom_dol	L'Incantatrice Fatata pronuncia il destino di un nemico. Naturalmente, tale proclamazione fa sì che i cavalieri si contendano l'onore di adempiere alla profezia.	false
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_doom_dol	La Fata Incantatrice pronuncia il destino di un nemico. Naturalmente, tale proclamazione fa sì che i cavalieri si contendano l'onore di adempiere alla profezia.	false
 unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction	Intrugli Iridescenti	false
-unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_iridescent_concoction	Questo infuso multicolore ribolle di potere a malapena contenuto, sebbene nemmeno l'Incantatrice Fatata possa prevedere come quel potere si manifesterà.	false
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_iridescent_concoction	Questo infuso multicolore ribolle di potere a malapena contenuto, sebbene nemmeno la Fata Incantatrice possa prevedere come quel potere si manifesterà.	false
 unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_passive_blondel	Lame di Blondel	false
 unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_passive_blondel	Coloro che vengono colpiti da queste lame consacrate sono ammaliati da visioni di prati verdeggianti e belle fanciulle.	false
 unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_passive_chalons	Incensieri di Châlons	false
-unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_passive_chalons	Nebbia spessa e ondeggiante fuoriesce da questi incensieri, offrendo agli Arcieri Contadini una certa protezione dal fuoco di rappresaglia.	false
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_passive_chalons	Nebbia spessa e ondeggiante fuoriesce da questi incensieri, offrendo agli Arcieri Popolani una certa protezione dal fuoco di rappresaglia.	false
 special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_doom_dol_1	[[img:stage_one]][[/img]]Condannato	false
 special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_doom_dol_2	[[img:stage_two]][[/img]]Destino Ingannato	false
 special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction_1	[[img:ui/campaign ui/effect_bundles/vco_fe_chalice_red.png]][[/img]][[col:dark_r]]Rosso[[/col]]	false
@@ -98,7 +98,7 @@ unit_abilities_tooltip_text_vco_passive_ability_morghur_gavespawn	La prole immon
 unit_abilities_onscreen_name_vco_army_ability_morghur_maelstrom_madness	Maelstrom di Follia	false
 unit_abilities_tooltip_text_vco_army_ability_morghur_maelstrom_madness	Mentre una bufera ululante scende sul campo di battaglia, carne e ossa si contorcono in nuove forme impossibili, e persino le menti più ordinate collassano nella follia.	false
 unit_abilities_onscreen_name_vco_effect_ability_oxyotl_summon	Evoca Oxyotl	false
-unit_abilities_tooltip_text_vco_effect_ability_oxyotl_summon	Il leggendario Scinco Camaleonte emerge da un Santuario Silenzioso vicino per aiutare la tua causa!	false
+unit_abilities_tooltip_text_vco_effect_ability_oxyotl_summon	Il leggendario Scinco Camaleonte emerge da un Sacrario Silenzioso vicino per aiutare la tua causa!	false
 unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_oxyotl_summon	[[col:green]]Evoca il leggendario Scinco Camaleonte: Oxyotl[[/col]]	false
 unit_abilities_onscreen_name_vco_wef_twi_custom_ability_lotus_bloom_draught	Sorso di Fiore di Loto	false
 unit_abilities_tooltip_text_vco_wef_twi_custom_ability_lotus_bloom_draught	Una singola goccia può guarire anche le ferite più gravi.	false
@@ -125,7 +125,7 @@ unit_abilities_onscreen_name_vco_wychwethyl_orc_drums	Tamburo di Wychwethyl	fals
 unit_abilities_tooltip_text_vco_wychwethyl_orc_drums	Questo tamburo fu fatto dalla pelle scorticata di un Signore della Guerra Orco che fu ucciso in battaglia alla Radura del Dolore.	false
 unit_abilities_onscreen_name_vco_wh3_main_army_abilities_coastal_barrage	Sbarramento d'Artiglieria	false
 unit_abilities_tooltip_text_vco_wh3_main_army_abilities_coastal_barrage	La maestria del Catai nella polvere da sparo permette ai loro cannoni di essere sparati da grandi distanze. L'esplosione risultante è ancora abbastanza per perforare l'armatura e frantumare le ossa.	false
-unit_abilities_onscreen_name_vco_passive_ability_primal_rage_generic	Furia Primordiale	false
+unit_abilities_onscreen_name_vco_passive_ability_primal_rage_generic	Rabbia primitiva	false
 unit_abilities_tooltip_text_vco_passive_ability_primal_rage_generic	Quando la bestia interiore prende il sopravvento, ogni pensiero ragionato svanisce, sostituito da un bisogno irresistibile di lacerare e strappare con denti e artigli.	false
 unit_abilities_onscreen_name_vco_passive_ability_nkari_soul_harvest	Raccolto delle Anime	false
 unit_abilities_tooltip_text_vco_passive_ability_nkari_soul_harvest	N'Kari frantuma i gioielli-anima che adornano la sua forma, divorando gli spiriti urlanti al loro interno per legare la sua essenza più strettamente al piano mortale.	false
@@ -135,7 +135,7 @@ unit_abilities_onscreen_name_vco_passive_ability_nkari_vortex_siphon	Sifone del 
 unit_abilities_tooltip_text_vco_passive_ability_nkari_vortex_siphon	N'Kari attinge alle energie sfrigolanti del Grande Vortice che si disfa, sifondone il potere per gonfiare la propria stregoneria.	false
 unit_abilities_onscreen_name_vco_wulfrik_ability_irresistible_challenge	Sfida Irresistibile	false
 unit_abilities_tooltip_text_vco_wulfrik_ability_irresistible_challenge	Gli scherni pungenti di Wulfrik, pronunciati perfettamente nella lingua del nemico stesso, tagliano troppo in profondità per essere ignorati.	false
-unit_abilities_onscreen_name_vco_wulfrik_ability_wind_blast	Raffica di Vento	false
+unit_abilities_onscreen_name_vco_wulfrik_ability_wind_blast	Esplosione di Vento	false
 unit_abilities_tooltip_text_vco_wulfrik_ability_wind_blast	Al comando di Wulfrik, il suo Elementale del Vento incatenato si scaglia attraverso il campo di battaglia con tale velocità che strappa la carne dalle ossa.	false
 unit_abilities_onscreen_name_vco_passive_ability_wrathful_aura	Aura Collerica	false
 unit_abilities_tooltip_text_vco_passive_ability_wrathful_aura	La rabbia di Skarbrand non può più essere contenuta. Si propaga da lui in onde, spingendo le sue Armate di Sangue a nuove vette di massacro.	false
@@ -147,8 +147,8 @@ unit_abilities_onscreen_name_vco_sla_dec_custom_ability_elixir_of_excess	Elisir 
 unit_abilities_tooltip_text_vco_sla_dec_custom_ability_elixir_of_excess	Mentre i fluidi abietti corrodono il corpo dall’interno, il dolore si trasmuta in pura potenza sconsiderata. Ogni pensiero di autoconservazione svanisce, sostituito solo da un bisogno frenetico di uccidere nel nome di Dechala.	false
 unit_abilities_onscreen_name_vco_wh3_main_army_abilities_ishas_rain	Pioggia di Isha	false
 unit_abilities_tooltip_text_vco_wh3_main_army_abilities_ishas_rain	Numerose frecce piovono rapidamente dal cielo, colpendo tutto ciò che resta imprigionato nella loro area d’effetto.	false
-unit_abilities_onscreen_name_vco_passive_ability_shock_collars	Collari d’Urto	false
-unit_abilities_tooltip_text_vco_passive_ability_shock_collars	Una cupa meraviglia dell’ingegnosità di Hell Pit: questi collari scaricano correnti di warp incandescenti al primo segno di esitazione, sopraffacendo l’istinto di sopravvivenza dell’Orco con una rabbia cieca e straziante.	false
+unit_abilities_onscreen_name_vco_passive_ability_shock_collars	Collari Elettrici	false
+unit_abilities_tooltip_text_vco_passive_ability_shock_collars	Una cupa meraviglia dell’ingegnosità di Pozzo Infernale: questi collari scaricano correnti di warp incandescenti al primo segno di esitazione, sopraffacendo l’istinto di sopravvivenza dell’Orco con una rabbia cieca e straziante.	false
 unit_abilities_onscreen_name_vco_effect_ability_yrellian_summon_symiel	Evoca Symiel	false
 unit_abilities_tooltip_text_vco_effect_ability_yrellian_summon_symiel	Il Principe Yrellian invia il suo alleato draconico a combattere al tuo fianco!	false
 unit_abilities_onscreen_name_vco_effect_ability_yrellian_summon_aragnir	Evoca Aragnir	false
@@ -163,7 +163,7 @@ unit_abilities_onscreen_name_vco_passive_ability_eternal_servitude_summon_mob	Se
 unit_abilities_tooltip_text_vco_passive_ability_eternal_servitude_summon_mob	La Regina Pirata non concede al suo equipaggio il lusso della morte finché c’è ancora bottino da conquistare e sangue da versare.	false
 unit_abilities_onscreen_name_vco_passive_ability_eternal_servitude_summon_hulk	Servitù Eterna	false
 unit_abilities_tooltip_text_vco_passive_ability_eternal_servitude_summon_hulk	La Regina Pirata non concede al suo equipaggio il lusso della morte finché c’è ancora bottino da conquistare e sangue da versare.	false
-unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_summon_animated_hulks	[[col:green]]Evoca un’unità di Colossi Animati[[/col]]	false
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_summon_animated_hulks	[[col:green]]Evoca un’unità di Giganti animati[[/col]]	false
 unit_abilities_onscreen_name_vco_ability_ga_conjure_spirits	Evoca Spiriti	false
 unit_abilities_tooltip_text_vco_ability_ga_conjure_spirits	Con un abile giro di un antico sigillo, il Mago Dorato stappa un’urna dorata, scatenando sul campo di battaglia l’ira ululante di djinn elementali vincolati.	false
 unit_abilities_onscreen_name_vco_ability_ga_sigmars_wrath	Ira di Sigmar	false
@@ -209,7 +209,7 @@ unit_abilities_onscreen_name_vco_passive_ability_touch_abyss	Tocco dell’Abisso
 unit_abilities_tooltip_text_vco_passive_ability_touch_abyss	«Sì, sì, avvicinati, mortale. Solo un altro passo…»	false
 unit_abilities_onscreen_name_vco_active_ability_edge_madness	Orlo della Follia	false
 unit_abilities_tooltip_text_vco_active_ability_edge_madness	Essere feriti da quest’acciaio gelido significa avere la mente violentemente immersa negli incubi dell’abisso primordiale. Pochi possono tornare da un’esperienza simile con la sanità intatta.	false
-unit_abilities_onscreen_name_vco_bound_spell_deep_krakens_pull	Trazione del Kraken	false
+unit_abilities_onscreen_name_vco_bound_spell_deep_krakens_pull	Strattone del Kraken	false
 unit_abilities_tooltip_text_vco_bound_spell_deep_krakens_pull	Pochi hanno la forza di liberarsi una volta che il Kraken li ha stretti nella sua orrenda presa tentacolare.	false
 unit_abilities_onscreen_name_vco_passive_ability_cymbals_clashing	Cacofonia Incessante	false
 unit_abilities_tooltip_text_vco_passive_ability_cymbals_clashing	«Qualcuno PUÒ FAR TACERE quella scimmia, PER FAVORE?!»	false

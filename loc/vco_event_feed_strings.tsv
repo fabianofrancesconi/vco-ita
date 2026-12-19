@@ -1,16 +1,16 @@
 key	text	tooltip
 vco_event_nkari_dreaming_wood_title	Il Portale Si Apre	false
-vco_event_nkari_dreaming_wood_witchwood_subtitle	Il Bosco delle Streghe	false
+vco_event_nkari_dreaming_wood_witchwood_subtitle	Il Bosco Stregato	false
 vco_event_nkari_dreaming_wood_sacred_pools_subtitle	Le Pozze Sacre	false
 vco_event_nkari_dreaming_wood_oreons_camp_subtitle	Campo di Oreon	false
 vco_event_nkari_dreaming_wood_laurelorn_forest_subtitle	Foresta di Laurelorn	false
 vco_event_nkari_dreaming_wood_gryphon_wood_subtitle	Bosco del Grifone	false
-vco_event_nkari_dreaming_wood_forest_gloom_subtitle	Foresta dell'Oscurità	false
+vco_event_nkari_dreaming_wood_forest_gloom_subtitle	Foresta della Tenebra	false
 vco_event_nkari_dreaming_wood_haunted_forest_subtitle	La Foresta Infestata	false
 vco_event_nkari_dreaming_wood_jungles_chian_subtitle	Giungle di Chi'an	false
 vco_event_nkari_dreaming_wood_description	Un lieve tremito si propaga attraverso la foresta mentre la realtà si sgretola come corteccia vecchia. Sussurri sensuali frusciano tra le foglie, le ombre si allungano, e dolci profumi si attorcigliano tra i rami. Un portale al [[col:subtitle_azazel]]Bosco dei Sogni[[/col]] si spalanca, e demoni affamati attraversano la breccia, lingue che guizzano nell'aria mentre colgono i primi accenni di odore-Elfo nel vento – la promessa di una caccia perfetta.	false
 event_feed_strings_text_vco_amanar_summoned_title	Amanar Attacca!	false
-event_feed_strings_text_vco_amanar_summoned_description	Rispondendo alla convocazione dei suoi nuovi padroni, l'antico Merwyrm, Amanar, è emerso dalle profondità dell'oceano e ha devastato questa regione. Coloro che sono sopravvissuti al maelstrom iniziale di distruzione poterono solo guardare con orrore mentre la bestia immortale affondava di nuovo sotto le onde, trascinando il resto dell'insediamento giù con sé!	false
+event_feed_strings_text_vco_amanar_summoned_description	Rispondendo alla convocazione dei suoi nuovi padroni, l'antico Wyrm Marino, Amanar, è emerso dalle profondità dell'oceano e ha devastato questa regione. Coloro che sono sopravvissuti al maelstrom iniziale di distruzione poterono solo guardare con orrore mentre la bestia immortale affondava di nuovo sotto le onde, trascinando il resto dell'insediamento giù con sé!	false
 event_feed_strings_text_vco_hef_amanar_destroys_settlement_title	Amanar Attacca!	false
 event_feed_strings_text_vco_hef_amanar_destroys_settlement_description	Il Guardiano di Ulthuan è emerso dalle profondità dell'oceano e ha devastato gli intrusi che occupavano questa regione. Coloro che sono sopravvissuti al maelstrom iniziale di distruzione poterono solo guardare con orrore mentre la bestia abissale affondava di nuovo sotto le onde, trascinando il resto dell'insediamento giù con sé!	false
 event_feed_strings_text_vco_hef_amanar_destroys_fleet_title	Flotta Intercettata!	false

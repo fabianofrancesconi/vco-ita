@@ -2,14 +2,14 @@ key	text	tooltip
 effects_description_vco_all_campaign_victory_dummy	Vittoria della Campagna	true
 effects_description_vco_all_movement_range_post_raze_port	Capacità di movimento durante la campagna: %+n% dopo aver raso al suolo un insediamento portuale	true
 effects_description_vco_brt_alb_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
-effects_description_vco_brt_alberic_vow_melee_attack	Attacco corpo a corpo: %+n per Alberic de Bordeleaux	true
-effects_description_vco_brt_alberic_vow_melee_damage	Forza dell'arma: %+n per Alberic de Bordeleaux	true
-effects_description_vco_brt_alberic_vow_melee_damage_ap	Danni penetranti da arma: %+n per Alberic de Bordeleaux	true
-effects_description_vco_brt_alberic_vow_resistance_physical	Resistenza fisica: %n% per Alberic de Bordeleaux	true
+effects_description_vco_brt_alberic_vow_melee_attack	Attacco corpo a corpo: %+n per Alberico di Bordeleaux	true
+effects_description_vco_brt_alberic_vow_melee_damage	Forza dell'arma: %+n per Alberico di Bordeleaux	true
+effects_description_vco_brt_alberic_vow_melee_damage_ap	Danni penetranti da arma: %+n per Alberico di Bordeleaux	true
+effects_description_vco_brt_alberic_vow_resistance_physical	Resistenza fisica: %n% per Alberico di Bordeleaux	true
 effects_description_vco_chs_arc_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_cst_zombie_deckhands_missile_strength	Potenza di tiro: %+n% per le unità Marinaio Zombie	true
 effects_description_vco_cth_miao_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
-effects_description_vco_cth_zhao_compass_upgraded	Abilita [[col:yellow]]Allineamento Ardente[[/col]] per le unità Bussola di Guerra Wu Xing	true
+effects_description_vco_cth_zhao_compass_upgraded	Abilita [[col:yellow]]Allineamento Ardente[[/col]] per le unità Bussola da Guerra di Wu Xing	true
 effects_description_vco_def_morathi_missile_resistance	Resistenza alle armi da tiro: %+n% per Morathi	true
 effects_description_vco_def_morathi_slaanesh_unlock_dummy	Sblocca nuove unità Slaanesh: Demoni e Custodi dei Segreti	true
 effects_description_vco_def_morathi_ward_save	Resistenza ai danni: %+n% per Morathi	true
@@ -24,12 +24,12 @@ effects_description_vco_hef_tyrion_allegiance_points_mod_wood_elves	Punti fedelt
 effects_description_vco_ksl_drunk_tzars	Abilita Fortificazione Liquida per le unità Guardia dello Zar	true
 effects_description_vco_ksl_kat_dilemma_call_for_aid	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_ksl_kat_dilemma_call_for_aid_unlock_artillery	Sblocca nuove unità dell'Impero: Mortai e Grandi Cannoni	true
-effects_description_vco_ksl_kat_dilemma_call_for_aid_unlock_slayers	Sblocca nuove unità Naniche: Sventratori e Sventratori di Giganti	true
+effects_description_vco_ksl_kat_dilemma_call_for_aid_unlock_slayers	Sblocca nuove unità Naniche: Sventratori e Sventragiganti	true
 effects_description_vco_ksl_tgo_luminark_unlock_dummy	Sblocca nuova unità: Flagellanti dell'Ortodossia	true
-effects_description_vco_nor_wul_enable_rampage_ability	Abilità: "Cacciatore di Campioni" per Wulfrik il Vagabondo	true
+effects_description_vco_nor_wul_enable_rampage_ability	Abilità: "Cacciatore di Campioni" per Wulfrik l'Errante	true
 effects_description_vco_nor_wul_marauder_melee_poison	Abilita attacchi avvelenati per tutte le unità di fanteria Predoni	true
-effects_description_vco_nor_wul_marauder_spear_hunter_bonus_large	Bonus contro Grandi: %+n per Lancieri Predoni e Cacciatori	true
-effects_description_vco_nor_wul_marauder_spear_hunter_primal_instincts	Abilità passiva: "Istinti Primordiali" per Lancieri Predoni e Cacciatori	true
+effects_description_vco_nor_wul_marauder_spear_hunter_bonus_large	Bonus contro Grandi: %+n per Predoni Lancieri e Cacciatori	true
+effects_description_vco_nor_wul_marauder_spear_hunter_primal_instincts	Abilità passiva: "Istinti primitivi" per Predoni Lancieri e Cacciatori	true
 effects_description_vco_nor_wul_movement_range_post_raze_port	Capacità di movimento durante la campagna: %+n% dopo aver raso al suolo un insediamento portuale	true
 effects_description_vco_nor_wul_units_unlock_dummy	Sblocca nuove unità Demoniache dopo essersi impegnati con un Dio del Caos	true
 effects_description_vco_skv_clan_moulder_strength	Forza dell'arma: %+n% per tutte le unità del Clan Moulder	true
@@ -64,9 +64,9 @@ effects_description_vco_ogr_skr_gorger_armour	Armatura: %+n per le unità Gorger
 effects_description_vco_ogr_skr_gorger_speed	Velocità: %+n per le unità Gorger	true
 effects_description_vco_ogr_skr_gorger_missile_resistance	Resistenza alle armi da tiro: %+n% per le unità Gorger	true
 effects_description_vco_hef_imrik_dragon_speed	Velocità: %+n per i Draghi	true
-effects_description_vco_hef_imrik_flammable_contact	Abilita attacchi [[col:yellow]]Infiammabili![[/col]] [[col:green]]per i Principi dei Draghi[[/col]]	true
-effects_description_vco_vil_altars_upgraded	Abilita [[col:yellow]]Allineamento Ardente[[/col]] per le unità Santuario di Guerra del Caos di Tzeentch	true
-effects_description_vco_cst_rotting_units_weapon_strength	Forza dell'arma: %n% per Prometeani Marci e Leviatani Marci	true
+effects_description_vco_hef_imrik_flammable_contact	Abilita attacchi [[col:yellow]]Infiammabili![[/col]] [[col:green]]per i Principi Drago[[/col]]	true
+effects_description_vco_vil_altars_upgraded	Abilita [[col:yellow]]Allineamento Ardente[[/col]] per le unità Altare da Guerra del Caos di Tzeentch	true
+effects_description_vco_cst_rotting_units_weapon_strength	Forza dell'arma: %n% per Prometeani Marcescenti e Leviatani Marcescenti	true
 effects_description_vco_cst_cyl_bretonnia_unlock	Sblocca nuove unità: Cavalieri Erranti Dannati, Cavalieri del Regno Dannati, Cavalieri della Cerca Dannati	true
 effects_description_vco_cst_cyl_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_cylostra_zp_weapon_strength	Forza dell'Arma: %+n% per Pirati Zombie	true
@@ -78,11 +78,11 @@ effects_description_vco_cylostra_zp_frostbite_attacks	Abilita attacchi da congel
 effects_description_vco_cylostra_zp_dazed_attacks	Abilita effetto di contatto "Stordito" (Velocità e Difesa corpo a corpo ridotte) per Pirati Zombie	true
 effects_description_vco_cylostra_zp_vigour_loss_reduction	Riduzione perdita del vigore: %+n% per Pirati Zombie	true
 effects_description_vco_brt_rep_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
-effects_description_vco_repanse_peasant_weapon_strength	Forza dell'Arma: %+n% per le unità Folla di Contadini, Uomini d'Arme e Lancieri d'Arme	true
-effects_description_vco_repanse_peasant_physical_resistance	Resistenza fisica: %+n% per le unità Folla di Contadini, Uomini d'Arme e Lancieri d'Arme	true
+effects_description_vco_repanse_peasant_weapon_strength	Forza dell'Arma: %+n% per le unità Folla di popolani, Uomini d'Arme e Lancieri d'Arme	true
+effects_description_vco_repanse_peasant_physical_resistance	Resistenza fisica: %+n% per le unità Folla di popolani, Uomini d'Arme e Lancieri d'Arme	true
 effects_description_vco_zhatan_black_orcs_dummy	Sblocca nuova unità: Orchi Neri Perfezionati	true
 effects_description_vco_astragoth_labourer_weapon_strength	Forza dell'Arma: %+n% per i Lavoratori	true
-effects_description_vco_drazhoath_infernal_guard_weapon_strength	Forza dell'Arma: %+n% per le unità Guardia Infernale e Giurati Infernali	true
+effects_description_vco_drazhoath_infernal_guard_weapon_strength	Forza dell'Arma: %+n% per le unità Guardia Infernale e Spade di Ferro Infernali	true
 effects_description_vco_chd_ast_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_chd_dra_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_chd_zha_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
@@ -108,12 +108,12 @@ effects_description_vco_wh3_main_army_abilities_fozzriks_verdant_burst	Abilità 
 effects_description_vco_bst_mal_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_harbinger_harpies_unbreakable	Attributo: Indistruttibile per le unità Arpia	true
 effects_description_vco_malagor_gor_armour	Armatura: %+n per le unità Ungor, Gor e Bestigor	true
-effects_description_vco_malagor_gor_primal_instincts	Attributo: Istinti Primordiali per le unità Ungor, Gor e Bestigor	true
+effects_description_vco_malagor_gor_primal_instincts	Attributo: Istinti primitivi per le unità Ungor, Gor e Bestigor	true
 effects_description_vco_lzd_hex_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_emp_mar_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_skv_tre_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_def_hel_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
-effects_description_vco_ksl_mot_malediction_dummy_1	Madre Ostankya scatenerà la "Maledizione della Rovina" Hex	true
+effects_description_vco_ksl_mot_malediction_dummy_1	Madre Ostankya scatenerà la "Maledizione della Rovina"	true
 effects_description_vco_lord_abilities_lustrian_concoction	Abilità: "Intrugli Lustriani"	true
 effects_description_vco_lord_abilities_cathayan_concoction	Abilità: "Intrugli del Catai"	true
 effects_description_vco_skv_sni_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
@@ -121,11 +121,11 @@ effects_description_vco_dwf_ung_dilemma	Un dilemma offrirà una scelta tra poten
 effects_description_vco_vmp_vla_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_unit_passive_everqueens_touch	Abilità passiva: "Tocco della Regina Eterna" per Alarielle	true
 effects_description_vco_hef_alarialle_ariel_dummy	La battaglia della missione Le Lacrime di Isha avrà inizio!	true
-effects_description_vco_mdr_throt_ghoritch_dummy	La battaglia della missione L'Assedio di Hell Pit avrà inizio!	true
+effects_description_vco_mdr_throt_ghoritch_dummy	La battaglia della missione L'Assedio di Pozzo Infernale avrà inizio!	true
 effects_description_vco_skv_mdr_ghoritch_weapon_strength	Forza dell'arma: %+n% per Ghoritch	true
 effects_description_vco_skv_mdr_ghoritch_missile_resistance	Resistenza alle armi da tiro: %n% per Ghoritch	true
 effects_description_vco_skv_ghoritch_paragon_carnage	Abilità passiva: "Paladino della Carneficina" per Ghoritch	true
-effects_description_vco_hef_nag_shadows_missile_strength	Potenza di tiro: %+n% per le unità Guerrieri dell'Ombra e Camminatori dell'Ombra	true
+effects_description_vco_hef_nag_shadows_missile_strength	Potenza di tiro: %+n% per le unità Guerrieri Ombra e Uomini Ombra	true
 effects_description_vco_nor_thr_marauder_melee_frostbite	Abilita attacchi da congelamento per tutte le unità di fanteria Predoni	true
 effects_description_vco_nor_thr_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_nor_thr_troll_weapon_strength	Forza dell'arma: %+n% per le unità Troll	true
@@ -154,7 +154,7 @@ effects_description_vco_hef_ala_forest_spirits_weapon_strength	Forza dell'arma: 
 effects_description_vco_throt_against_wood_elves_weapon_strength	Forza dell'arma: %+n% quando si combatte contro gli Elfi Silvani	true
 effects_description_vco_effect_force_stat_ward_save_vs_daemons	Resistenza ai danni: %n% quando si combatte contro i Demoni del Caos	true
 effects_description_vco_def_malus_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
-effects_description_vco_effect_force_stat_weapon_strength_vs_chaos_warmbloods	Forza dell'arma: %+n% quando si combatte contro Skaven, Uomini Bestia, Norsca, Guerrieri del Caos e Nani del Caos	true
+effects_description_vco_effect_force_stat_weapon_strength_vs_chaos_warmbloods	Forza dell'arma: %+n% quando si combatte contro Skaven, Uominibestia, Norsca, Guerrieri del Caos e Nani del Caos	true
 effects_description_vco_lzd_oxyotl_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_cth_yua_crowmen_weapon_strength	Forza dell'arma: %+n% per le unità Uomini Corvo	true
 effects_description_vco_lzd_oxy_lost_priest_pahuax_dummy	La battaglia della missione L'Attacco al Giardino di Nurgle avrà inizio!	true
@@ -166,7 +166,7 @@ effects_description_vco_ability_golden_blowpipe_cooldown	Tempo di ricarica: %+n%
 effects_description_vco_effect_character_stat_missile_resistance_bad	Resistenza alle armi da tiro: %n%	true
 effects_description_vco_bst_tau_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_wef_twi_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
-effects_description_vco_enable_primal_instincts	Abilità passiva: "Istinti Primordiali"	true
+effects_description_vco_enable_primal_instincts	Abilità passiva: "Istinti primitivi"	true
 effects_description_vco_dwf_thorek_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_wh3_main_army_abilities_railway_gun_barrage_enable	Abilità dell'esercito: "Sbarramento del Cannone Ferroviario"	true
 effects_description_vco_dwf_thorgrim_assault_black_skull_dummy	La battaglia della missione L'Assalto alla Montagna del Teschio Nero avrà inizio!	true
@@ -177,10 +177,10 @@ effects_description_vco_effect_corruption_khorne_characters_good	{{tr:corruption
 effects_description_vco_effect_recruitment_cost_reduction_nurgle_mortals	Costi di reclutamento: %-n% per le unità Predoni di Nurgle, Guerrieri del Caos di Nurgle e Prescelti di Nurgle	true
 effects_description_vco_passive_nexus_of_the_elemental_winds	Abilità passiva: "Nesso dei Venti Elementali"	true
 effects_description_vco_lord_abilities_aureate_ambrosia	Abilità: "Ambrosia Aurea"	true
-effects_description_vco_gelt_power_stone_dummy	Le Pietre del Potere possono ora essere raccolte reclutando Maghi da Battaglia	true
-effects_description_vco_tamurkhan_toad_dragon_upkeep	Mantenimento %+n% per le unità Drago Rospo	true
-effects_description_vco_tamurkhan_toad_dragon_replenishment	Reintegro delle truppe: %+n% per le unità Drago Rospo	true
-effects_description_vco_tamurkhan_toad_dragon_ward_save	Resistenza ai danni: %n% per le unità Drago Rospo	true
+effects_description_vco_gelt_power_stone_dummy	Le Pietre del Potere possono ora essere raccolte reclutando Maghi guerrieri	true
+effects_description_vco_tamurkhan_toad_dragon_upkeep	Mantenimento %+n% per le unità Drago-rospo	true
+effects_description_vco_tamurkhan_toad_dragon_replenishment	Reintegro delle truppe: %+n% per le unità Drago-rospo	true
+effects_description_vco_tamurkhan_toad_dragon_ward_save	Resistenza ai danni: %n% per le unità Drago-rospo	true
 effects_description_vco_tamurkhan_plague_ogre_recruit_rank	Grado di reclutamento: %+n per le unità Orco della Pestilenza	true
 effects_description_vco_tamurkhan_plague_ogre_weapon_strength	Forza dell'arma: %+n% per le unità Orco della Pestilenza	true
 effects_description_vco_grn_gro_dilemma_dummy	Un dilemma offrirà una scelta tra potenti ricompense!	true
@@ -197,15 +197,15 @@ effects_description_vco_effect_ability_cleansing_blast	Abilità: "Esplosione Pur
 effects_description_vco_effect_ability_solar_bolt	Abilità: "Fulmine Solare"	true
 effects_description_vco_skv_iki_dilemma_dummy	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_skv_iki_qb_dummy	La battaglia della missione La Battaglia di La Maisontaal avrà inizio!	true
-effects_description_vco_skv_iki_wlc_missile_strength	Potenza di tiro: %+n% per le unità Cannone Fulminewarp	true
-effects_description_vco_skv_iki_wlc_reload_time_reduction	Riduzione del tempo di ricarica: %+n% per le unità Cannone Fulminewarp	true
-effects_description_vco_skv_iki_wlc_range	Portata: %+n% per le unità Cannone Fulminewarp	true
+effects_description_vco_skv_iki_wlc_missile_strength	Potenza di tiro: %+n% per le unità Cannone Fulmine Warp	true
+effects_description_vco_skv_iki_wlc_reload_time_reduction	Riduzione del tempo di ricarica: %+n% per le unità Cannone Fulmine Warp	true
+effects_description_vco_skv_iki_wlc_range	Portata: %+n% per le unità Cannone Fulmine Warp	true
 effects_description_vco_skv_iki_parasite_engine_dummy	Garantisce il seguace [[col:yellow]]Motore Parassita[[/col]] alla tua fazione	true
 effects_description_vco_effect_ability_black_arc	Abilità: "L'Arco Nero"	true
 effects_description_vco_effect_ability_death_beam	Abilità: "Raggio di Morte"	true
 effects_description_vco_skv_skrolk_dilemma_dummy	Un dilemma offrirà una scelta tra potenti ricompense!	true
-effects_description_vco_skrolk_plague_all_physical_resistance	Resistenza fisica: %n% per le unità Monaci della Pestilenza, Monaci della Pestilenza Portatori di Incensiere, Catapulta Artigliodella Pestilenza e Sacerdote della Pestilenza	true
-effects_description_vco_skrolk_plague_all_armour_piercing	Danno da proiettili penetranti: %+n% per le unità Monaci della Pestilenza, Monaci della Pestilenza Portatori di Incensiere, Catapulta Artigliodella Pestilenza e Sacerdote della Pestilenza	true
+effects_description_vco_skrolk_plague_all_physical_resistance	Resistenza fisica: %n% per le unità Monaci della Peste, Monaci della Peste Portatori di Incensiere, Catapulta Artiglio della Peste e Prete della Peste	true
+effects_description_vco_skrolk_plague_all_armour_piercing	Danno da proiettili penetranti: %+n% per le unità Monaci della Peste, Monaci della Peste Portatori di Incensiere, Catapulta Artiglio della Peste e Prete della Peste	true
 effects_description_vco_effect_ability_miasmic_aura	Abilità passiva: "Aura Miasmatica" per Lord Skrolk	true
 effects_description_vco_skrolk_plague_spells_targeting_range	Portata del bersaglio: %+n% per gli incantesimi della Sapienza della Pestilenza	true
 effects_description_vco_skrolk_plague_spells_cooldown	Tempo di ricarica: %+n% agli incantesimi della Sapienza della Pestilenza	true
@@ -222,8 +222,8 @@ effects_description_vco_greasus_ironguts_darkforged_blades	Abilità passiva: "La
 effects_description_vco_greasus_effect_ability_hell_on_wheels	Abilità: "Inferno su Ruote"	true
 effects_description_vco_effect_ogr_skr_qb_dummy	La battaglia della missione Nel Maelstrom avrà inizio!	true
 effects_description_vco_ogr_skr_butcher_upkeep	Mantenimento: %+n% per i Macellai	true
-effects_description_vco_ogr_skr_lore_great_maw_cost	Costo dei Venti della Magia: %+n% per gli incantesimi della Sapienza della Grande Fauci	true
-effects_description_vco_ogr_skr_lore_great_maw_cooldown	Tempo di ricarica: %+n% agli incantesimi della Sapienza della Grande Fauci	true
+effects_description_vco_ogr_skr_lore_great_maw_cost	Costo dei Venti della Magia: %+n% per gli incantesimi del Sapere delle Grandi Fauci	true
+effects_description_vco_ogr_skr_lore_great_maw_cooldown	Tempo di ricarica: %+n% agli incantesimi del Sapere delle Grandi Fauci	true
 effects_description_vco_ogr_skr_custom_ability_hungry_tide	Abilità: "Marea Affamata"	true
 effects_description_vco_ogr_skr_custom_ability_gnoblar_bloodthirsty	Abilità passiva: "Frenesia di Sangue" per le unità Gnoblar	true
 effects_description_vco_ogr_skr_custom_ability_spiked_carapace	Abilità passiva: "Carapace Spinato" per le unità Gorger	true
@@ -239,8 +239,8 @@ effects_description_vco_khazrak_centigor_murderous_charge	Abilità passiva: "Car
 effects_description_vco_unlock_frostmaw_dummy	Sblocca Reggimento della Fama: Frostmaw	true
 effects_description_vco_bst_kha_dilemma_hashut_dummy	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_effect_diplomatic_relations_khazrak_forces_of_chaos	Relazioni diplomatiche: %+n con Guerrieri del Caos, Demoni del Caos e Norsca	true
-effects_description_vco_khazrak_shamans_hashut_unlock	Sblocca la Sapienza di Hashut per tutti gli Sciamani-Bes	true
-effects_description_vco_khazrak_taurus_unlock	Sblocca nuove unità: Grandi Tori e Tori Funesti	true
+effects_description_vco_khazrak_shamans_hashut_unlock	Sblocca la Sapere di Hashut per tutti gli Sciamani-Bes	true
+effects_description_vco_khazrak_taurus_unlock	Sblocca nuove unità: Grandi Taurus e Taurus Mastodonte	true
 effects_description_vco_khazrak_apocalyptic_charge_unlock	Abilità: "Carica Apocalittica"	true
 effects_description_vco_khazrak_inert_jewel_dummy	Forse c'è un modo per potenziarlo?	true
 effects_description_vco_khazrak_glamorous_jewel_dummy	Abilità: "Fascino Seducente"	true
@@ -248,7 +248,7 @@ effects_description_vco_emp_mid_qb_dummy	La battaglia della missione Morte nel D
 effects_description_vco_emp_mid_dilemma_dummy	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_todbringer_unlock_ghost_striders_dummy	Sblocca nuova unità: Predoni Fantasma	true
 effects_description_vco_emp_mid_laurelorn_dummy	Il destino della foresta sarà deciso!	true
-effects_description_vco_wurrzag_mask_heavens_unbreakable	Indistruttibile per Viverne Ferali, Ragni Arachnarok, Ragni Arachnarok di Lava, Mandrie di Squig, Cuccioli di Ragno e Idre Ferali	true
+effects_description_vco_wurrzag_mask_heavens_unbreakable	Indistruttibile per Viverne Ferali, Ragni Aracnarok, Ragni Aracnarok di Lava, Mandrie di Squig, Piccoli di ragno e Idre Ferali	true
 effects_description_vco_grn_wur_dilemma_dummy	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_wurrzag_savage_frenzy	Abilità passiva: "Frenesia" per le unità Orchi Selvaggi	true
 effects_description_vco_wurrzag_savage_physical_resistance	Resistenza fisica: %n% per le unità Orchi Selvaggi	true
@@ -260,7 +260,7 @@ effects_description_vco_effect_enable_attrition_supernatural_blizzard	Causa attr
 effects_description_vco_effect_enable_attrition_arcane_firestorms	Causa attrito agli eserciti nemici nel tuo territorio	true
 effects_description_vco_effect_enable_attrition_railgun_bombardment	Causa attrito agli eserciti nemici nel tuo territorio	true
 effects_description_vco_effect_enable_attrition_azhags_undead	Causa attrito agli eserciti nemici nel tuo territorio	true
-effects_description_vco_effect_ability_azhags_raise_dead	Abilità: "Risveglia i Morti"	true
+effects_description_vco_effect_ability_azhags_raise_dead	Abilità: "Evocazione dei Morti"	true
 effects_description_vco_spell_targeting_range_enemy	Portata del bersaglio: %+n% per tutti i lanciatori di incantesimi nemici	true
 effects_description_vco_spell_cooldown_enemy	Tempo di ricarica: %+n% per tutti i lanciatori di incantesimi nemici	true
 effects_description_vco_effect_enable_guardian_shield	Abilità: "Scudo del Guardiano"	true
@@ -286,10 +286,10 @@ effects_description_vco_effect_ability_fay_enchantress_spiteful_glance	Abilità:
 effects_description_vco_effect_ability_fay_enchantress_doom_dol	Abilità: "Destino di Dol"	true
 effects_description_vco_effect_ability_fay_enchantress_iridescent_concoction	Abilità: "Intrugli Iridescenti"	true
 effects_description_vco_effect_ability_fay_enchantress_passive_blondel	Abilità passiva: "Lame di Blondel" per Cavalieri del Graal e Guardiani del Graal	true
-effects_description_vco_effect_ability_fay_enchantress_passive_chalons	Abilità passiva: "Incensieri di Châlons" per Arcieri Contadini	true
-effects_description_vco_effect_ability_ostankya_wild_things_frenzy	Abilità passiva: "Frenesia" per le unità Cose nei Boschi, Elementale Incarnato delle Bestie e Animali della Foresta	true
-effects_description_vco_brt_bergerac_bowmen_range	Portata: %+n% per Arcieri Contadini	true
-effects_description_vco_brt_bergerac_bowmen_strength	Potenza di tiro: %+n% per Arcieri Contadini	true
+effects_description_vco_effect_ability_fay_enchantress_passive_chalons	Abilità passiva: "Incensieri di Châlons" per Arcieri Popolani	true
+effects_description_vco_effect_ability_ostankya_wild_things_frenzy	Abilità passiva: "Frenesia" per le unità Cose nei Boschi, Incarnazione Elementale delle Bestie e Animali della Foresta	true
+effects_description_vco_brt_bergerac_bowmen_range	Portata: %+n% per Arcieri Popolani	true
+effects_description_vco_brt_bergerac_bowmen_strength	Potenza di tiro: %+n% per Arcieri Popolani	true
 effects_description_vco_louen_qb_dummy	La battaglia della missione L'Alba Rossa avrà inizio!	true
 effects_description_vco_louen_incident_dummy	Il destino della Bretonnia sarà deciso!	true
 effects_description_vco_louen_effect_knights_recruit_rank	Grado di reclutamento: %+n per le unità Cavalieri Erranti, Cavalieri del Regno, Cavalieri del Graal, Cavalieri della Cerca e Guardiani del Graal	true
@@ -301,7 +301,7 @@ effects_description_vco_effect_duration_lord_of_souls	Durata dell'effetto: %+n% 
 effects_description_vco_effect_red_duke_knights_charge_bonus	Bonus carica: %+n per Hexwraith, Cavalieri Neri e Cavalieri del Sangue	true
 effects_description_vco_effect_red_duke_knights_murderous_charge	Abilità passiva: "Carica Omicida" per Hexwraith, Cavalieri Neri e Cavalieri del Sangue	true
 effects_description_vco_effect_red_duke_knights_recruit_rank	Grado di reclutamento: %+n per Hexwraith, Cavalieri Neri e Cavalieri del Sangue	true
-effects_description_vco_effect_red_duke_knights_recruitment_cost	Costi di Reclutamento e Risveglia i Morti: %+n% per Hexwraith, Cavalieri Neri e Cavalieri del Sangue	true
+effects_description_vco_effect_red_duke_knights_recruitment_cost	Costi di Reclutamento e Evocazione dei Morti: %+n% per Hexwraith, Cavalieri Neri e Cavalieri del Sangue	true
 effects_description_vco_vmp_red_custom_ability_soulstorm	Abilità: "Tempesta di Anime"	true
 effects_description_vco_vmp_red_custom_ability_bloody_grail_active	Abilità: "Il Graal Sanguinoso"	true
 effects_description_vco_vmp_red_custom_ability_bloody_grail_passive	Abilità passiva: "Guardiano del Graal"	true
@@ -310,7 +310,7 @@ effects_description_vco_morghur_qb_dummy	La battaglia della missione L'Ultima Re
 effects_description_vco_ability_morghur_rending_roots	Abilità: "Radici Laceranti"	true
 effects_description_vco_ability_morghur_worldshard	Abilità: "Frammento del Mondo"	true
 effects_description_vco_ability_morghur_blood_wine	Abilità: "Vino di Sangue"	true
-effects_description_vco_morghur_monsters_charge_bonus	Bonus carica: %+n per le unità Progenie del Caos, Jabberslythe, Ghorgon, Cygor, Gigante, Cockatrice ed Elementale Incarnato delle Bestie	true
+effects_description_vco_morghur_monsters_charge_bonus	Bonus carica: %+n per le unità Progenie del Caos, Jabberslythe, Ecatombe, Cigor, Gigante, Coccatrice ed Incarnazione Elementale delle Bestie	true
 effects_description_vco_passive_ability_morghur_gavespawn	Attributo: Progenie dei Doni per le unità Ungor, Gor e Bestigor	true
 effects_description_vco_army_ability_morghur_maelstrom_madness	Abilità dell'esercito: "Maelstrom di Follia"	true
 effects_description_vco_wef_orion_qb_dummy	La battaglia della missione La Battaglia della Fossa Nera avrà inizio!	true
@@ -332,7 +332,7 @@ effects_description_vco_effect_ability_beast_keeper_summon_wolves	Abilità: "Evo
 effects_description_vco_effect_ability_beast_keeper_summon_hawks	Abilità: "Evoca Falchi Giganti"	true
 effects_description_vco_victory_payload_wef_dry_3_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_weapon_strength_against_men	Forza dell'arma: %n% quando si combatte contro uomini	true
-effects_description_vco_drycha_perfect_vigour_wild_things	Attributo: Vigore Perfetto per le unità Pipistrelli delle Caverne, Manticora Ferale, Ragni Giganti, Falchi Giganti, Grandi Lupi e Orsi Ferali	true
+effects_description_vco_drycha_perfect_vigour_wild_things	Attributo: Vigore infinito per le unità Pipistrelli delle Caverne, Manticora selvaggia, Ragni Giganti, Grandi Falchi, Lupi Giganti e Orsi Ferali	true
 effects_description_vco_drycha_unbreakable_elves	Attributo: Indistruttibile per le unità Elfiche	true
 effects_description_vco_drycha_elves_weapon_strength	Forza dell'arma: %+n% per le unità Elfiche	true
 effects_description_vco_drycha_elves_recruitment_reduction	Costi di reclutamento: %+n% per le unità Elfiche	true
@@ -347,9 +347,9 @@ effects_description_vco_wychwethyl_orc_drums	Abilità passiva: "Tamburo di Wychw
 effects_description_vco_disable_agent_action_daemonsmith_sorcerer_hashuts_blood	Non può usare il Sangue di Hashut	true
 effects_description_vco_wh3_main_army_abilities_coastal_barrage_enable	Abilità dell'esercito: "Sbarramento d'Artiglieria"	true
 effects_description_vco_def_lokhir_game_reavers_dummy	Il Gioco dei Predoni giungerà al termine.	true
-effects_description_vco_sla_mas_daemonettes_weapon_strength	Forza dell'arma: %+n% per le unità Demonette di Slaanesh e Demonette Esaltate di Slaanesh	true
-effects_description_vco_passive_ability_primal_rage_generic	Abilità passiva: "Furia Primordiale"	true
-effects_description_vco_allegiance_points_mod_beastmen	Punti fedeltà ottenuti %+n% per alleanze e vassallaggio con Uomini Bestia	true
+effects_description_vco_sla_mas_daemonettes_weapon_strength	Forza dell'arma: %+n% per le unità Demonette di Slaanesh e Demonette di Slaanesh Esaltate	true
+effects_description_vco_passive_ability_primal_rage_generic	Abilità passiva: "Rabbia primitiva"	true
+effects_description_vco_allegiance_points_mod_beastmen	Punti fedeltà ottenuti %+n% per alleanze e vassallaggio con Uominibestia	true
 effects_description_vco_passive_ability_nkari_soul_harvest	Abilità passiva: "Raccolto delle Anime"	true
 effects_description_vco_passive_ability_nkari_shadow_walker	Abilità passiva: "Camminatore dell'Ombra"	true
 effects_description_vco_passive_ability_nkari_vortex_siphon	Abilità passiva: "Sifone del Vortice"	true
@@ -358,31 +358,31 @@ effects_description_vco_wulfrik_ability_irresistible_challenge	Abilità: "Sfida 
 effects_description_vco_force_stat_missile_strength_at_sea	Forza dei proiettili: %+n% quando combatte in mare	true
 effects_description_vco_physical_resistance_at_sea	Resistenza fisica: %n% quando combatte in mare	true
 effects_description_vco_campaign_movement_at_sea	Raggio di movimento: %+n% quando in mare	true
-effects_description_vco_wulfrik_ability_wind_blast	Abilità: "Raffica di Vento"	true
+effects_description_vco_wulfrik_ability_wind_blast	Abilità: "Esplosione di Vento"	true
 effects_description_vco_wulfrik_harpoon_bonus	Bonus vs grandi: + %n quando combatte in mare	true
 effects_description_vco_preyton_upkeep	Mantenimento %+n% per le unità Preyton	true
 effects_description_vco_masque_slaangor_charge_bonus	Bonus alla carica: %+n per le unità Slaangor	true
-effects_description_vco_masque_beasts_bonus_infantry	Bonus vs fanteria: %+n per le unità Furie del Caos, Progenie di Slaanesh, Demoni di Slaanesh, Preyton e Slaangor	true
+effects_description_vco_masque_beasts_bonus_infantry	Bonus vs fanteria: %+n per le unità Furie del Caos, Progenie di Slaanesh, Diavoli di Slaanesh, Preyton e Slaangor	true
 effects_description_vco_effect_diplomatic_relations_forces_of_chaos	Relazioni diplomatiche: %+n con le Forze del Caos	true
-effects_description_vco_effect_attribute_perfect_vigour_vs_order_factions	Attributo: Vigore Perfetto quando combatte contro le Forze dell'Ordine	true
-effects_description_vco_effect_attribute_unbreakable_vs_order_factions	Attributo: Unbreakable quando combatte contro le Forze dell'Ordine	true
+effects_description_vco_effect_attribute_perfect_vigour_vs_order_factions	Attributo: Vigore infinito quando combatte contro le Forze dell'Ordine	true
+effects_description_vco_effect_attribute_unbreakable_vs_order_factions	Attributo: Irriducibile quando combatte contro le Forze dell'Ordine	true
 effects_description_vco_passive_ability_wrathful_aura	Abilità passiva: "Aura Collerica"	true
 effects_description_vco_effect_flaming_attacks_huntsmen_archers	Abilita attacchi infuocati per tutte le unità di Cacciatori e Arcieri	true
 effects_description_wh3_dlc24_effect_attribute_enable_executor	Attributo: Esecutore	true
-effects_description_vco_passive_ability_abyssal_cloak	Abilità passiva: "Manto Abissale" per le unità di Corsari dell'Arca Nera	true
+effects_description_vco_passive_ability_abyssal_cloak	Abilità passiva: "Manto Abissale" per le unità di Corsari delle Arche Nere	true
 effects_description_vco_lokhir_ability_summon_merwyrm	Abilità: "Risveglia le Profondità"	true
 effects_description_vco_aislin_sea_caves_dummy	Aislinn apprenderà i segreti delle grotte marine	true
 effects_description_vco_aislin_amanar_dummy	Missione Sbloccata: "Risveglia Amanar"	true
-effects_description_vco_elven_trade_outposts_modifier	Commercio Elfico fornito dagli Avamposti di Pattuglia Marina: %+n%	true
+effects_description_vco_elven_trade_outposts_modifier	Commercio Elfico fornito dagli Avamposti della Pattuglia marittima: %+n%	true
 effects_description_vco_aislin_amanar_1_dummy	Amanar darà la caccia alle flotte intruse e agli insediamenti portuali occupati in Ulthuan	true
-effects_description_vco_main_effect_ability_cooldown_lore_of_shadows	Cooldown: %+n% agli incantesimi della Sapienza delle Ombre	true
+effects_description_vco_main_effect_ability_cooldown_lore_of_shadows	Cooldown: %+n% agli incantesimi della Sapere dell'Ombra	true
 effects_description_vco_tides_of_torment_qb_dummy	La battaglia della missione Maree del Tormento inizierà!	true
-effects_description_vco_pr_treeman_sap	Linfa di Uomini-Albero: +10 per turno	true
+effects_description_vco_pr_treeman_sap	Linfa di Uominialbero: +10 per turno	true
 effects_description_vco_pr_draconic_blood	Sangue Draconico: +10 per turno	true
 effects_description_vco_pr_bone_marrow	Midollo Osseo: +10 per turno	true
 effects_description_vco_pr_molten_flesh	Carne Fusa: +10 per turno	true
 effects_description_vco_sla_dec_custom_ability_elixir_of_excess	Abilità: "Elisir dell'Eccesso"	true
-effects_description_vco_nor_sayl_dr_dummy_1	Sayl eseguirà il Rito del Senza Fede	true
+effects_description_vco_nor_sayl_dr_dummy_1	Sayl eseguirà il Rito del Senzafede	true
 effects_description_vco_nor_sayl_dr_dummy_2	Quattro Missioni Leggendarie diventeranno disponibili	true
 effects_description_vco_effect_force_stat_barrier_against_chaos	Punti ferita barriera: %n quando combatte contro le Forze del Caos	true
 effects_description_vco_ocd_character_stat_enable_flaming_attacks	Abilita attacchi infuocati	true
@@ -406,7 +406,7 @@ effects_description_vco_alarielle_elf_buffs_armour	Armatura: %+n per tutte le un
 effects_description_vco_alarielle_elf_buffs_physical_resistance	Resistenza fisica: %n% per tutte le unità Elfiche	true
 effects_description_vco_alarielle_elf_buffs_vigour_loss	Riduzione perdita di vigore: %+n% per tutte le unità Elfiche	true
 effects_description_vco_awakened_forest_attrition_ulthuan_dummy	Abilita logoramento Foresta Risvegliata [[img:icon_attrition]][[/img]] per tutte le regioni a te appartenenti	true
-effects_description_vco_effect_trees_deathblow	Abilità passiva: "Colpo Mortale" per le unità Driadi, Parentela degli Alberi e Uomini Albero	true
+effects_description_vco_effect_trees_deathblow	Abilità passiva: "Colpo Mortale" per le unità Driadi, Stirpe Arborea e Uominialbero	true
 effects_description_vco_effect_recruit_rank_wef_elves	Grado di reclutamento: %+n per tutte le unità Elfiche	true
 effects_description_vco_effect_charge_bonus_elves	Bonus carica: %+n% per tutte le unità Elfiche	true
 effects_description_vco_pr_warpstone	Pietra del Warp: +10 per turno	true
@@ -437,9 +437,9 @@ effects_description_vco_bhashiva_tiger_warrior_upkeep	Mantenimento: %+n% per tut
 effects_description_vco_bhashiva_tiger_warrior_recruit_rank	Grado di reclutamento: %+n per tutte le unità Guerrieri Tigre	true
 effects_description_vco_bhashiva_md_when_in_own_territory	Difesa in mischia: %+n quando in territorio proprio	true
 effects_description_vco_victory_payload_cst_noc_dummy_1	Il Conte Noctilus riscriverà la storia!	true
-effects_description_vco_effect_noctilus_depth_guard_ward_save	Salvezza di reparto: %n% per le unità Guardia degli Abissi	true
-effects_description_vco_effect_noctilus_depth_guard_perfect_vigour	Attributo: Vigore Perfetto per le unità Guardia degli Abissi	true
-effects_description_vco_effect_noctilus_depth_guard_recruit_rank	Grado di reclutamento: %+n per le unità Guardia degli Abissi	true
+effects_description_vco_effect_noctilus_depth_guard_ward_save	Salvezza di reparto: %n% per le unità Guardia Abissale	true
+effects_description_vco_effect_noctilus_depth_guard_perfect_vigour	Attributo: Vigore infinito per le unità Guardia Abissale	true
+effects_description_vco_effect_noctilus_depth_guard_recruit_rank	Grado di reclutamento: %+n per le unità Guardia Abissale	true
 effects_description_vco_passive_ability_restless_timbers	Abilità passiva: "Risveglio del Terrore" per le unità Colosso Necrofex	true
 effects_description_vco_ability_swordfysh_blessing_manann	Abilità: "Fortuna di Manann"	true
 effects_description_vco_active_ability_skabrus_warp_lightning_blast	Abilità: "Scarica di Fulmine del Warp"	true
@@ -463,9 +463,9 @@ effects_description_vco_missile_resistance_at_sea	Resistenza ai missili: %n% qua
 effects_description_vco_force_stat_ammunition_at_sea	Munizioni: %+n% quando si combatte in mare	true
 effects_description_vco_armour_piercing_damage_at_sea	Danno da tiro perforante: %+n quando si combatte in mare	true
 effects_description_vco_dummy_text_cst_cyl_2_undersea_encounter	Le cose stanno per diventare interessanti...	true
-effects_description_vco_main_effect_ability_cooldown_lore_of_deep	Tempo di ricarica: %+n% agli incantesimi del Sapere del Profondo	true
+effects_description_vco_main_effect_ability_cooldown_lore_of_deep	Tempo di ricarica: %+n% agli incantesimi del Sapere degli Abissi	true
 effects_description_vco_cylostra_ethereal_charge_bonus	Bonus carica: %+n per le unità Eteree	false
-effects_description_vco_bound_spell_deep_krakens_pull	Incantesimo vincolato: "Tiro del Kraken"	false
+effects_description_vco_bound_spell_deep_krakens_pull	Incantesimo vincolato: "Strattone del Kraken"	false
 effects_description_vco_cymbals_hungry_dummy	Cymbals ha fame – nutrilo con più anime!	false
 effects_description_vco_passive_ability_cymbals_clashing	Abilità passiva: "Cacofonia Incessante"	false
 effects_description_vco_active_ability_cymbals_soul_screech	Abilità: "Stridio delle Anime"	false

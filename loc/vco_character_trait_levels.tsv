@@ -1,5 +1,5 @@
 key	text	tooltip
-character_trait_levels_colour_text_vco_trait_archaon_possessed	Il Prescelto fu sconfitto dal Maledetto e Sarthorael in un duello magico. Da allora è stato... persuaso... a servire il Mutatore di Vie per tutta l'eternità.	true
+character_trait_levels_colour_text_vco_trait_archaon_possessed	Il Prescelto Eterno fu sconfitto dal Maledetto e Sarthorael in un duello magico. Da allora è stato... persuaso... a servire il Mutatore di Vie per tutta l'eternità.	true
 character_trait_levels_explanation_text_vco_trait_archaon_possessed		true
 character_trait_levels_onscreen_name_vco_trait_archaon_possessed	Eterno Schiavo	true
 character_trait_levels_removal_text_vco_trait_archaon_possessed		true
@@ -19,7 +19,7 @@ character_trait_levels_colour_text_vco_trait_lokhir_gr_defeat	Dopo aver perso il
 character_trait_levels_explanation_text_vco_trait_lokhir_gr_defeat	Ottenuto perdendo il Gioco dei Predoni	false
 character_trait_levels_onscreen_name_vco_trait_lokhir_gr_defeat	Servitore di Karond Kar	false
 character_trait_levels_removal_text_vco_trait_lokhir_gr_defeat		false
-character_trait_levels_colour_text_vco_trait_wulfrik_everchosen	Il Re dai Tre Occhi non è più, e ora i Poteri Rovinaori guardano a Wulfrik perché porti gli End Times.	false
+character_trait_levels_colour_text_vco_trait_wulfrik_everchosen	Il Re dai Tre Occhi non è più, e ora i Poteri Rovinaori guardano a Wulfrik perché porti la Fine dei Tempi.	false
 character_trait_levels_explanation_text_vco_trait_wulfrik_everchosen	Ottenuto sconfiggendo Archaon in duello.	false
 character_trait_levels_onscreen_name_vco_trait_wulfrik_everchosen	Ottenuto sconfiggendo Archaon in duello.	false
 character_trait_levels_removal_text_vco_trait_wulfrik_everchosen		false

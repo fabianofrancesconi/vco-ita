@@ -1,12 +1,12 @@
 key	text	tooltip
-ancillaries_colour_text_vco_anc_arcane_item_cube_of_darkness	Trovato nell'arca metallica sotto Xhotl, il Cubo dell'Oscurità è tanto alieno quanto potente. Visto da vicino, questo piccolo cubo nero contiene milioni di minuscoli puntini di luce lampeggiante, ciascuno che orbita attorno a una sfera di pura oscurità. Implementando il corretto schema di pensieri, il cubo può essere aperto per una frazione di secondo, inspiegabilmente attirando i Venti stessi della Magia nelle sue profondità.	true
+ancillaries_colour_text_vco_anc_arcane_item_cube_of_darkness	Trovato nell'arca metallica sotto Xhotl, il Cubo delle Tenebre è tanto alieno quanto potente. Visto da vicino, questo piccolo cubo nero contiene milioni di minuscoli puntini di luce lampeggiante, ciascuno che orbita attorno a una sfera di pura oscurità. Implementando il corretto schema di pensieri, il cubo può essere aperto per una frazione di secondo, inspiegabilmente attirando i Venti stessi della Magia nelle sue profondità.	true
 ancillaries_colour_text_vco_anc_enchanted_item_the_crown_of_sorcery	I consigli sussurrati della Corona attirarono Azhag in un'imboscata dove fu ucciso da Arkhan il Nero, il più grande dei servitori di Nagash. Con la Corona ora in suo possesso, il ritorno del Grande Negromante è imminente.	true
 ancillaries_colour_text_vco_anc_magic_standard_shroud_of_gilles	Questa reliquia sacra porta ancora l'immagine del corpo dell'eroe bretonniano, impressa con il suo sangue quando fu ferito mortalmente. I Cultisti di Tzeentch ora usano questo sangue sacro dell'eroe ucciso nei loro riti profani.	true
 ancillaries_colour_text_vco_anc_weapon_ghal_maraz	Ghal Maraz è il leggendario martello di Sigmar e uno degli artefatti magici più potenti del mondo intero. Quest'arma incrostata di rune è stata il simbolo dell'ufficio dell'Imperatore fin dalla fondazione dell'Impero.	true
-ancillaries_colour_text_vco_anc_enchanted_item_hand_of_gods	Questo antico artefatto degli Antichi fu un tempo impugnato dal leggendario Saurus Kroq-Gar, prima della sua sconfitta per mano di Kairos Fateweaver. È stato riconvertito in un'arma di terribile potere.	true
+ancillaries_colour_text_vco_anc_enchanted_item_hand_of_gods	Questo antico artefatto degli Antichi fu un tempo impugnato dal leggendario Saurus Kroq-Gar, prima della sua sconfitta per mano di Kairos Tessifato. È stato riconvertito in un'arma di terribile potere.	true
 ancillaries_colour_text_vco_anc_weapon_the_blade_of_realities	Portata nel mondo dagli Antichi, quest'arma luccica di potere innaturale. Leggende incise su pietre antiche affermano che la lama esiste su ogni piano di realtà simultaneamente, e che il suo filo può recidere l'anima di una creatura. Nessuna forza terrena può fermare questa lama mortale - penetra granito e acciaio con la stessa facilità con cui affetta carne e ossa.	true
 ancillaries_colour_text_vco_anc_weapon_the_heartwood_lance	Questa lancia fu forgiata dal cuore della Quercia Maggiore, l'albero più grande della Bretonnia, che fu frantumato da un fulmine nel momento in cui Gilles fu abbattuto. Il suo legno annerito è coperto di minuscole incisioni che raffigurano le dodici battaglie di Gilles e, nonostante sia più duro della pietra e affilato come un diamante, è leggero e bello da vedere.	true
-ancillaries_onscreen_name_vco_anc_arcane_item_cube_of_darkness	Cubo dell'Oscurità	true
+ancillaries_onscreen_name_vco_anc_arcane_item_cube_of_darkness	Cubo delle Tenebre	true
 ancillaries_onscreen_name_vco_anc_enchanted_item_the_crown_of_sorcery	La Corona della Stregoneria	true
 ancillaries_onscreen_name_vco_anc_magic_standard_shroud_of_gilles	Il Sudario di Gilles le Breton	true
 ancillaries_onscreen_name_vco_anc_weapon_ghal_maraz	Ghal Maraz	true
@@ -14,23 +14,23 @@ ancillaries_onscreen_name_vco_anc_enchanted_item_hand_of_gods	Mano degli Dei Ric
 ancillaries_onscreen_name_vco_anc_weapon_the_blade_of_realities	La Lama delle Realtà	true
 ancillaries_onscreen_name_vco_anc_weapon_the_heartwood_lance	La Lancia del Cuorelegno	true
 ancillaries_onscreen_name_vco_anc_weapon_scourge	Flagello	true
-ancillaries_onscreen_name_vco_anc_weapon_the_sword_of_couronne	Spada Profanata di Couronne	true
+ancillaries_onscreen_name_vco_anc_weapon_the_sword_of_couronne	Spada di Couronne Profanata	true
 ancillaries_onscreen_name_vco_anc_enchanted_item_moonstone	Pietra di Luna delle Vie Nascoste	true
-ancillaries_onscreen_name_vco_anc_arcane_item_mirror_of_the_ice_queen	Specchio della Regina del Ghiaccio	true
+ancillaries_onscreen_name_vco_anc_arcane_item_mirror_of_the_ice_queen	Specchio della Regina dei Ghiacci	true
 ancillaries_colour_text_vco_anc_weapon_scourge	Flagello è una frusta letale, assetata di sangue e avvolta nelle amare maledizioni di molte generazioni di Sciamani-Caprone.	true
 ancillaries_colour_text_vco_anc_weapon_the_sword_of_couronne	Questo potente cimelio fu forgiato dalla migliore argentolina bretonniana. Cattura i raggi del sole e li amplifica, abbagliando il nemico mentre chi la impugna sferra il colpo mortale. Ora è macchiata del sangue dorato del Rearca della Bretonnia.	true
 ancillaries_colour_text_vco_anc_enchanted_item_moonstone	In ere passate, le radici del mondo collegavano Athel Loren non solo con ogni foresta sulla faccia del mondo, ma anche con quelle più lontane. Molto è cambiato da quei giorni. Molti sentieri ora sono chiusi per sempre, e quelli che rimangono possono essere sbloccati solo attraverso l'uso di questa antica Pietra di Luna.	true
-ancillaries_colour_text_vco_anc_arcane_item_mirror_of_the_ice_queen	Uno specchio a mano foggiato da ghiaccio impeccabile e legato all'interno di una cornice intricata di cristalli di ghiaccio. Un dono dalla Regina del Ghiaccio ad Azazel, così che possa contemplare la sua bella forma quando lo ritiene opportuno.	true
+ancillaries_colour_text_vco_anc_arcane_item_mirror_of_the_ice_queen	Uno specchio a mano foggiato da ghiaccio impeccabile e legato all'interno di una cornice intricata di cristalli di ghiaccio. Un dono dalla Regina dei Ghiacci ad Azazel, così che possa contemplare la sua bella forma quando lo ritiene opportuno.	true
 ancillaries_onscreen_name_vco_anc_weapon_blade_of_corruption	Lama della Corruzione	true
 ancillaries_colour_text_vco_anc_weapon_blade_of_corruption	Questa spada fu lasciata per 13 giorni nel temuto Calderone delle Mille Pustole prima di essere presentata al Signore delle Sanguisughe come gesto di pace dal Clan Pestilens.	true
 ancillaries_onscreen_name_vco_anc_arcane_item_warp_scroll	Pergamena Distorta	true
 ancillaries_colour_text_vco_anc_arcane_item_warp_scroll	Questo scritto magico copiato delinea tecniche dal grande Liber Bubonicus. È stato scritto con inchiostro di warpietra su pelli scuoiate di coloro incapaci di resistere ai doni del Grande Ratto Cornuto.	true
 ancillaries_onscreen_name_vco_anc_arcane_item_yueyins_diamond	Il Diamante di Yueyin	true
 ancillaries_colour_text_vco_anc_arcane_item_yueyins_diamond	Questo cristallo brillante risplende con la luce della vera luna stessa. Il suo tocco è anatema ai demoni, e persino fissarlo significa rischiare il bando di ritorno ai Regni del Caos.	true
-ancillaries_onscreen_name_vco_anc_enchanted_item_the_rock_of_inevitability	La Roccia dell'Inevitabilità	true
+ancillaries_onscreen_name_vco_anc_enchanted_item_the_rock_of_inevitability	La Roccia dell'Ineluttabile	true
 ancillaries_colour_text_vco_anc_enchanted_item_the_rock_of_inevitability	Nel profondo del Regno del Caos siede la Città Inevitabile. È un edificio senza tempo che giace sempre distante da coloro che cercano di raggiungerla, e oscura ogni passo compiuto da coloro che desiderano sfuggirle. La città è stata distrutta molte volte, ma si è sempre ricostruita - e sempre lo farà finché rimane una singola pietra. In effetti, se anche solo un mattone consumato dalle sue mura viene piantato nel regno mortale, si dice che presto sorgerà una nuova città.	true
-ancillaries_onscreen_name_vco_anc_weapon_witstealer_sword	Spada Rubamente	true
-ancillaries_colour_text_vco_anc_weapon_witstealer_sword	Forgiata nel calore fuso del desiderio e raffreddata in una vasca del sangue stesso di Slaanesh, la Spada Rubamente fu presentata all'Arci-tentatore dal Principe Oscuro stesso.	true
+ancillaries_onscreen_name_vco_anc_weapon_witstealer_sword	Lama Strappasenno	true
+ancillaries_colour_text_vco_anc_weapon_witstealer_sword	Forgiata nel calore fuso del desiderio e raffreddata in una vasca del sangue stesso di Slaanesh, la Lama Strappasenno fu presentata all'Arci-tentatore dal Principe Oscuro stesso.	true
 ancillaries_onscreen_name_vco_anc_weapon_sliverslash	Argentolama	true
 ancillaries_colour_text_vco_anc_weapon_sliverslash	Si dice che l'ornata spada del Principe Sigvald sia forgiata da una scheggia della lama stessa di Slaanesh. Si muove come argento vivo, abbattendo i suoi nemici in una raffica di colpi veloci come fulmini.	true
 ancillaries_onscreen_name_vco_anc_weapon_warpsword_of_khaine	La Spada Distorta di Khaine	true
@@ -55,11 +55,11 @@ ancillaries_onscreen_name_vco_anc_enchanted_item_the_crown_of_domination	La Coro
 ancillaries_colour_text_vco_anc_enchanted_item_the_crown_of_domination	Un antico elmo da battaglia che risale ai tempi di Morkar, emana un'aura di malizia grezza per intimorire i servitori del Caos.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_vilitchs_locket	Il Medaglione di Vilitch	false
 ancillaries_colour_text_vco_anc_arcane_item_vilitchs_locket	Questo ornato medaglione d'argento pende dal collo di Archaon in ogni momento, minacciando di strangolarlo al minimo segno di disobbedienza. A volte la sua superficie filigranata si apre, rivelando un occhio vivo e lampeggiante attraverso cui il Maledetto vede tutto.	false
-ancillaries_onscreen_name_vco_anc_weapon_blade_of_shadow	Lama d'Ombra	false
+ancillaries_onscreen_name_vco_anc_weapon_blade_of_shadow	Lama dell'Ombra	false
 ancillaries_colour_text_vco_anc_weapon_blade_of_shadow	Una lama minore forgiata da magia d'ombra siffonata da Be'lakor stesso. Da quando l'Uccisore di Dei pronunciò il suo Vero Nome, era incapace di resistere all'atto.	false
 ancillaries_onscreen_name_vco_anc_weapon_shard_blade	Lama di Scheggia	false
 ancillaries_colour_text_vco_anc_weapon_shard_blade	La lama di Boris Ursus fu forgiata dai ghiacciai di Norsca e magicamente legata a rimanere congelata per sempre. Quando questa possente arma d'asta colpisce, il sangue del nemico si trasforma in ghiaccio.	false
-ancillaries_onscreen_name_vco_anc_weapon_gitsnik	Gitsnik	false
+ancillaries_onscreen_name_vco_anc_weapon_gitsnik	Zkuartatutti	false
 ancillaries_colour_text_vco_anc_weapon_gitsnik	Questa formidabile ascia proviene dalle fucine di Zharr Naggrund e, nonostante l'uso costante, non si è mai smussata.	false
 ancillaries_onscreen_name_vco_anc_armour_blood-forged_armour	Armatura Forgiata nel Sangue	false
 ancillaries_colour_text_vco_anc_armour_blood-forged_armour	Dopo essere stata forgiata sotto la Montagna dell'Occhio Rosso, questa armatura fu raffreddata con il sangue dei Forgiatori di Rune Nanici.	false
@@ -94,13 +94,13 @@ ancillaries_colour_text_vco_anc_talisman_mecha_arm	La giustizia Drazh-Zharr esig
 ancillaries_onscreen_name_vco_anc_enchanted_item_chains_of_binding	Catene Stregonesche	false
 ancillaries_colour_text_vco_anc_enchanted_item_chains_of_binding	Queste catene irradiano la volontà maligna di Hashut e così soggiogano Grimgor in perpetuo.	false
 ancillaries_onscreen_name_vco_anc_enchanted_black_hammer_hashut_grimgor	Il Martello Nero di Hashut	false
-ancillaries_colour_text_vco_anc_enchanted_black_hammer_hashut_grimgor	Questo martello dall'impugnatura nera fu preso dal cadavere pietrificato di Astragoth dopo la sua definitiva sconfitta per mano di Grimgor Ironhide. Porta una runa cornuta di Hashut che brilla di fuoco oscuro.	false
-ancillaries_onscreen_name_vco_anc_talisman_hellshard_amulet_grimgor	Crogiolo di Demonodio	false
+ancillaries_colour_text_vco_anc_enchanted_black_hammer_hashut_grimgor	Questo martello dall'impugnatura nera fu preso dal cadavere pietrificato di Astragoth dopo la sua definitiva sconfitta per mano di Grimgor Pellediferro. Porta una runa cornuta di Hashut che brilla di fuoco oscuro.	false
+ancillaries_onscreen_name_vco_anc_talisman_hellshard_amulet_grimgor	Crogiolo di livore demoniaco	false
 ancillaries_colour_text_vco_anc_talisman_hellshard_amulet_grimgor	Forgiato da ferro meteoritico e oro corrotto, temprato in sangue innocente e legato con anime uccise e dannate all'inferno, si dice che il Crogiolo sia stato opera dell'antico Stregone Nano del Caos Azgorh stesso.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_shadow_ruby	Rubino d'Ombra	false
 ancillaries_colour_text_vco_anc_enchanted_item_shadow_ruby	All'interno di questo rubino rosso sangue turbina l'anima intrappolata di Be'lakor. Il demone infuria contro le pareti sfaccettate della sua prigione, ma non c'è speranza di fuga.	false
 ancillaries_onscreen_name_vco_anc_weapon_red_fang	Zanna Rossa	false
-ancillaries_colour_text_vco_anc_weapon_red_fang	Questo grande choppa intriso di sangue un tempo apparteneva al leggendario Capo Orco Gorfang Rotgut. Il Re Occupante incontrò la sua fine in un leggendario duello contro Malagor in cima ai bastioni di Black Crag.	false
+ancillaries_colour_text_vco_anc_weapon_red_fang	Questo grande choppa intriso di sangue un tempo apparteneva al leggendario Capo Orco Gorfang Rotgut. Il Re Occupante incontrò la sua fine in un leggendario duello contro Malagor in cima ai bastioni di Rupe Nera.	false
 ancillaries_onscreen_name_vco_anc_weapon_tainted_blade_of_ptra	Lama Contaminata di Ptra	false
 ancillaries_colour_text_vco_anc_weapon_tainted_blade_of_ptra	Il filo rovente di questa spada è infuso del calore cocente del deserto, incendiando l'aria stessa e accecando il nemico.	false
 ancillaries_onscreen_name_vco_anc_armour_armour_of_templehof	Armatura di Templehof	false
@@ -109,10 +109,10 @@ ancillaries_onscreen_name_vco_anc_magic_standard_volkmar_banner	Stendardo del Gr
 ancillaries_colour_text_vco_anc_magic_standard_volkmar_banner	Persino la fede del possente Volkmar fu duramente messa alla prova quando fu preso e incatenato allo stendardo di battaglia della mandria guerriera di Malagor.	false
 ancillaries_onscreen_name_vco_anc_weapon_profaned_sword_of_lyonesse	Spada Profanata di Lyonesse	false
 ancillaries_colour_text_vco_anc_weapon_profaned_sword_of_lyonesse	Imbrattata nel sangue e nelle ceneri del suo precedente proprietario, questa lama un tempo sacra ora irradia di un potere funesto.	false
-ancillaries_onscreen_name_vco_anc_enchanted_item_malagors_mask_of_heavens	Maschera dei Cieli	false
+ancillaries_onscreen_name_vco_anc_enchanted_item_malagors_mask_of_heavens	Maschera dell'Empireo	false
 ancillaries_colour_text_vco_anc_enchanted_item_malagors_mask_of_heavens	L'antica magia della maschera di Tiktaq'to è usata dagli Sciamani-Caprone per dominare le menti dei volontariosi Minotauri.	false
 ancillaries_onscreen_name_vco_anc_talisman_bloodstained_pendant	Ciondolo Macchiato di Sangue	false
-ancillaries_colour_text_vco_anc_talisman_bloodstained_pendant	Questo ciondolo di ithilmar, incastonato con una pietra brillante perfettamente scolpita, fu donato a Thorek Ironbrow dal Sommo Maestro della Sapienza Teclis come gesto di pace e amicizia.	false
+ancillaries_colour_text_vco_anc_talisman_bloodstained_pendant	Questo ciondolo di ithilmar, incastonato con una pietra brillante perfettamente scolpita, fu donato a Thorek Cipigliodiferro dal Sommo Custode del Sapere Teclis come gesto di pace e amicizia.	false
 ancillaries_onscreen_name_vco_anc_talisman_hunting_trophy	Trofeo di Caccia	false
 ancillaries_colour_text_vco_anc_talisman_hunting_trophy	Il Vagabondo non vagò abbastanza lontano. La sua testa mozzata ora occupa il posto d'onore nella sala dei trofei del Maresciallo di Caccia.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_cursed_artifact_notidoq	Artefatto Maledetto di No'Tidoq	false
@@ -150,7 +150,7 @@ ancillaries_colour_text_vco_anc_follower_ice_vampire	Liberata dalla sua prigione
 ancillaries_onscreen_name_vco_anc_weapon_wand_of_wych_elm	Verga di Olmo Stregone	false
 ancillaries_colour_text_vco_anc_weapon_wand_of_wych_elm	Questo bastone contorto e nodoso è tagliato dal raro e magico albero di Olmo Stregone che trae magia dal terreno sottostante.	false
 ancillaries_onscreen_name_vco_anc_weapon_warpsword_of_khaine_snikch	Spada Distorta di Khaine	false
-ancillaries_colour_text_vco_anc_weapon_warpsword_of_khaine_snikch	Questa antica lama brilla di un calore più rovente di qualsiasi fornace Nanica. Fu saccheggiata dal cadavere rovinato di Malus Darkblade dopo il suo assassinio.	false
+ancillaries_colour_text_vco_anc_weapon_warpsword_of_khaine_snikch	Questa antica lama brilla di un calore più rovente di qualsiasi fornace Nanica. Fu saccheggiata dal cadavere rovinato di Malus Lamanera dopo il suo assassinio.	false
 ancillaries_onscreen_name_vco_anc_talisman_chameleon_cloak	Mantello Camaleonte	false
 ancillaries_colour_text_vco_anc_talisman_chameleon_cloak	La pelle scuoiata dello Scinco Camaleonte Oxyotl cambia costantemente colore per adattarsi all'ambiente circostante.	false
 ancillaries_onscreen_name_vco_anc_talisman_twilight_mask	Maschera del Crepuscolo	false
@@ -170,15 +170,15 @@ ancillaries_colour_text_vco_anc_talisman_amulet_of_sunfire	L'aura radiante di qu
 ancillaries_onscreen_name_vco_anc_weapon_alith_destroyer	Distruttore	false
 ancillaries_colour_text_vco_anc_weapon_alith_destroyer	Questa temibile lama un tempo apparteneva al Re Stregone prima del suo assassinio. Il suo semplice tocco può disfare incantesimi e inaridire menti.	false
 ancillaries_onscreen_name_vco_anc_follower_haurg_frostmaw	Haurg Frostmaw	false
-ancillaries_colour_text_vco_anc_follower_haurg_frostmaw	Questo Yhette è sceso dalle più alte pendici delle Montagne del Lutto per unirsi all'Orda Mostruosa di Throgg.	false
+ancillaries_colour_text_vco_anc_follower_haurg_frostmaw	Questo Yhette è sceso dalle più alte pendici delle Monti del Lamento per unirsi all'Orda Mostruosa di Throgg.	false
 ancillaries_onscreen_name_vco_anc_follower_grey_dwarf	Diplomatico Nano Grigio	false
 ancillaries_colour_text_vco_anc_follower_grey_dwarf	Questo Nano ha avuto molti rapporti con gli uomini ed è ben posizionato sia nelle corti Imperiali che Bretonniane.	false
 ancillaries_onscreen_name_vco_anc_magic_standard_belegar_banner	Il Trionfo di Angrund	false
-ancillaries_colour_text_vco_anc_magic_standard_belegar_banner	Lo stendardo reale del Clan Angrund ora sfoggia le teste mozzate di Skarsnik e Queek Prenditeste, uccisi in combattimento singolo dall'unico vero re di Karak Otto Picchi.	false
+ancillaries_colour_text_vco_anc_magic_standard_belegar_banner	Lo stendardo reale del Clan Angrund ora sfoggia le teste mozzate di Skarsnik e Queek Mozzateste, uccisi in combattimento singolo dall'unico vero re di Karak Otto Picchi.	false
 ancillaries_onscreen_name_vco_anc_weapon_the_hammer_of_angrund	Il Martello di Angrund	false
-ancillaries_colour_text_vco_anc_weapon_the_hammer_of_angrund	Imbevuto di secoli di sangue Pelleverde, il Martello di Ferro è stato tramandato ad ogni legittimo governante Angrund delle Otto Cime. Quando Belegar Martello di Ferro fu ucciso nella Guerra per le Otto Cime, il martello fu preso come trofeo dal Signore della Guerra Skarsnik.	false
-ancillaries_onscreen_name_vco_anc_weapon_dwarf_gouger	Cavananico	false
-ancillaries_colour_text_vco_anc_weapon_dwarf_gouger	Quest'arma Skaven malvagia e antica fu forgiata mentre gli Skaven combattevano per strappare le Montagne del Margine del Mondo ai Nani. Fu presa dal cadavere di Queek Prenditeste dopo che fu ucciso dal Signore della Guerra Skarsnik durante la Guerra per le Otto Cime.	false
+ancillaries_colour_text_vco_anc_weapon_the_hammer_of_angrund	Imbevuto di secoli di sangue Pelleverde, il Martello di Ferro è stato tramandato ad ogni legittimo governante Angrund delle Otto Cime. Quando Belegar Magliodiferro fu ucciso nella Guerra per le Otto Cime, il martello fu preso come trofeo dal Signore della Guerra Skarsnik.	false
+ancillaries_onscreen_name_vco_anc_weapon_dwarf_gouger	Sventranani	false
+ancillaries_colour_text_vco_anc_weapon_dwarf_gouger	Quest'arma Skaven malvagia e antica fu forgiata mentre gli Skaven combattevano per strappare le Montagne del Margine del Mondo ai Nani. Fu presa dal cadavere di Queek Mozzateste dopo che fu ucciso dal Signore della Guerra Skarsnik durante la Guerra per le Otto Cime.	false
 ancillaries_onscreen_name_vco_anc_weapon_chd_dagger_of_malice	Pugnale della Malizia	false
 ancillaries_colour_text_vco_anc_weapon_chd_dagger_of_malice	Questa lama sussurra pensieri di omicidio e violenza a chiunque afferri la sua impugnatura, e rimane scintillante, non importa quanto lavoro sanguinoso abbia compiuto.	false
 ancillaries_onscreen_name_vco_anc_follower_eye_of_rage	L'Occhio Fiammeggiante	false
@@ -190,21 +190,21 @@ ancillaries_colour_text_vco_anc_follower_crowfathers_wings	Sebbene siano state r
 ancillaries_onscreen_name_vco_anc_follower_jade_griffon	Grifone di Giada	false
 ancillaries_colour_text_vco_anc_follower_jade_griffon	L'eccitazione di Queek si trasformò rapidamente in rabbia quando scoprì che il gingillo verde brillante dell'uomo-cosa non era, in effetti, warpietra.	false
 ancillaries_onscreen_name_vco_anc_follower_damsels_ashes	Le Ceneri della Damigella	false
-ancillaries_colour_text_vco_anc_follower_damsels_ashes	Col senno di poi, una valorosa carica di cavalleria direttamente verso un rango di Lanciafiamme Distorte non fu la migliore idea. Queste ceneri irradiate erano tutto ciò che rimaneva da raccogliere per Queek come trofeo.	false
+ancillaries_colour_text_vco_anc_follower_damsels_ashes	Col senno di poi, una valorosa carica di cavalleria direttamente verso un rango di Gettafiamme Warp non fu la migliore idea. Queste ceneri irradiate erano tutto ciò che rimaneva da raccogliere per Queek come trofeo.	false
 ancillaries_onscreen_name_vco_anc_follower_belegars_head	La Testa di Belegar	false
 ancillaries_colour_text_vco_anc_follower_belegars_head	Il Re Esiliato occupa il posto d'onore sulla rastrelliera dei trofei di Queek, sebbene il suo borbottio monotono sia fonte di costante irritazione per il Signore della Guerra Skaven.	false
 ancillaries_onscreen_name_vco_anc_follower_skarsniks_head	La Testa di Skarsnik	false
-ancillaries_colour_text_vco_anc_follower_skarsniks_head	Nella morte, il Signore della Guerra Goblin della Notte si è dimostrato un alleato prezioso. I suoi schemi astuti sono spesso troppo contorti perché il Prenditeste li comprenda appieno, ma la loro realizzazione porta risultati innegabili.	false
+ancillaries_colour_text_vco_anc_follower_skarsniks_head	Nella morte, il Signore della Guerra Goblin delle Tenebre si è dimostrato un alleato prezioso. I suoi schemi astuti sono spesso troppo contorti perché il Mozzateste li comprenda appieno, ma la loro realizzazione porta risultati innegabili.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_withering_orb	Idolo Appassente	false
 ancillaries_colour_text_vco_anc_enchanted_item_withering_orb	Con la corretta applicazione di warpietra, questo antico artefatto si dispiegherà come i petali di qualche fiore arcano e scatenerà morte sul nemico.	false
 ancillaries_onscreen_name_vco_anc_follower_ska_bloodtail	Ska Bloodtail	false
-ancillaries_colour_text_vco_anc_follower_ska_bloodtail	Zampa destra di Queek Prenditeste e Capo Zanna della Guardia Rossa, ciò che a Ska Bloodtail manca in intelligenza lo compensa con lealtà incrollabile e un coraggio quasi suicida.	false
+ancillaries_colour_text_vco_anc_follower_ska_bloodtail	Zampa destra di Queek Mozzateste e Capo Zanna della Guardia Rossa, ciò che a Ska Bloodtail manca in intelligenza lo compensa con lealtà incrollabile e un coraggio quasi suicida.	false
 ancillaries_onscreen_name_vco_anc_weapon_carmine_axe_eight_peaks	L'Ascia Cremisi di Vala-Azril-Ungol	false
-ancillaries_colour_text_vco_anc_weapon_carmine_axe_eight_peaks	Quest'ascia fu forgiata a Karak Otto Picchi dal folle Forgiatore di Rune Orrey Singebeard. Gli Skaven la conoscono come la Morte Rossa, e i Goblin della Notte tipicamente perdono il controllo delle loro budella alla sola vista di essa.	false
+ancillaries_colour_text_vco_anc_weapon_carmine_axe_eight_peaks	Quest'ascia fu forgiata a Karak Otto Picchi dal folle Forgiatore di Rune Orrey Singebeard. Gli Skaven la conoscono come la Morte Rossa, e i Goblin delle Tenebre tipicamente perdono il controllo delle loro budella alla sola vista di essa.	false
 ancillaries_onscreen_name_vco_anc_follower_graven_idol	Idolo Inciso	false
 ancillaries_colour_text_vco_anc_follower_graven_idol	I resti pietrificati di Astragoth brillano ancora come le braci morenti di una fucina. Le magie calanti del sacerdote anziano non furono pari alla potenza di Tz'arkan.	false
 ancillaries_onscreen_name_vco_anc_follower_ruby_lahmia	Rubino di Lahmia	false
-ancillaries_colour_text_vco_anc_follower_ruby_lahmia	Il diadema dorato di Neferata è tutto ciò che rimane della Regina del Pinnacolo d'Argento. È incastonato con un rubino rosso sangue che pulsa con il potere della vita eterna.	false
+ancillaries_colour_text_vco_anc_follower_ruby_lahmia	Il diadema dorato di Neferata è tutto ciò che rimane della Regina del Pinnacolo Argenteo. È incastonato con un rubino rosso sangue che pulsa con il potere della vita eterna.	false
 ancillaries_onscreen_name_vco_anc_follower_dammaz_kron	Il Dammaz Kron	false
 ancillaries_colour_text_vco_anc_follower_dammaz_kron	Questo noioso tomo fu strappato dalle mani fredde e morte del Sommo Re. Elenca ogni offesa mai inflitta alla loro stirpe tozza. L'ultima pagina è incompleta e schizzata di sangue.	false
 ancillaries_onscreen_name_vco_anc_follower_minaithnirs_skull	Il Teschio di Minaithnir	false
@@ -212,23 +212,23 @@ ancillaries_colour_text_vco_anc_follower_minaithnirs_skull	Il teschio del grande
 ancillaries_onscreen_name_vco_anc_follower_golden_mawtooth	Dente d'Oro delle Fauci	false
 ancillaries_colour_text_vco_anc_follower_golden_mawtooth	Uno degli oggetti più preziosi di una tribù degli Ogri è il suo Dente della Fauci, tipicamente una pietra che porta i segni e i sigilli scarabocchiati della tribù. Sempre dedita a sfoggi ostentati, il Dente della Fauci della tribù Dente d'Oro è fatto d'oro massiccio. È un simbolo scintillante delle conquiste di Malus nei Regni degli Ogri.	false
 ancillaries_onscreen_name_vco_anc_talisman_herdstone_shard	Frammento di Pietra della Mandria	false
-ancillaries_colour_text_vco_anc_talisman_herdstone_shard	Questo singolo frammento, preso dalle rovine santificate del Cuore dell'Oscurità, instilla un profondo senso di terrore nei cuori di tutti gli Uomini Bestia.	false
+ancillaries_colour_text_vco_anc_talisman_herdstone_shard	Questo singolo frammento, preso dalle rovine santificate del Cuore dell'Oscurità, instilla un profondo senso di terrore nei cuori di tutti gli Uominibestia.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_hunting_horn_oxyotl	Corno da Caccia di Kurnous	false
-ancillaries_colour_text_vco_anc_enchanted_item_hunting_horn_oxyotl	Questa venerata reliquia fu donata a Oxyotl da Orion, il Re nei Boschi. I suoi Segugi da Caccia ascolteranno il suo richiamo.	false
+ancillaries_colour_text_vco_anc_enchanted_item_hunting_horn_oxyotl	Questa venerata reliquia fu donata a Oxyotl da Orion, il Re nei Boschi. I suoi Cani da Caccia ascolteranno il suo richiamo.	false
 ancillaries_onscreen_name_vco_anc_follower_kairos_feathers	Piume del Tessitore del Fato	false
 ancillaries_colour_text_vco_anc_follower_kairos_feathers	I Fantasmi di Pahuax scoprirono che il piumaggio del caduto Signore del Mutamento creava eccellenti alette per dardi. I proiettili virano nell'aria in modo irregolare, ma raramente mancano il bersaglio.	false
 ancillaries_onscreen_name_vco_anc_follower_lost_priest_pahuax	Il Sacerdote Perduto di Pahuax	false
 ancillaries_colour_text_vco_anc_follower_lost_priest_pahuax	Il cadavere devastato di Lord Pocaxalan fu liberato dal Giardino di Nurgle e restaurato come Sacerdote Reliquia. Sebbene morto da tempo, il suo spirito persistente è ancora capace di grandi prodezze magiche.	false
 ancillaries_onscreen_name_vco_anc_weapon_white_sword_of_hoeth	Spada Bianca di Hoeth	false
-ancillaries_colour_text_vco_anc_weapon_white_sword_of_hoeth	Questa lama incantata fu donata a Oxyotl dal Sommo Maestro della Sapienza di Hoeth. Brilla splendidamente alla luce della Vera Luna.	false
+ancillaries_colour_text_vco_anc_weapon_white_sword_of_hoeth	Questa lama incantata fu donata a Oxyotl dal Sommo Custode del Sapere di Hoeth. Brilla splendidamente alla luce della Vera Luna.	false
 ancillaries_onscreen_name_vco_anc_follower_kroxigor_protector	Protettore Kroxigor	false
 ancillaries_colour_text_vco_anc_follower_kroxigor_protector	Uno Spirito della Giungla è un guerriero formidabile in qualsiasi schiera di guerra.	false
 ancillaries_onscreen_name_vco_anc_follower_jade_griffon_ghorst	Grifone di Giada	false
 ancillaries_colour_text_vco_anc_follower_jade_griffon_ghorst	Si dice che questo talismano luminoso sia stato benedetto da Magnus il Pio stesso. È un potente simbolo della vittoria di Helman sui Cultisti di Sigmar.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_white_ring_templehof	Anello Bianco di Templehof	false
-ancillaries_colour_text_vco_anc_enchanted_item_white_ring_templehof	Questo gingillo arcano fu strappato dalle mani fredde e morte del Cacciatore di Streghe Alberic von Korden, che ora serve nell'orda barcollante di Helman.	false
+ancillaries_colour_text_vco_anc_enchanted_item_white_ring_templehof	Questo gingillo arcano fu strappato dalle mani fredde e morte del Cacciatore di Streghe Alberico von Korden, che ora serve nell'orda barcollante di Helman.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_fleur_de_lys_brooch	Spilla del Giglio	false
-ancillaries_colour_text_vco_anc_enchanted_item_fleur_de_lys_brooch	Questa intricata spilla d'argento fu donata al Gran Teogonista da Repanse de Lyonesse come segno di amicizia. Diventa fredda come ghiaccio in presenza di esseri corrotti.	false
+ancillaries_colour_text_vco_anc_enchanted_item_fleur_de_lys_brooch	Questa intricata spilla d'argento fu donata al Gran Teogonista da Repanse di Lyonesse come segno di amicizia. Diventa fredda come ghiaccio in presenza di esseri corrotti.	false
 ancillaries_onscreen_name_vco_anc_weapon_hammer_of_smednir	Il Martello di Smednir	false
 ancillaries_colour_text_vco_anc_weapon_hammer_of_smednir	Smednir fu il primo degli Dei Antenati a forgiare le armi-runa travolgenti - come questo martello ornato - per cui i Dawi sono giustamente famosi.	false
 ancillaries_onscreen_name_vco_anc_armour_helmet_of_grungni	L'Elmo Semprecombustibile di Grungni	false
@@ -236,11 +236,11 @@ ancillaries_colour_text_vco_anc_armour_helmet_of_grungni	L'elmo fiammeggiante di
 ancillaries_onscreen_name_vco_anc_enchanted_item_lense_of_morgrim	La Lente Focale di Morgrim	false
 ancillaries_colour_text_vco_anc_enchanted_item_lense_of_morgrim	Gli strumenti venerati del primo Ingegnere Nano garantiscono al possessore i mezzi per replicare l'innovazione e le tecniche di fabbricazione di Morgrim per macchinari da guerra.	false
 ancillaries_onscreen_name_vco_anc_follower_thorgrim_eregrin_stonefist	Eregrin Stonefist	false
-ancillaries_colour_text_vco_anc_follower_thorgrim_eregrin_stonefist	Salvato dalle segrete di Black Crag, Eregrin Stonefist, cugino del Re Kazador Thunderhorn, è il prossimo in linea per il trono della Vetta di Ferro. Il grato governante di Karak Azul ha permesso al suo parente di combattere sotto il tuo stendardo, così che possa beneficiare della saggezza di un Sommo Re in materie di statecraft e guerra.	false
+ancillaries_colour_text_vco_anc_follower_thorgrim_eregrin_stonefist	Salvato dalle segrete di Rupe Nera, Eregrin Stonefist, cugino del Re Kazador Thunderhorn, è il prossimo in linea per il trono della Vetta di Ferro. Il grato governante di Karak Azul ha permesso al suo parente di combattere sotto il tuo stendardo, così che possa beneficiare della saggezza di un Sommo Re in materie di statecraft e guerra.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_thorgrim_hashuts_bane	Flagello di Hashut	false
 ancillaries_colour_text_vco_anc_enchanted_item_thorgrim_hashuts_bane	Questi guanti di gromril incisi con rune furono indossati dal Nano Bianco mentre prendeva l'incudine arcana del Nano Nero e la gettava nelle pozze di magma ribollente sottostanti. Hanno potenti proprietà annullatrici di magia.	false
 ancillaries_onscreen_name_vco_anc_weapon_elemental_blade	Lama Elementale	false
-ancillaries_colour_text_vco_anc_weapon_elemental_blade	Questa lama incantata, incastonata con Pietre di Potere da ogni Vento della Magia, rappresenta l'apice della padronanza di Balthasar Gelt sugli elementi.	false
+ancillaries_colour_text_vco_anc_weapon_elemental_blade	Questa lama incantata, incastonata con Pietre del Potere da ogni Vento della Magia, rappresenta l'apice della padronanza di Balthasar Gelt sugli elementi.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_philosophers_stone	La Pietra Filosofale	false
 ancillaries_colour_text_vco_anc_arcane_item_philosophers_stone	Conosciuta anche come Pietra d'Oro, questo gioiello semi-traslucido brilla di una luce interiore e irradia energie Camoniche.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_true_sapphire	Zaffiro Vero	false
@@ -252,7 +252,7 @@ ancillaries_colour_text_vco_anc_arcane_item_ghost_amber	I più grandi magister d
 ancillaries_onscreen_name_vco_anc_arcane_item_lumen_stone	Pietra del Lume	false
 ancillaries_colour_text_vco_anc_arcane_item_lumen_stone	Coloro che esercitano i venti di Hysh possono usare queste pietre per proiettare luce anche nei luoghi di totale oscurità.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_fire_ruby	Rubino di Fuoco	false
-ancillaries_colour_text_vco_anc_arcane_item_fire_ruby	Caldi al tatto, i Rubini di Fuoco di Aqshy possono canalizzare la forza bruciante dei Maghi Brillanti, accendendo la più piccola brace in un inferno furioso.	false
+ancillaries_colour_text_vco_anc_arcane_item_fire_ruby	Caldi al tatto, i Rubini di Fuoco di Aqshy possono canalizzare la forza bruciante dei Maghi Splendenti, accendendo la più piccola brace in un inferno furioso.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_crystal_mist	Cristallo di Nebbia	false
 ancillaries_colour_text_vco_anc_arcane_item_crystal_mist	Ombre si contorcono all'interno di questo cristallo frastagliato. Coloro che guardano la sua superficie multisfaccettata vedranno il loro spirito oscuro riflesso all'interno.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_vitaellum	Vitaellum	false
@@ -271,14 +271,14 @@ ancillaries_onscreen_name_vco_anc_follower_anomoq	Anomoq - Flagello dei Vermi	fa
 ancillaries_colour_text_vco_anc_follower_anomoq	Furono le visioni del Sacerdote Scinco, Anomoq, che guidarono il Culto Rosso al cuore marcio di Skavendom. Un tappeto contorto di serpenti lo segue in ogni battaglia, e fu la sua lama scintillante che pose fine alle vite di diversi membri del Consiglio dei Tredici.	false
 ancillaries_onscreen_name_vco_anc_follower_lotl	Lotl - Liberatore del Santuario di Rubino	false
 ancillaries_colour_text_vco_anc_follower_lotl	Questo possente Saurus serve come guardia del corpo del Profeta. Ha massacrato innumerevoli Skaven in battaglia e ha sventato molteplici tentativi di assassinio.	false
-ancillaries_onscreen_name_vco_anc_talisman_tehe_trophy_queek	La Testa del Prenditeste	false
+ancillaries_onscreen_name_vco_anc_talisman_tehe_trophy_queek	La Testa del Mozzateste	false
 ancillaries_colour_text_vco_anc_talisman_tehe_trophy_queek	La testa mozzata di Queek incute paura nei cuori di qualsiasi Skaven e ottiene cenni di approvazione da qualsiasi Nano.	false
 ancillaries_onscreen_name_vco_anc_weapon_tehe_trophy_skrolk	Prisma di Purificazione	false
 ancillaries_colour_text_vco_anc_weapon_tehe_trophy_skrolk	Recuperato da una camera dimenticata da tempo sotto Oyxl, quest'arma antica può ridurre gli Skaven in cenere in esplosioni di luce brillante.	false
 ancillaries_onscreen_name_vco_anc_weapon_tehe_trophy_tretch	Falcetto Sacrificale	false
 ancillaries_colour_text_vco_anc_weapon_tehe_trophy_tretch	La famigerata lama del Codavile ora è messa a uso migliore - tagliando le gole di innumerevoli vermi in cima agli altari sacrificali della Schiera Rossa.	false
 ancillaries_onscreen_name_vco_anc_follower_tehe_trophy_ikit	Golem di Ferro	false
-ancillaries_colour_text_vco_anc_follower_tehe_trophy_ikit	L'armatura che ancora contiene il cadavere marcio di Ikit Claw ora combatte al fianco della Schiera Rossa, grazie alla magia animatrice di un Sacerdote-Mago Slann.	false
+ancillaries_colour_text_vco_anc_follower_tehe_trophy_ikit	L'armatura che ancora contiene il cadavere marcio di Ikit Artiglio ora combatte al fianco della Schiera Rossa, grazie alla magia animatrice di uno Slann Mago Sacerdote.	false
 ancillaries_onscreen_name_vco_anc_follower_tehe_trophy_snikch	Assassini Scinco Camaleonte	false
 ancillaries_colour_text_vco_anc_follower_tehe_trophy_snikch	Veterani della Guerra Silenziosa che fu combattuta nelle strade e nelle fogne del Catai, questi Scinchi Camaleonte sono esperti nella guerra furtiva.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_tehe_trophy_throt	Motore Solare Portatile	false
@@ -289,7 +289,7 @@ ancillaries_onscreen_name_vco_anc_follower_ikit_mechanical_warrior	Guerriero Mec
 ancillaries_colour_text_vco_anc_follower_ikit_mechanical_warrior	Animato dalle energie scintillanti dell'Arco Nero, la strana creazione di Bagrian può schiacciare ossa con i suoi arti d'acciaio e fondere carne con il suo raggio della morte.	false
 ancillaries_onscreen_name_vco_anc_follower_ikit_parasite_engine	Motore Parassita	false
 ancillaries_colour_text_vco_anc_follower_ikit_parasite_engine	Questa abominazione tintinnante dalle molte zampe squarcia le foreste con le sue seghe distorte rotanti e cannoni inceneritori. La sua immensa fornace di warpietra erutta un fumo denso e verde che soffoca i cieli e avvelena la terra per leghe intorno.	false
-ancillaries_onscreen_name_vco_anc_weapon_ikit_blade_serpent_tongue	Lama della Lingua del Serpente	false
+ancillaries_onscreen_name_vco_anc_weapon_ikit_blade_serpent_tongue	Lama della Lingua di Serpente	false
 ancillaries_colour_text_vco_anc_weapon_ikit_blade_serpent_tongue	Il pugnale sacrificale di Tehenhauin fu rivendicato come trofeo dal suo cadavere fumante. La sua punta frastagliata ancora gocciola di veleno mortale.	false
 ancillaries_onscreen_name_vco_anc_follower_ikit_plague_pontifex	Arcicantore	false
 ancillaries_colour_text_vco_anc_follower_ikit_plague_pontifex	Chi comanda il Motore del Mondo ottiene gloria eterna, sebbene il potere insondabile che scorre attraverso di loro assicuri che la loro vita sia misurata in semplici giorni.	false
@@ -316,8 +316,8 @@ ancillaries_colour_text_vco_anc_follower_bloodcursed	Queste anime scuoiate sono 
 ancillaries_onscreen_name_vco_anc_follower_lietpold_the_black	Lietpold il Nero	false
 ancillaries_colour_text_vco_anc_follower_lietpold_the_black	Il Principe Comprato dalla Moneta e i suoi Cani da Guerra diedero un buon resoconto di sé durante l'Assedio di Nuln. È pronto a combattere ancora una volta al fianco di Elspeth... per un prezzo.	false
 ancillaries_onscreen_name_vco_main_anc_weapon_khazrak_black_hammer_hashut	Martello Nero di Hashut	false
-ancillaries_colour_text_vco_main_anc_weapon_khazrak_black_hammer_hashut	Questo martello dall'impugnatura nera porta la runa cornuta di Hashut, Padre dell'Oscurità. Khazrak lo rivendicò dal cadavere pietrificato di Astragoth Ironhand.	false
-ancillaries_onscreen_name_vco_anc_arcane_item_khazrak_daemonspite_crucible	Crogiolo di Demonodio	false
+ancillaries_colour_text_vco_main_anc_weapon_khazrak_black_hammer_hashut	Questo martello dall'impugnatura nera porta la runa cornuta di Hashut, Padre dell'Oscurità. Khazrak lo rivendicò dal cadavere pietrificato di Astragoth Manidiferro.	false
+ancillaries_onscreen_name_vco_anc_arcane_item_khazrak_daemonspite_crucible	Crogiolo di livore demoniaco	false
 ancillaries_colour_text_vco_anc_arcane_item_khazrak_daemonspite_crucible	Khazrak strappò quest'arma dalla presa morente di Drazhoath con un colpo della sua frusta. È uno scettro arcano potente, forgiato da ferro meteoritico e oro corrotto, temprato in sangue innocente e legato con anime uccise e dannate all'inferno.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_khazrak_inert_jewel	Gioiello Inerte	false
 ancillaries_colour_text_vco_anc_enchanted_item_khazrak_inert_jewel	Questa pietra preziosa fu strappata dalla corona della Regina Marrisith, ultimo monarca dell'enclave Eonir. La magia che una volta conteneva è stata da tempo esaurita.	false
@@ -334,11 +334,11 @@ ancillaries_colour_text_vco_anc_enchanted_item_khazrak_glamorous_jewel	Questa pi
 ancillaries_onscreen_name_vco_anc_enchanted_item_khazrak_blood_jewel	Gioiello di Sangue	false
 ancillaries_colour_text_vco_anc_enchanted_item_khazrak_blood_jewel	Questa pietra preziosa fu strappata dalla corona della Regina Marrisith, ultimo monarca dell'enclave Eonir. Brilla di una luce rosso scuro vorticante, garantendo a chi la indossa una certa misura della forza empia di un Vampiro.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_khazrak_azure_jewel	Gioiello Azzurro	false
-ancillaries_colour_text_vco_anc_enchanted_item_khazrak_azure_jewel	Questa pietra preziosa fu strappata dalla corona della Regina Marrisith, ultimo monarca dell'enclave Eonir. Brilla di una luce blu brillante, radiante con il potere rubato dell'ultima Tzarina di Kislev.	false
+ancillaries_colour_text_vco_anc_enchanted_item_khazrak_azure_jewel	Questa pietra preziosa fu strappata dalla corona della Regina Marrisith, ultimo monarca dell'enclave Eonir. Brilla di una luce blu brillante, radiante con il potere rubato dell'ultima Zarina di Kislev.	false
 ancillaries_onscreen_name_vco_anc_follower_taxidermied_trophy	Trofeo Impagliato	false
-ancillaries_colour_text_vco_anc_follower_taxidermied_trophy	Khazrak Occhio Unico. Una volta il terrore del Drakwald, ora un pezzo da esposizione nella corte del Conte Todbringer. Tale è il destino di tutti gli Uomini Bestia che incrociano le spade con i Lupi di Middenland.	false
-ancillaries_onscreen_name_vco_anc_talisman_wurrzag_mask_heavens	Maschera dei Cieli	false
-ancillaries_colour_text_vco_anc_talisman_wurrzag_mask_heavens	L'antica magia della maschera di questo Capo Scinco può dominare le menti delle bestie minori.	false
+ancillaries_colour_text_vco_anc_follower_taxidermied_trophy	Khazrak il Monocolo. Una volta il terrore del Drakwald, ora un pezzo da esposizione nella corte del Conte Todbringer. Tale è il destino di tutti gli Uominibestia che incrociano le spade con i Lupi di Middenland.	false
+ancillaries_onscreen_name_vco_anc_talisman_wurrzag_mask_heavens	Maschera dell'Empireo	false
+ancillaries_colour_text_vco_anc_talisman_wurrzag_mask_heavens	L'antica magia della maschera di questo Scinco Capo può dominare le menti delle bestie minori.	false
 ancillaries_onscreen_name_vco_anc_armour_wurrzag_scaled_cloak	Mantello Squamato	false
 ancillaries_colour_text_vco_anc_armour_wurrzag_scaled_cloak	Fatto dalla pelle scuoiata dell'antico Carnosauro, Grymloq, questo mantello protegge chi lo indossa da tutti tranne i colpi più terribili.	false
 ancillaries_onscreen_name_vco_anc_talisman_fist_gork	Pugno di Gork	false
@@ -348,17 +348,17 @@ ancillaries_colour_text_vco_anc_talisman_hand_mork	Questo antico guanto ornato f
 ancillaries_onscreen_name_vco_main_anc_weapon_orcscalibur	Orcscalibur	false
 ancillaries_colour_text_vco_main_anc_weapon_orcscalibur	Questo choppa ornato fu forgiato nei giorni in cui i Pelleverde regnavano supremi, se le affermazioni di Wurrzag sono da credere.	false
 ancillaries_onscreen_name_vco_anc_weapon_fools_lance	Lancia dello Sciocco	false
-ancillaries_colour_text_vco_anc_weapon_fools_lance	Quest'arma fu strappata dal cadavere straziato di Werner von Kriegstadt, Gran Maestro dei Cavalieri Pantera, la cui valorosa carica alla Battaglia di Osterwald fu prontamente interrotta da uno scatto secco delle fauci di Skullmuncha.	false
+ancillaries_colour_text_vco_anc_weapon_fools_lance	Quest'arma fu strappata dal cadavere straziato di Werner von Kriegstadt, Gran Maestro dei Cavalieri della Pantera, la cui valorosa carica alla Battaglia di Osterwald fu prontamente interrotta da uno scatto secco delle fauci di Maztikatezki.	false
 ancillaries_onscreen_name_vco_anc_weapon_ghal_maraz_gorbad	Ghal Maraz	false
-ancillaries_colour_text_vco_anc_weapon_ghal_maraz_gorbad	Ghal Maraz è il leggendario martello di Sigmar e uno degli artefatti magici più potenti del mondo intero. Fu strappato dalle mani fredde e morte dell'Imperatore Karl Franz dal famigerato Capoguerra Orco, Gorbad Ironclaw.	false
+ancillaries_colour_text_vco_anc_weapon_ghal_maraz_gorbad	Ghal Maraz è il leggendario martello di Sigmar e uno degli artefatti magici più potenti del mondo intero. Fu strappato dalle mani fredde e morte dell'Imperatore Karl Franz dal famigerato Orco Capoguerra, Zanguemarcio Artigliodiferro.	false
 ancillaries_onscreen_name_vco_anc_talisman_wu_xing_shield	Scudo Wu Xing	false
-ancillaries_colour_text_vco_anc_talisman_wu_xing_shield	Forgiato dai resti frantumati della Bussola Wu Xing, questo scudo può proteggere dai colpi sia fisici che arcani.	false
+ancillaries_colour_text_vco_anc_talisman_wu_xing_shield	Forgiato dai resti frantumati della Bussola di Wu Xing, questo scudo può proteggere dai colpi sia fisici che arcani.	false
 ancillaries_onscreen_name_vco_anc_follower_amanar	Amanar	false
-ancillaries_colour_text_vco_anc_follower_amanar	Questo colossale Merwyrm una volta dominava i mari prima di essere ucciso e rianimato come schiavo al servizio della Costa dei Vampiri. Nella morte, la sua forza primordiale ha solo continuato a crescere.	false
+ancillaries_colour_text_vco_anc_follower_amanar	Questo colossale Wyrm Marino una volta dominava i mari prima di essere ucciso e rianimato come schiavo al servizio della Costa dei Vampiri. Nella morte, la sua forza primordiale ha solo continuato a crescere.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_skarbrand_gilded_skull	Teschio Dorato	false
 ancillaries_colour_text_vco_anc_enchanted_item_skarbrand_gilded_skull	La testa mozzata di Settra, ora dorata con i resti fusi del suo tesoro a Khemri, serve come chiara prova della conquista di Skarbrand di Nehekhara.	false
 ancillaries_onscreen_name_vco_anc_follower_morgianas_toad	Famiglio Rospo	false
-ancillaries_colour_text_vco_anc_follower_morgianas_toad	Si dice che un tempo fosse un mago che dispiacque l'Incantatrice Fatata, il potere di questo famiglio può essere attinto per rafforzare i propri incantesimi o indebolire la magia dei propri nemici.	false
+ancillaries_colour_text_vco_anc_follower_morgianas_toad	Si dice che un tempo fosse un mago che dispiacque la Fata Incantatrice, il potere di questo famiglio può essere attinto per rafforzare i propri incantesimi o indebolire la magia dei propri nemici.	false
 ancillaries_onscreen_name_vco_anc_follower_bowmen_bergerac	Gli Uomini Allegri di Bergerac	false
 ancillaries_colour_text_vco_anc_follower_bowmen_bergerac	Quando i Cavalieri salparono in guerra, alcuni contadini si assunsero il compito di difendere le loro terre. Questa particolare banda si è guadagnata molta fama, sebbene abbiano una cattiva reputazione presso le autorità locali.	false
 ancillaries_onscreen_name_vco_anc_follower_marienburg_merchant	Maestro di Gilda di Marienburg	false
@@ -388,15 +388,15 @@ ancillaries_colour_text_vco_anc_follower_ska_amadri_ironbark	Mentre la follia di
 ancillaries_onscreen_name_vco_anc_enchanted_item_lokhir_dragonscale_cloak	Mantello di Scaglie di Drago	false
 ancillaries_colour_text_vco_anc_enchanted_item_lokhir_dragonscale_cloak	Questo mantello fu foggiato dal cadavere scorticato di Zhao Ming, il Drago di Ferro. Sebbene offra una protezione significativa, è pesantemente contaminato dall'influenza corruttrice della warpietra.	false
 ancillaries_onscreen_name_vco_anc_talisman_lokhir_dragon_heart	Cuore di Drago	false
-ancillaries_colour_text_vco_anc_talisman_lokhir_dragon_heart	Questo organo insanguinato fu strappato dal cadavere del Drago della Tempesta dopo che fu abbattuta da una grandinata di dardi dal Blessed Dread. Crepita di energia a malapena contenuta, l'ira della Matriarca Suprema che persiste persino nella morte.	false
+ancillaries_colour_text_vco_anc_talisman_lokhir_dragon_heart	Questo organo insanguinato fu strappato dal cadavere del Drago della Tempesta dopo che fu abbattuta da una grandinata di dardi dall'Orrore Benedetto. Crepita di energia a malapena contenuta, l'ira della Matriarca Suprema che persiste persino nella morte.	false
 ancillaries_onscreen_name_vco_anc_weapon_lokhir_jade_fangs	Zanne di Giada	false
-ancillaries_colour_text_vco_anc_weapon_lokhir_jade_fangs	Questa coppia di lame fu forgiata dalle zanne del Drago di Giada dopo che fu ucciso dal Drago Nero, Maelstrom, in un duello aereo sopra il Blessed Dread.	false
+ancillaries_colour_text_vco_anc_weapon_lokhir_jade_fangs	Questa coppia di lame fu forgiata dalle zanne del Drago di Giada dopo che fu ucciso dal Drago Nero, Maelstrom, in un duello aereo sopra l'Orrore Benedetto.	false
 ancillaries_onscreen_name_vco_anc_follower_mas_beastfiend	Demoniobestia	false
 ancillaries_colour_text_vco_anc_follower_mas_beastfiend	Questa terribile fusione di bestia e demone ha abbandonato la sua mandria per unirsi alla Compagnia Maledetta.	false
 ancillaries_onscreen_name_vco_anc_follower_adella	Adella delle Mille Bocche	false
 ancillaries_colour_text_vco_anc_follower_adella	Questa intrigante governante di Skeggi è benedetta da Tzeentch con un coro di bocche sussurranti sulla sua carne. Quando l'arrivo di Wulfrik frantumò il suo tenue dominio, Adella piegò il ginocchio – e ora volge le sue menzogne e intrighi al suo servizio.	false
 ancillaries_onscreen_name_vco_anc_weapon_trident_manann	Tridente di Manann	false
-ancillaries_colour_text_vco_anc_weapon_trident_manann	Wulfrik strappò questa reliquia sacra dal cadavere di Alberic de Bordeleaux. Ora il Tridente canalizza la furia di Manann per uno scopo molto più sanguinoso, scagliando i nemici da parte come legno alla deriva in una marea tempestosa.	false
+ancillaries_colour_text_vco_anc_weapon_trident_manann	Wulfrik strappò questa reliquia sacra dal cadavere di Alberico di Bordeleaux. Ora il Tridente canalizza la furia di Manann per uno scopo molto più sanguinoso, scagliando i nemici da parte come legno alla deriva in una marea tempestosa.	false
 ancillaries_onscreen_name_vco_anc_weapon_vangheists_lament	Lamento di Vangheist	false
 ancillaries_colour_text_vco_anc_weapon_vangheists_lament	Con questa lama l'arcitraditore Vangheist infranse il suo giuramento solenne, e così facendo, ottenne l'immortalità che cercava così disperatamente.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_jewel_deep	Gioiello delle Profondità	false
@@ -412,12 +412,12 @@ ancillaries_colour_text_vco_anc_weapon_moonblade	Quest'arma elegante fu un tempo
 ancillary_sets_name_vco_anc_set_eclipse	L'Eclisse	false
 ancillary_sets_description_vco_anc_set_eclipse	Oscurità e disarmonia discendono sul Catai. Solo il Serpente di Meishan può riportarli indietro nella luce.	false
 ancillaries_onscreen_name_vco_anc_follower_durthu_dwarf_diplomat	Inviato del Re Supremo	false
-ancillaries_colour_text_vco_anc_follower_durthu_dwarf_diplomat	Thorgrim Portatore di Rancore ha incaricato questo diplomatico di rafforzare la fragile pace stipulata tra i Nani di Karaz-a-Karak e l'orda selvaggia di Durthu.	false
+ancillaries_colour_text_vco_anc_follower_durthu_dwarf_diplomat	Thorgrim Portarancore ha incaricato questo diplomatico di rafforzare la fragile pace stipulata tra i Nani di Karaz-a-Karak e l'orda selvaggia di Durthu.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_vesperal_gem	Gemma Vesperale	false
 ancillaries_colour_text_vco_anc_arcane_item_vesperal_gem	Le anime imprigionate di Kemmler e Krell dimorano in questa gemma, visibili come luci fatate che turbinano nel suo nucleo.	false
-ancillaries_onscreen_name_vco_anc_arcane_item_stave_of_avelorn	Bastone di Avelorn	false
+ancillaries_onscreen_name_vco_anc_arcane_item_stave_of_avelorn	Bastone dell'Avelorn	false
 ancillaries_colour_text_vco_anc_arcane_item_stave_of_avelorn	Il simbolo del regno di Alarielle su Avelorn è un antico cimelio tramandato da un'Eterna Regina all'altra.	false
-ancillaries_onscreen_name_vco_anc_enchanted_item_star_of_avelorn	Stella di Avelorn	false
+ancillaries_onscreen_name_vco_anc_enchanted_item_star_of_avelorn	Stella dell'Avelorn	false
 ancillaries_colour_text_vco_anc_enchanted_item_star_of_avelorn	Un diadema di ithilmar con una gemma radiosa incastonata al suo interno, si dice sia una stella strappata dai cieli.	false
 ancillaries_onscreen_name_vco_anc_talisman_shieldstone_of_isha	Pietra Scudo di Isha	false
 ancillaries_colour_text_vco_anc_talisman_shieldstone_of_isha	Antica quanto Ulthuan stessa, la Pietra Scudo pulsa di energie protettive e di salvaguardia.	false
@@ -426,7 +426,7 @@ ancillary_sets_description_vco_anc_set_alarielle_lh	Gemme adornano l'Eterna Regi
 ancillaries_onscreen_name_vco_anc_follower_prince_yrellian	Principe Yrellian del Draco Marino	false
 ancillaries_colour_text_vco_anc_follower_prince_yrellian	Guidato dal dolore e vincolato dal suo voto di esilio, il figlio del Navigatore caccia i morti inquieti al fianco dei suoi fedeli draghi, Symiel e Aragnir.	false
 ancillaries_onscreen_name_vco_anc_follower_ishaya_vess	Ishaya Vess	false
-ancillaries_colour_text_vco_anc_follower_ishaya_vess	Una comandante veterana e luogotenente di fiducia del Signore dei Mari Aislinn. I secoli di esperienza di Ishaya nella Guardia del Mare di Lothern le hanno conferito uno stile di combattimento feroce e una disciplina ferrea.	false
+ancillaries_colour_text_vco_anc_follower_ishaya_vess	Una comandante veterana e luogotenente di fiducia del Signore del Mare Aislinn. I secoli di esperienza di Ishaya nella Guardie del Mare di Lothern le hanno conferito uno stile di combattimento feroce e una disciplina ferrea.	false
 ancillaries_onscreen_name_vco_anc_follower_ogg_halfheart	Ogg Cuoremezzo	false
 ancillaries_colour_text_vco_anc_follower_ogg_halfheart	Una montagna di muscoli guizzanti e tessuto cicatriziale, il primo ufficiale dello Swordfysh avanza nella mischia con il suo fidato maglio da fabbro, riducendo a poltiglia rossa tutto ciò che gli si trova davanti.	false
 ancillaries_onscreen_name_vco_anc_follower_sea_nymph	Ninfa del Mare	false
@@ -447,27 +447,27 @@ ancillaries_onscreen_name_vco_anc_follower_vangheist	Capitano Vangheist dello Sh
 ancillaries_colour_text_vco_anc_follower_vangheist	Attraverso il tradimento e la brutalità, Vangheist cercò l'immortalità. Trovò invece solo un'eternità di servitù alla Dreadfleet, il suo unico scopo portare miseria e disperazione a ogni orizzonte.	false
 ancillaries_onscreen_name_vco_anc_follower_mung_the_brutal	Mung il Brutale	false
 ancillaries_colour_text_vco_anc_follower_mung_the_brutal	Il Signore Ogre di Shang-Yang non si cura affatto del destino dei suoi simili di montagna; ha giurato la sua clava alla Tigre Bianca solo per soddisfare il suo sadismo perverso, cacciando le sue prede al fianco dei guerrieri più selvaggi di lei.	false
-ancillaries_onscreen_name_vco_anc_enchanted_item_aranessa_moondial	Meridiana Lunare del Capitano Roth	false
+ancillaries_onscreen_name_vco_anc_enchanted_item_aranessa_moondial	Orologio lunare del Capitano Roth	false
 ancillaries_colour_text_vco_anc_enchanted_item_aranessa_moondial	Questa particolare meridiana lunare permette al suo possessore di compiere prodigi di navigazione e pilotaggio apparentemente impossibili.	false
 ancillaries_onscreen_name_vco_anc_armour_gromril_tigerman_armour	Armatura di Gromril di Guerra	false
-ancillaries_colour_text_vco_anc_armour_gromril_tigerman_armour	Forgiata dai migliori artigiani di Karaz-a-Karak, questa armatura runica di gromril su misura fu donata alla Tigre Bianca dal Re Supremo Thorgrim Portatore di Rancore come eterno ringraziamento per aver liberato il mondo dai suoi malvagi consanguinei.	false
+ancillaries_colour_text_vco_anc_armour_gromril_tigerman_armour	Forgiata dai migliori artigiani di Karaz-a-Karak, questa armatura runica di gromril su misura fu donata alla Tigre Bianca dal Re Supremo Thorgrim Portarancore come eterno ringraziamento per aver liberato il mondo dai suoi malvagi consanguinei.	false
 ancillaries_onscreen_name_vco_anc_talisman_bhashiva_eye_of_sheerian	L'Occhio di Sheerian	false
-ancillaries_colour_text_vco_anc_talisman_bhashiva_eye_of_sheerian	Strappato dalla corona spezzata di Archaon e purificato dalla sua rovinosa corruzione, questo antico artefatto conferisce ora a Bhashiva una preveggenza limpida per proteggere un mondo che ha risparmiato dai Tempi della Fine.	false
+ancillaries_colour_text_vco_anc_talisman_bhashiva_eye_of_sheerian	Strappato dalla corona spezzata di Archaon e purificato dalla sua rovinosa corruzione, questo antico artefatto conferisce ora a Bhashiva una preveggenza limpida per proteggere un mondo che ha risparmiato dalla Fine dei Tempi.	false
 ancillaries_onscreen_name_vco_anc_talisman_noctulis_red_book	Il Libro Rosso di Van Hel	false
 ancillaries_colour_text_vco_anc_talisman_noctulis_red_book	Sottratto dalle rovine fumanti di un monastero bretonniano, gli incantesimi descritti in questo leggendario grimorio possono essere usati per infondere forza empia nelle assi marcite dei Colossi Necrofex.	false
 ancillaries_onscreen_name_vco_anc_follower_vampire_aranessa	Aranessa Deathspite dello Swordfysh	false
-ancillaries_colour_text_vco_anc_follower_vampire_aranessa	Concessa il Bacio di Sangue e vincolata al servizio eterno nella Dreadfleet, Aranessa Saltspite risorge come creatura della notte per comandare lo Swordfysh secondo la volontà del suo nuovo padrone.	false
+ancillaries_colour_text_vco_anc_follower_vampire_aranessa	Concessa il Bacio di Sangue e vincolata al servizio eterno nella Dreadfleet, Aranessa Sprezzodimare risorge come creatura della notte per comandare lo Swordfysh secondo la volontà del suo nuovo padrone.	false
 ancillaries_onscreen_name_vco_anc_armour_bashiva_bloodsteel_armour	Armatura di Acciaio Sanguinario	false
 ancillaries_colour_text_vco_anc_armour_bashiva_bloodsteel_armour	Si dice sia stata indossata un tempo da Kamau stesso, questa antica reliquia fu riforgiata nelle fiamme del Drago di Ferro e infusa delle sue magie più potenti - un gesto di gratitudine per aver liberato l'assedio di Shang-Yang.	false
 ancillaries_onscreen_name_vco_anc_follower_sigmar_sanguinis	Sigmar Sanguinis	false
-ancillaries_colour_text_vco_anc_follower_sigmar_sanguinis	Vincolato in servitù al suo nuovo padrone, l'Imperatore Che Non Fu guida ora la Guardia degli Abissi in cruente epurazioni per il Vecchio Mondo.	false
+ancillaries_colour_text_vco_anc_follower_sigmar_sanguinis	Vincolato in servitù al suo nuovo padrone, l'Imperatore Che Non Fu guida ora la Guardia Abissale in cruente epurazioni per il Vecchio Mondo.	false
 ancillaries_onscreen_name_vco_anc_follower_the_corpse_king	Il Re Cadavere	false
 ancillaries_colour_text_vco_anc_follower_the_corpse_king	Ora un cadavere marcescente racchiuso in una piastra verde smeraldo, il Sacremor cavalca una cavalcatura etherea al fianco delle orde strascicanti del Conte Noctilus, abbattendo senza pietà proprio il popolo che era destinato a governare.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_liber_caelestior	Il Liber Caelestior	false
 ancillaries_colour_text_vco_anc_arcane_item_liber_caelestior	Rubato prima che potesse mai spezzare la mente dell'uomo destinato a diventare l'Eletto, questo tomo terrificante è ora impugnato dai negromanti della Dreadfleet con grande efficacia.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_noctulis_books_nagash	I Libri di Nagash	false
 ancillaries_colour_text_vco_anc_enchanted_item_noctulis_books_nagash	Navigando fino a un punto nel tempo in cui i Libri di Nagash non erano ancora stati disseminati ai quattro angoli del mondo, il Conte Noctilus riuscì a sottrarre senza fatica l'intera collezione del Grande Necromante in un solo colpo.	false
-ancillaries_onscreen_name_vco_anc_weapon_noctulis_soteks_blade	Lama della Lingua del Serpente	false
+ancillaries_onscreen_name_vco_anc_weapon_noctulis_soteks_blade	Lama della Lingua di Serpente	false
 ancillaries_colour_text_vco_anc_weapon_noctulis_soteks_blade	Ancora grondante del sangue freddo del più grande messaggero di Sotek, questo pugnale sacrificale falcia ora innumerevoli anime nel nome del Conte Noctilus.	false
 ancillaries_onscreen_name_vco_anc_weapon_noctulis_blood_soaked_blade	Lama Insanguinata	false
 ancillaries_colour_text_vco_anc_weapon_noctulis_blood_soaked_blade	Questa lama terrificante fu conquistata dal Conte Noctilus dopo aver abbattuto in duello uno dei campioni squamosi di Othoris. Brilla con una debole luce blu.	false
