@@ -33,7 +33,7 @@ effects_description_vco_nor_wul_marauder_spear_hunter_primal_instincts	Abilità 
 effects_description_vco_nor_wul_movement_range_post_raze_port	Capacità di movimento durante la campagna: %+n% dopo aver raso al suolo un insediamento portuale	true
 effects_description_vco_nor_wul_units_unlock_dummy	Sblocca nuove unità Demoniache dopo essersi impegnati con un Dio del Caos	true
 effects_description_vco_skv_clan_moulder_strength	Forza dell'arma: %+n% per tutte le unità del Clan Moulder	true
-effects_description_vco_skv_clans_impressed	Notizie della rapida fine Cathayiana hanno raggiunto i Clan, e per quanto ci provino non possono nascondere quanto siano impressionati!	true
+effects_description_vco_skv_clans_impressed	Notizie della rapida fine del Catai hanno raggiunto i Clan, e per quanto ci provino non possono nascondere quanto siano impressionati!	true
 effects_description_vco_skv_food	Cibo generato: %n	true
 effects_description_vco_skv_melee_attack_vs_vampires	Attacco corpo a corpo: %+n contro Vampiri	true
 effects_description_vco_skv_melee_defence_vs_vampires	Difesa corpo a corpo: %+n contro Vampiri	true
@@ -115,7 +115,7 @@ effects_description_vco_skv_tre_dilemma	Un dilemma offrirà una scelta tra poten
 effects_description_vco_def_hel_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_ksl_mot_malediction_dummy_1	Madre Ostankya scatenerà la "Maledizione della Rovina" Hex	true
 effects_description_vco_lord_abilities_lustrian_concoction	Abilità: "Intrugli Lustriani"	true
-effects_description_vco_lord_abilities_cathayan_concoction	Abilità: "Intrugli Cathayani"	true
+effects_description_vco_lord_abilities_cathayan_concoction	Abilità: "Intrugli del Catai"	true
 effects_description_vco_skv_sni_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_dwf_ung_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
 effects_description_vco_vmp_vla_dilemma	Un dilemma offrirà una scelta tra potenti ricompense!	true
@@ -387,7 +387,7 @@ effects_description_vco_nor_sayl_dr_dummy_2	Quattro Missioni Leggendarie divente
 effects_description_vco_effect_force_stat_barrier_against_chaos	Punti ferita barriera: %n quando combatte contro le Forze del Caos	true
 effects_description_vco_ocd_character_stat_enable_flaming_attacks	Abilita attacchi infuocati	true
 effects_description_vco_ocd_enemy_fire_resistance	Debolezza ai Danni da Fuoco: +20%%	true
-effects_description_vco_sayls_observatory_dummy	Ottieni visibilità completa sul Cathay	true
+effects_description_vco_sayls_observatory_dummy	Ottieni visibilità completa sul Catai	true
 effects_description_vco_weapon_strength_against_foc1	Forza dell’arma: %n% quando si combatte contro armate che diffondono corruzione	true
 effects_description_vco_effect_enable_attrition_durthu_spite_swarms	Abilita logoramento Sciami di Spite [[img:icon_attrition]][[/img]] (armate nemiche nella regione)	true
 effects_description_vco_effect_enable_attrition_miao_lingering_storms	Miao Ying scatenerà potenti tempeste quando saccheggia o rade al suolo le regioni	true

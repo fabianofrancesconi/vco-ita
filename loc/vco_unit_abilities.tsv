@@ -7,7 +7,7 @@ unit_abilities_onscreen_name_vco_wh3_main_army_abilities_fozzriks_verdant_burst	
 unit_abilities_tooltip_text_vco_wh3_main_army_abilities_fozzriks_verdant_burst	La Fortezza di Fozzrik si dispiega come un fiore gigante, bagnando i combattenti sotto in un'effusione di magia della vita.	false
 unit_abilities_onscreen_name_vco_lord_abilities_lustrian_concoction	Intrugli Lustriani	false
 unit_abilities_tooltip_text_vco_lord_abilities_lustrian_concoction	Una potente miscela di umori estratti di larve Itxi, foglie schiacciate di Loto della Giungla e piume di Coatl garantisce a chi la beve rinnovata vitalità e una padronanza impareggiabile dei Venti della Magia... almeno finché gli effetti non svaniscono.	false
-unit_abilities_onscreen_name_vco_lord_abilities_cathayan_concoction	Intrugli Cathayani	false
+unit_abilities_onscreen_name_vco_lord_abilities_cathayan_concoction	Intrugli del Catai	false
 unit_abilities_tooltip_text_vco_lord_abilities_cathayan_concoction	Una potente miscela di corno di Ki-rin in polvere, denti schiacciati di Leone di Giada e piume di Uomini Corvo d'Onice garantisce a chi la beve rinnovata vitalità e una padronanza impareggiabile dei Venti della Magia... almeno finché gli effetti non svaniscono.	false
 unit_abilities_onscreen_name_vco_unit_passive_everqueens_touch	Tocco della Regina Eterna	false
 unit_abilities_tooltip_text_vco_unit_passive_everqueens_touch	Il tocco di Alarielle, così lenitivo per i puri di cuore, è anatema per coloro che hanno anche solo una macchia di corruzione nei loro cuori.	false
@@ -18,7 +18,7 @@ unit_abilities_tooltip_text_vco_wh3_main_army_abilities_railway_gun_barrage	Tren
 unit_abilities_onscreen_name_vco_passive_effect_grudgestriker	Colpiscirancore	false
 unit_abilities_tooltip_text_vco_passive_effect_grudgestriker	Quando il Sommo Re entra nella mischia, la sua ascia non riposa finché ogni ultimo vendicatore di rancori non giace morto ai suoi piedi!	false
 unit_abilities_onscreen_name_vco_lord_abilities_aureate_ambrosia	Ambrosia Aurea	false
-unit_abilities_tooltip_text_vco_lord_abilities_aureate_ambrosia	Un prodotto di mesi di lavori dagli sforzi congiunti degli Alchimisti Cathayani e dei Maghi dell'Ordine d'Oro, questa tintura indurisce sia il corpo che lo spirito contro ogni attacco.	false
+unit_abilities_tooltip_text_vco_lord_abilities_aureate_ambrosia	Un prodotto di mesi di lavori dagli sforzi congiunti degli Alchimisti del Catai e dei Maghi dell'Ordine d'Oro, questa tintura indurisce sia il corpo che lo spirito contro ogni attacco.	false
 unit_abilities_onscreen_name_vco_effect_army_ability_soteks_wrath	Ira di Sotek	false
 unit_abilities_tooltip_text_vco_effect_army_ability_soteks_wrath	Il veleno di Sotek spruzza dai cieli, condannando i nemici del Culto Rosso a una morte lenta e agonizzante.	false
 unit_abilities_onscreen_name_vco_effect_army_ability_crimson_crusade	Crociati Cremisi	false
@@ -124,7 +124,7 @@ unit_abilities_tooltip_text_vco_passive_ability_bloodthirsty	Coloro che bagnano 
 unit_abilities_onscreen_name_vco_wychwethyl_orc_drums	Tamburo di Wychwethyl	false
 unit_abilities_tooltip_text_vco_wychwethyl_orc_drums	Questo tamburo fu fatto dalla pelle scorticata di un Signore della Guerra Orco che fu ucciso in battaglia alla Radura del Dolore.	false
 unit_abilities_onscreen_name_vco_wh3_main_army_abilities_coastal_barrage	Sbarramento d'Artiglieria	false
-unit_abilities_tooltip_text_vco_wh3_main_army_abilities_coastal_barrage	La maestria Cathayiana nella polvere da sparo permette ai loro cannoni di essere sparati da grandi distanze. L'esplosione risultante è ancora abbastanza per perforare l'armatura e frantumare le ossa.	false
+unit_abilities_tooltip_text_vco_wh3_main_army_abilities_coastal_barrage	La maestria del Catai nella polvere da sparo permette ai loro cannoni di essere sparati da grandi distanze. L'esplosione risultante è ancora abbastanza per perforare l'armatura e frantumare le ossa.	false
 unit_abilities_onscreen_name_vco_passive_ability_primal_rage_generic	Furia Primordiale	false
 unit_abilities_tooltip_text_vco_passive_ability_primal_rage_generic	Quando la bestia interiore prende il sopravvento, ogni pensiero ragionato svanisce, sostituito da un bisogno irresistibile di lacerare e strappare con denti e artigli.	false
 unit_abilities_onscreen_name_vco_passive_ability_nkari_soul_harvest	Raccolto delle Anime	false

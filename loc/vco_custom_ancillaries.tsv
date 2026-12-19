@@ -46,7 +46,7 @@ ancillaries_colour_text_vco_anc_talisman_the_eye_of_sheerian	Chiamato così dal 
 ancillaries_onscreen_name_vco_anc_enchanted_item_black_dragon_egg	Uovo di Drago Nero Liberato	true
 ancillaries_colour_text_vco_anc_enchanted_item_black_dragon_egg	A Ulthuan, l'uovo di un Drago è sacro, e severa punizione attende chiunque metta in pericolo o disturbi un nido di Draghi. Per i Vampiri, un uovo di Drago non è altro che una potenziale fonte di potere, e i loro nidi nient'altro che culle per nutrire quel potere. Questo particolare uovo fu liberato dalle grinfie della Sorellanza Lahmiana. Shackolot ha giurato di crescerlo fino alla maturità.	true
 ancillaries_onscreen_name_vco_anc_enchanted_item_dragonfire_staff	Bastone del Fuoco di Drago	true
-ancillaries_colour_text_vco_anc_enchanted_item_dragonfire_staff	Questo nodoso bastone di progettazione di Helman fu intagliato da un ramo marcio della Foresta Infestata. È ornato da una cima d'argento ornata a forma di testa di drago, un potente artefatto arcano saccheggiato da una carovana cathayiana.	true
+ancillaries_colour_text_vco_anc_enchanted_item_dragonfire_staff	Questo nodoso bastone di progettazione di Helman fu intagliato da un ramo marcio della Foresta Infestata. È ornato da una cima d'argento ornata a forma di testa di drago, un potente artefatto arcano saccheggiato da una carovana del Catai.	true
 ancillaries_onscreen_name_vco_anc_arcane_item_eye_of_the_deep	Occhio dell'Abisso	true
 ancillaries_colour_text_vco_anc_arcane_item_eye_of_the_deep	Un orbe intricatamente lavorato di materiale sconosciuto che luccica di una luce ultraterrena. Cylostra lo ricevette da una strana entità che incontrò nel Mare Sotterraneo.	true
 ancillaries_onscreen_name_vco_anc_arcane_item_golden_lamp	Lampada Dorata	true
@@ -131,7 +131,7 @@ ancillaries_onscreen_name_vco_anc_armour_rictus_plate_armour	Armatura a Piastre 
 ancillaries_colour_text_vco_anc_armour_rictus_plate_armour	Questa armatura a piastre è composta interamente di warpietra. Il pettorale è inciso con il simbolo del Clan Rictus.	false
 ancillaries_onscreen_name_vco_anc_talisman_lustrian_concoction	Mistura Lustriana	false
 ancillaries_colour_text_vco_anc_talisman_lustrian_concoction	Una potente miscela di umori estratti da larve Itxi, foglie schiacciate di Loto della Giungla e piume di Coatl garantisce a chi la beve rinnovata vitalità e una padronanza impareggiabile dei Venti della Magia... almeno finché gli effetti non svaniscono.	false
-ancillaries_onscreen_name_vco_anc_talisman_cathayan_concoction	Mistura Cathayiana	false
+ancillaries_onscreen_name_vco_anc_talisman_cathayan_concoction	Mistura del Catai	false
 ancillaries_colour_text_vco_anc_talisman_cathayan_concoction	Una potente miscela di corno di Ki-rin in polvere, denti schiacciati di Leone di Giada e piume di Uomini Corvo di Onice garantisce a chi la beve rinnovata vitalità e una padronanza impareggiabile dei Venti della Magia... almeno finché gli effetti non svaniscono.	false
 ancillaries_onscreen_name_vco_anc_talisman_kemmler_black_arc	L'Arco Nero	false
 ancillaries_colour_text_vco_anc_talisman_kemmler_black_arc	L'Arco Nero è un pezzo di pura warpietra sospesa in energia magica. Aprire l'Arco significa scatenare la morte sul nemico.	false
@@ -262,7 +262,7 @@ ancillaries_colour_text_vco_anc_follower_fozzriks_flying_fortress	Con una serie 
 ancillaries_onscreen_name_vco_anc_follower_carnival_of_chaos	Maestro del Carnevale	false
 ancillaries_colour_text_vco_anc_follower_carnival_of_chaos	Questo Prescelto di Nurgle assetato di potere guida i suoi intrattenitori demoniaci attraverso i regni mortali, portando intrattenimento stravagante nelle loro vite altrimenti cupe.	false
 ancillaries_onscreen_name_vco_anc_talisman_aureate_ambrosia	Ambrosia Dorata	false
-ancillaries_colour_text_vco_anc_talisman_aureate_ambrosia	Prodotto di mesi di fatiche dagli sforzi congiunti di Alchimisti Cathayani e Maghi dell'Ordine dell'Oro, questa tintura indurisce sia il corpo che lo spirito contro ogni attacco.	false
+ancillaries_colour_text_vco_anc_talisman_aureate_ambrosia	Prodotto di mesi di fatiche dagli sforzi congiunti di Alchimisti del Catai e Maghi dell'Ordine dell'Oro, questa tintura indurisce sia il corpo che lo spirito contro ogni attacco.	false
 ancillaries_onscreen_name_vco_main_anc_weapon_sceptre_of_titans	Scettro dei Titani	false
 ancillaries_colour_text_vco_main_anc_weapon_sceptre_of_titans	Nonostante fosse infuso con la forza di un Titano Celeste, Greasus non fu all'altezza di Tamurkhan, che lo uccise in combattimento singolo e rivendicò questo scettro opulentemente decorato come trofeo.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_argalens_pendant	Ciondolo di Argalen	false
@@ -280,7 +280,7 @@ ancillaries_colour_text_vco_anc_weapon_tehe_trophy_tretch	La famigerata lama del
 ancillaries_onscreen_name_vco_anc_follower_tehe_trophy_ikit	Golem di Ferro	false
 ancillaries_colour_text_vco_anc_follower_tehe_trophy_ikit	L'armatura che ancora contiene il cadavere marcio di Ikit Claw ora combatte al fianco della Schiera Rossa, grazie alla magia animatrice di un Sacerdote-Mago Slann.	false
 ancillaries_onscreen_name_vco_anc_follower_tehe_trophy_snikch	Assassini Scinco Camaleonte	false
-ancillaries_colour_text_vco_anc_follower_tehe_trophy_snikch	Veterani della Guerra Silenziosa che fu combattuta nelle strade e nelle fogne di Cathay, questi Scinchi Camaleonte sono esperti nella guerra furtiva.	false
+ancillaries_colour_text_vco_anc_follower_tehe_trophy_snikch	Veterani della Guerra Silenziosa che fu combattuta nelle strade e nelle fogne del Catai, questi Scinchi Camaleonte sono esperti nella guerra furtiva.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_tehe_trophy_throt	Motore Solare Portatile	false
 ancillaries_colour_text_vco_anc_arcane_item_tehe_trophy_throt	Il frammento di warpietra che era una volta incastonato nella cavità oculare di Throt è stato purificato con magia purificatrice. Il cristallo limpido ora serve come lente focalizzatrice, sfruttando la luce solare e canalizzandola in un raggio incenerente letale.	false
 ancillaries_onscreen_name_vco_anc_talisman_ikit_black_arc	L'Arco Nero	false
@@ -378,7 +378,7 @@ ancillaries_colour_text_vco_anc_enchanted_item_lotus_bloom_draught	Una singola g
 ancillaries_onscreen_name_vco_anc_follower_durthu_beast_keeper	Kaelgru il Custode delle Bestie	false
 ancillaries_colour_text_vco_anc_follower_durthu_beast_keeper	Con la sua missione completata, il figlio di Gruarth ora combatte al fianco del bosco sacro di Durthu.	false
 ancillaries_onscreen_name_vco_anc_dragonscale_cloak_li_dao	Mantello di Scaglie di Drago	false
-ancillaries_colour_text_vco_anc_dragonscale_cloak_li_dao	Dopo aver assunto con un incantesimo le sembianze di un'avvenente nobildonna di Cathay, Drycha sedusse Li Dao e lo assassinò subito dopo nella sua camera da letto. La sua pelle scuoiata fu presa come trofeo e trasformata in questo mantello.	false
+ancillaries_colour_text_vco_anc_dragonscale_cloak_li_dao	Dopo aver assunto con un incantesimo le sembianze di un'avvenente nobildonna del Catai, Drycha sedusse Li Dao e lo assassinò subito dopo nella sua camera da letto. La sua pelle scuoiata fu presa come trofeo e trasformata in questo mantello.	false
 ancillaries_onscreen_name_vco_anc_follower_ska_kerillian	Kerillian la Guardiasentieri	false
 ancillaries_colour_text_vco_anc_follower_ska_kerillian	Dopo aver ceduto alle magie seducenti di Drycha, questa elfa abbatté i suoi quattro compagni e massacrò la guarnigione a Ubersreik.	false
 ancillaries_onscreen_name_vco_anc_follower_ska_wychwethyl	Wychwethyl il Selvaggio	false
@@ -406,11 +406,11 @@ ancillaries_colour_text_vco_anc_talisman_lokhir_mathlanns_gardbrace	Colui che de
 ancillaries_onscreen_name_vco_anc_enchanted_item_dechala_elixir_of_excess	Elisir dell'Eccesso	false
 ancillaries_colour_text_vco_anc_enchanted_item_dechala_elixir_of_excess	Contenuto in questa fiala c'è un potente intruglio creato da Dechala stessa usando una miscela empia di reagenti esotici e i suoi stessi fluidi vili.	false
 ancillaries_onscreen_name_vco_anc_weapon_sunblade	La Lama Solare	false
-ancillaries_colour_text_vco_anc_weapon_sunblade	Questa lama scintillante fu trovata nei resti fumanti di una carovana di rifornimenti Cathayana. Si dice fosse stata forgiata dalle fiamme dello stesso Imperatore Drago.	false
+ancillaries_colour_text_vco_anc_weapon_sunblade	Questa lama scintillante fu trovata nei resti fumanti di una carovana di rifornimenti del Catai. Si dice fosse stata forgiata dalle fiamme dello stesso Imperatore Drago.	false
 ancillaries_onscreen_name_vco_anc_weapon_moonblade	La Lama Lunare	false
 ancillaries_colour_text_vco_anc_weapon_moonblade	Quest'arma elegante fu un tempo impugnata da un rampollo dell'Imperatrice Luna, che pianse mentre era costretta a volgere la sua lama argentata contro la propria stirpe – in definitiva invano.	false
 ancillary_sets_name_vco_anc_set_eclipse	L'Eclisse	false
-ancillary_sets_description_vco_anc_set_eclipse	Oscurità e disarmonia discendono su Cathay. Solo il Serpente di Meishan può riportarli indietro nella luce.	false
+ancillary_sets_description_vco_anc_set_eclipse	Oscurità e disarmonia discendono sul Catai. Solo il Serpente di Meishan può riportarli indietro nella luce.	false
 ancillaries_onscreen_name_vco_anc_follower_durthu_dwarf_diplomat	Inviato del Re Supremo	false
 ancillaries_colour_text_vco_anc_follower_durthu_dwarf_diplomat	Thorgrim Portatore di Rancore ha incaricato questo diplomatico di rafforzare la fragile pace stipulata tra i Nani di Karaz-a-Karak e l'orda selvaggia di Durthu.	false
 ancillaries_onscreen_name_vco_anc_arcane_item_vesperal_gem	Gemma Vesperale	false
