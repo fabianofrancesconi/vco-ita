@@ -961,16 +961,22 @@ effect_bundles_localised_title_vco_victory_payload_sla_dec_2	They Who Thirst
 effect_bundles_localised_description_vco_victory_payload_sla_dec_2	With the newly-brewed Elixir flowing through their veins, Dechala’s chosen have become instruments of unparalleled agony, all thoughts gone from their mind, save an overwhelming urge to commit acts of wanton destruction and debauchery in their Mistress’ name.
 effect_bundles_localised_title_vco_victory_payload_sla_dec_3	Tides of Torment
 effect_bundles_localised_description_vco_victory_payload_sla_dec_3	We have found Samael, but he is not alone...
+effect_bundles_localised_title_vco_victory_payload_sla_dec_3_1	Transcendent
+effect_bundles_localised_description_vco_victory_payload_sla_dec_3_1	As Samael’s ruined corpse collapses into shimmering dust, Dechala is bathed in a blinding, iridescent light that burns away the last vestiges of her mortality. When she rises again, it is as a Daemon Princess, a whirlwind of torment denied no longer.
 effect_bundles_localised_title_vco_victory_payload_hef_ais_1	Naval Superiority
 effect_bundles_localised_description_vco_victory_payload_hef_ais_1	With the restoration of the Dragonships now complete, Aislinn’s armada stands as the most formidable naval force the world has ever seen.
 effect_bundles_localised_title_vco_victory_payload_hef_ais_2	Finubar’s Favoured
 effect_bundles_localised_description_vco_victory_payload_hef_ais_2	With the colonies secured, Aislinn’s standing at court has improved considerably, though few will ever forget the incident at Marienburg...
+effect_bundles_localised_title_vco_victory_payload_hef_ais_2_1	Master of the Tides
+effect_bundles_localised_description_vco_victory_payload_hef_ais_2_1	By deciphering the ancient writings of long dead Sea Elves, Aislinn has mastered potent incantations that once roused the fury of Mathlann.
 effect_bundles_localised_title_vco_victory_payload_hef_ais_3	Global Shipping Lanes
 effect_bundles_localised_description_vco_victory_payload_hef_ais_3	From the Sea of Claws to the Gates of Calith, no merchant fleet need fear the horizon. With the trade routes scoured of filth, the world’s riches can now flow into the coffers of Ulthuan from every distant shore.
 effect_bundles_localised_title_vco_victory_payload_nor_say_1	The Rite of the Faithless
 effect_bundles_localised_description_vco_victory_payload_nor_say_1	With the Dark Ritual complete, Sayl will attempt to harness the Black Winds.
 effect_bundles_localised_title_vco_victory_payload_nor_say_2	The Dragon’s Hoard
 effect_bundles_localised_description_vco_victory_payload_nor_say_2	The Celestial Empire has been bled dry. Its jade vaults shattered, its artifacts seized, and its ancient scrolls stolen to fuel new sorceries.
+effect_bundles_localised_title_vco_victory_payload_nor_say_2_compass	Corrupted Wu Xing Compass
+effect_bundles_localised_description_vco_victory_payload_nor_say_2_compass	This powerful artefact was once used to protect the people of Cathay. Now, it is utilised as a weapon of war, unleashing fearsome magics upon those it once safeguarded.
 effect_bundles_localised_title_vco_victory_payload_nor_say_3	Enslaved Pantheon
 effect_bundles_localised_description_vco_victory_payload_nor_say_3	By harnessing the seven-fold powers of these ensnared godlings, Sayl has ascended to newfound heights of power.
 effect_bundles_localised_title_vco_victory_payload_sla_nka_1_new	Herald of Dismay
@@ -1122,3 +1128,40 @@ effect_bundles_localised_description_vco_victory_payload_cst_cyl_2_what_lurks_be
 effect_bundles_localised_title_vco_victory_payload_cst_cyl_damned_knights_unlocked	Cult of the Wailing Lady
 effect_bundles_localised_description_vco_victory_payload_cst_cyl_damned_knights_unlocked	Cylostra's siren call echoes across the land, luring knights from all across Bretonnia to renounce the Lady of the Lake and pledge themselves to their new mistress, even unto death!
 effect_bundles_localised_title_vco_victory_payload_all_ultimate_victory_dummy	Ultimate Victory!
+effect_bundles_localised_description_vco_victory_payload_all_ultimate_victory_dummy	You have conquered every challenge laid before you and crushed every rival that stood in your way. Claim this victory to witness the final chapter of your glorious triumph!
+effect_bundles_localised_title_vco_victory_payload_emp_tod_3_norsca_crusader	Victorious Crusaders
+effect_bundles_localised_description_vco_victory_payload_emp_tod_3_norsca_crusader	The lands of Norsca have been tamed, its people subdued or slain by Teutogen steel. The crusaders of Middenland stand victorious, their wolfish fury burning brighter than ever!
+effect_bundles_localised_title_vco_region_payload_middenball_1a	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_1a	From beggars to burghers, all of Middenheim has caught Middenball fever. Every tavern, square and alleyway now echoes with arguments over teams, wagers and yesterday’s matches.
+effect_bundles_localised_title_vco_region_payload_middenball_1b	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_1b	From beggars to burghers, all of Middenheim has caught Middenball fever. Every tavern, square and alleyway now echoes with arguments over teams, wagers and yesterday’s matches.
+effect_bundles_localised_title_vco_region_payload_middenball_2a	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_2a	Middenheim is currently recovering from a spate of Middenball-inspired hooliganism that spilled into the streets of the city proper.
+effect_bundles_localised_title_vco_region_payload_middenball_2b	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_2b	Middenheim is currently recovering from a spate of Middenball-inspired hooliganism that spilled into the streets of the city proper.
+effect_bundles_localised_title_vco_region_payload_middenball_3a	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_3a	From beggars to burghers, all of Middenheim has caught Middenball fever. Every tavern, square and alleyway now echoes with arguments over the newly codified ‘Middenheim Rules’.
+effect_bundles_localised_title_vco_region_payload_middenball_3b	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_3b	From beggars to burghers, all of Middenheim has caught Middenball fever. Every tavern, square and alleyway now echoes with arguments over the newly codified ‘Middenheim Rules’.
+effect_bundles_localised_title_vco_region_payload_middenball_4a	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_4a	From beggars to burghers, all of Middenheim has caught Middenball fever. Halflings from the Moot have capitalised on the situation, and their stalls can now be spotted on nearly every street corner surrounding the Bernabau.
+effect_bundles_localised_title_vco_region_payload_middenball_4b	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_4b	From beggars to burghers, all of Middenheim has caught Middenball fever. Halflings from the Moot have capitalised on the situation, and their stalls can now be spotted on nearly every street corner surrounding the Bernabau.
+effect_bundles_localised_title_vco_region_payload_middenball_5a	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_5a	From beggars to burghers, all of Middenheim has caught Middenball fever. Every tavern, square and alleyway now echoes with excitement over the upcoming Premier League.
+effect_bundles_localised_title_vco_region_payload_middenball_5b	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_5b	From beggars to burghers, all of Middenheim has caught Middenball fever. Every tavern, square and alleyway now echoes with excitement over the upcoming Premier League.
+effect_bundles_localised_title_vco_region_payload_middenball_6	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_6	Middenheim is currently hosting the inaugural Middenball Premier League. Thousands of roaring fans have flooded the streets, eager for a bone-breaking tournament that will go down in history!
+effect_bundles_localised_title_vco_region_payload_middenball_premiere_league	Middenball Mania!
+effect_bundles_localised_description_vco_region_payload_middenball_premiere_league	This city is currently hosting the Middenball Premier League. Fans from across the Empire have flooded through the gates to watch the nation’s greatest teams clash in a thrilling display of grit, speed, and tactical brilliance.
+effect_bundles_localised_title_vco_payload_middenball_champions	Middenball Champions
+effect_bundles_localised_description_vco_payload_middenball_champions	News of the Middenheim Howlers' victory in this season’s Middenball Premier League has sparked widespread euphoria across the land, uniting the commonfolk in a wave of provincial pride and boisterous revelry.
+effect_bundles_localised_title_vco_payload_crimson_skull_riots	Heightened Cult Activity
+effect_bundles_localised_description_vco_payload_crimson_skull_riots	Cultists of the Crimson Skull have begun openly butchering citizens across Middenland, sparking riots amongst the populace.
+effect_bundles_localised_title_vco_dummy_payload_vial_grail_water	Vial of Grail Water
+effect_bundles_localised_description_vco_dummy_payload_vial_grail_water	“It weighs no more than a sparrow’s egg, yet I have never carried anything so heavy...”
+effect_bundles_localised_title_vco_dummy_payload_silverine_ward	Silverine Ward
+effect_bundles_localised_description_vco_dummy_payload_silverine_ward	“The Elves call it stolen, the Dwarfs call it reparation, and I, being wise, call it nothing at all.”
+effect_bundles_localised_title_vco_anc_magic_standard_shadow_banner	Shadow Banner
+effect_bundles_localised_description_vco_anc_magic_standard_shadow_banner	Warriors fighting under the Shadow Banner find themselves imbued with something of their rightful king’s merciless skill and stealth.

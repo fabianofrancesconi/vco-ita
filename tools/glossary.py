@@ -129,9 +129,18 @@ def context(table, limit, offset):
     terms = load_terms()
     mem = memory()
     by_key, by_en = official_indexes()
-    rows = read_tsv(TODO_DIR / f"{table}.tsv", TODO_HEADER)
+    path = TODO_DIR / f"{table}.tsv"
+    if not path.exists():
+        print(f"nothing left to translate in {table}")
+        return
+    rows = read_tsv(path, TODO_HEADER)
     rows = [r for r in rows if not r[5].strip()][offset:offset + limit]
+    seen = {}
     for key, status, en, old_en, old_it, _ in rows:
+        if en in seen and status == "new":
+            print(f"### {key} [{status}] same English as {seen[en]}\n")
+            continue
+        seen[en] = key
         print(f"### {key} [{status}]")
         print(f"EN: {en}")
         if status == "changed":
@@ -145,7 +154,7 @@ def context(table, limit, offset):
             print(f"  GAME-SAME-EN: {by_en[en].most_common(1)[0][0]}")
         for term in find_terms(en, terms):
             print(f"  term: {term} => {official_for(term, terms)}")
-        for r, men, mit, mk in similar(en, mem):
+        for r, men, mit, mk in similar(en, mem, n=1):
             if men == en:
                 print(f"  EXACT: {mit}")
             else:

@@ -33,7 +33,11 @@ def numbers(s: str) -> Counter:
     return Counter(n.replace(",", "").replace(".", "") for n in NUMBER.findall(s))
 
 
-def compare(key, en, it):
+# character names and epithets are kept in English, as in the original translation
+KEEP_ENGLISH_TABLES = {"vco_names"}
+
+
+def compare(key, en, it, table=""):
     issues = []
     a, b = Counter(MARKUP.findall(en)), Counter(MARKUP.findall(it))
     if a != b:
@@ -43,7 +47,7 @@ def compare(key, en, it):
     na, nb = numbers(en), numbers(it)
     if na != nb:
         issues.append(("WARN", f"numbers: en {sorted(na.elements())} it {sorted(nb.elements())}"))
-    if en == it and len(re.sub(MARKUP, "", en).split()) > 3:
+    if en == it and len(re.sub(MARKUP, "", en).split()) > 3 and table not in KEEP_ENGLISH_TABLES:
         issues.append(("WARN", "still in English"))
     return issues
 
@@ -68,7 +72,7 @@ def main():
     errors = warnings = 0
     requeue = set()
     for where, key, en, it in pairs:
-        for level, msg in compare(key, en, it):
+        for level, msg in compare(key, en, it, where.split("/", 1)[1]):
             if where.startswith("loc/"):
                 requeue.add((where[4:], key))
             if level == "ERROR":

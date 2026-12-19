@@ -961,16 +961,22 @@ effect_bundles_localised_title_vco_victory_payload_sla_dec_2	PLACEHOLDER	false
 effect_bundles_localised_description_vco_victory_payload_sla_dec_2	PLACEHOLDER	false
 effect_bundles_localised_title_vco_victory_payload_sla_dec_3	Principe Demone Samael Ucciso	false
 effect_bundles_localised_description_vco_victory_payload_sla_dec_3	Ricompensa Ascesa alla Demoniachia	false
+effect_bundles_localised_title_vco_victory_payload_sla_dec_3_1	Trascendente	false
+effect_bundles_localised_description_vco_victory_payload_sla_dec_3_1	Mentre il cadavere straziato di Samael si sgretola in polvere scintillante, Dechala viene avvolta da una luce iridescente e accecante che consuma le ultime vestigia della sua mortalità. Quando si rialza, è una Principessa Demone, un turbine di tormento a cui nulla può più essere negato.	false
 effect_bundles_localised_title_vco_victory_payload_hef_ais_1	Amanar Sbloccato	false
 effect_bundles_localised_description_vco_victory_payload_hef_ais_1	PLACEHOLDER	false
 effect_bundles_localised_title_vco_victory_payload_hef_ais_2	PLACEHOLDER	false
 effect_bundles_localised_description_vco_victory_payload_hef_ais_2	PLACEHOLDER	false
+effect_bundles_localised_title_vco_victory_payload_hef_ais_2_1	Signore delle Maree	false
+effect_bundles_localised_description_vco_victory_payload_hef_ais_2_1	Decifrando gli antichi scritti di Elfi Marini morti da tempo, Aislinn ha padroneggiato potenti incantesimi che un tempo risvegliavano la furia di Mathlann.	false
 effect_bundles_localised_title_vco_victory_payload_hef_ais_3	PLACEHOLDER	false
 effect_bundles_localised_description_vco_victory_payload_hef_ais_3	PLACEHOLDER	false
 effect_bundles_localised_title_vco_victory_payload_nor_say_1	PLACEHOLDER	false
 effect_bundles_localised_description_vco_victory_payload_nor_say_1	PLACEHOLDER	false
 effect_bundles_localised_title_vco_victory_payload_nor_say_2	PLACEHOLDER	false
 effect_bundles_localised_description_vco_victory_payload_nor_say_2	PLACEHOLDER	false
+effect_bundles_localised_title_vco_victory_payload_nor_say_2_compass	Bussola Wu Xing Corrotta	false
+effect_bundles_localised_description_vco_victory_payload_nor_say_2_compass	Questo potente artefatto fu un tempo usato per proteggere il popolo di Cathay. Ora, è utilizzato come arma da guerra, scatenando magie temibili su coloro che un tempo proteggeva.	false
 effect_bundles_localised_title_vco_victory_payload_nor_say_3	PLACEHOLDER	false
 effect_bundles_localised_description_vco_victory_payload_nor_say_3	PLACEHOLDER	false
 effect_bundles_localised_title_vco_victory_payload_sla_nka_1_new	Araldo dello Sgomento	false
@@ -1122,3 +1128,40 @@ effect_bundles_localised_description_vco_victory_payload_cst_cyl_2_what_lurks_be
 effect_bundles_localised_title_vco_victory_payload_cst_cyl_damned_knights_unlocked	Culto della Dama Lamentosa	false
 effect_bundles_localised_description_vco_victory_payload_cst_cyl_damned_knights_unlocked	Il richiamo di sirena di Cylostra riecheggia per la terra, attirando cavalieri da tutta la Bretonnia a rinnegare la Dama del Lago e votarsi alla loro nuova padrona, finanche fino alla morte!	false
 effect_bundles_localised_title_vco_victory_payload_all_ultimate_victory_dummy	Ultimate Victory!	false
+effect_bundles_localised_description_vco_victory_payload_all_ultimate_victory_dummy	Hai superato ogni sfida che ti si è parata dinanzi e schiacciato ogni rivale che ti ha sbarrato la strada. Reclama questa vittoria per assistere al capitolo finale del tuo glorioso trionfo!	false
+effect_bundles_localised_title_vco_victory_payload_emp_tod_3_norsca_crusader	Crociati Vittoriosi	false
+effect_bundles_localised_description_vco_victory_payload_emp_tod_3_norsca_crusader	Le terre di Norsca sono state domate, il suo popolo sottomesso o trucidato dall'acciaio teutogeno. I crociati del Middenland si ergono vittoriosi, la loro furia di lupi più ardente che mai!	false
+effect_bundles_localised_title_vco_region_payload_middenball_1a	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_1a	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Ogni taverna, piazza e vicolo riecheggia ora di discussioni su squadre, scommesse e partite del giorno prima.	false
+effect_bundles_localised_title_vco_region_payload_middenball_1b	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_1b	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Ogni taverna, piazza e vicolo riecheggia ora di discussioni su squadre, scommesse e partite del giorno prima.	false
+effect_bundles_localised_title_vco_region_payload_middenball_2a	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_2a	Middenheim si sta riprendendo da un'ondata di teppismo ispirata dal Middenball che si è riversata nelle vie del centro cittadino.	false
+effect_bundles_localised_title_vco_region_payload_middenball_2b	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_2b	Middenheim si sta riprendendo da un'ondata di teppismo ispirata dal Middenball che si è riversata nelle vie del centro cittadino.	false
+effect_bundles_localised_title_vco_region_payload_middenball_3a	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_3a	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Ogni taverna, piazza e vicolo riecheggia ora di discussioni sulle neonate ‘Regole di Middenheim’.	false
+effect_bundles_localised_title_vco_region_payload_middenball_3b	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_3b	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Ogni taverna, piazza e vicolo riecheggia ora di discussioni sulle neonate ‘Regole di Middenheim’.	false
+effect_bundles_localised_title_vco_region_payload_middenball_4a	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_4a	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Gli Halfling della Contrada hanno approfittato della situazione, e le loro bancarelle si trovano ormai a quasi ogni angolo di strada attorno al Bernabau.	false
+effect_bundles_localised_title_vco_region_payload_middenball_4b	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_4b	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Gli Halfling della Contrada hanno approfittato della situazione, e le loro bancarelle si trovano ormai a quasi ogni angolo di strada attorno al Bernabau.	false
+effect_bundles_localised_title_vco_region_payload_middenball_5a	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_5a	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Ogni taverna, piazza e vicolo riecheggia ora dell'entusiasmo per l'imminente Lega Maggiore.	false
+effect_bundles_localised_title_vco_region_payload_middenball_5b	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_5b	Dai mendicanti ai borghesi, tutta Middenheim è stata contagiata dalla febbre del Middenball. Ogni taverna, piazza e vicolo riecheggia ora dell'entusiasmo per l'imminente Lega Maggiore.	false
+effect_bundles_localised_title_vco_region_payload_middenball_6	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_6	Middenheim ospita attualmente la prima edizione della Lega Maggiore di Middenball. Migliaia di tifosi urlanti si sono riversati nelle strade, impazienti di assistere a un torneo spaccaossa che passerà alla storia!	false
+effect_bundles_localised_title_vco_region_payload_middenball_premiere_league	Mania del Middenball!	false
+effect_bundles_localised_description_vco_region_payload_middenball_premiere_league	Questa città ospita attualmente la Lega Maggiore di Middenball. Tifosi da tutto l'Impero si sono riversati oltre le porte per assistere allo scontro tra le migliori squadre della nazione, in un'avvincente dimostrazione di grinta, velocità e genialità tattica.	false
+effect_bundles_localised_title_vco_payload_middenball_champions	Campioni di Middenball	false
+effect_bundles_localised_description_vco_payload_middenball_champions	La notizia della vittoria degli Ululatori di Middenheim nella Lega Maggiore di Middenball di questa stagione ha scatenato un'euforia diffusa in tutta la regione, unendo la gente comune in un'ondata di orgoglio provinciale e chiassosi festeggiamenti.	false
+effect_bundles_localised_title_vco_payload_crimson_skull_riots	Attività del Culto in Aumento	false
+effect_bundles_localised_description_vco_payload_crimson_skull_riots	I cultisti del Teschio Scarlatto hanno cominciato a massacrare apertamente i cittadini in tutto il Middenland, scatenando rivolte tra la popolazione.	false
+effect_bundles_localised_title_vco_dummy_payload_vial_grail_water	Fiala d'Acqua del Graal	false
+effect_bundles_localised_description_vco_dummy_payload_vial_grail_water	“Non pesa più di un uovo di passero, eppure non ho mai portato nulla di così pesante...”	false
+effect_bundles_localised_title_vco_dummy_payload_silverine_ward	Protezione di Silverine	false
+effect_bundles_localised_description_vco_dummy_payload_silverine_ward	“Gli Elfi lo chiamano furto, i Nani lo chiamano risarcimento, e io, che sono saggio, non lo chiamo affatto.”	false
+effect_bundles_localised_title_vco_anc_magic_standard_shadow_banner	Stendardo dell'ombra	false
+effect_bundles_localised_description_vco_anc_magic_standard_shadow_banner	I guerrieri che combattono sotto lo Stendardo dell'Ombra si ritrovano infusi della perizia e della furtività spietate del loro legittimo re.	false
