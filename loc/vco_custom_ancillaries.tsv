@@ -138,13 +138,13 @@ ancillaries_colour_text_vco_anc_talisman_kemmler_black_arc	L'Arco Nero è un pez
 ancillaries_onscreen_name_vco_anc_enchanted_item_warpstone_stars	Stelle di Warpietra	false
 ancillaries_colour_text_vco_anc_enchanted_item_warpstone_stars	Queste armi da lancio sono ricoperte di veleno mortale che corrode armatura e carne.	false
 ancillaries_onscreen_name_vco_anc_follower_war_mourner	Quartiermastro di Karak Kadrin	false
-ancillaries_colour_text_vco_anc_follower_war_mourner	Thrain Bloodbeard è il quartiermastro di Karak Kadrin. È suo sacro dovere assicurare che le armi degli Sterminatori siano sempre pronte per la battaglia.	false
+ancillaries_colour_text_vco_anc_follower_war_mourner	Thrain Bloodbeard è il quartiermastro di Karak Kadrin. È suo sacro dovere assicurare che le armi degli Sventratori siano sempre pronte per la battaglia.	false
 ancillaries_onscreen_name_vco_anc_weapon_axes_of_kadrin	Ascia Runica della Vendetta	false
 ancillaries_colour_text_vco_anc_weapon_axes_of_kadrin	Si dice che questa ascia sia stata forgiata nell'Età dell'Oro con la fiamma di un drago. Le rune di mutilazione lungo la sua lunghezza brillano di un rosso rubino profondo.	false
 ancillaries_onscreen_name_vco_anc_weapon_spear_of_daith	Lancia di Daith	false
-ancillaries_colour_text_vco_anc_weapon_spear_of_daith	Thalandor Doomstar, irrimediabilmente corrotto dall'influenza funesta di Drycha, combatté con questa lancia finché non fu ucciso dal Re Sterminatore in combattimento singolo. Il suo fusto di legno duro è intagliato con spirali mistiche che conferiscono all'arma una volontà propria.	false
+ancillaries_colour_text_vco_anc_weapon_spear_of_daith	Thalandor Doomstar, irrimediabilmente corrotto dall'influenza funesta di Drycha, combatté con questa lancia finché non fu ucciso dal Re Sventratore in combattimento singolo. Il suo fusto di legno duro è intagliato con spirali mistiche che conferiscono all'arma una volontà propria.	false
 ancillaries_onscreen_name_vco_anc_talisman_talisman_of_qwarr	Talismano di Qwarr	false
-ancillaries_colour_text_vco_anc_talisman_talisman_of_qwarr	Questo antico artiglio fu dato al Re Sterminatore da Thalandor Doomstar come gesto di pace e ringraziamento. Proveniva dalla possente aquila, Qwarr, dopo la sua battaglia mortale con il drago vorace, Grathgol il Ladro di Uova.	false
+ancillaries_colour_text_vco_anc_talisman_talisman_of_qwarr	Questo antico artiglio fu dato al Re Sventratore da Thalandor Doomstar come gesto di pace e ringraziamento. Proveniva dalla possente aquila, Qwarr, dopo la sua battaglia mortale con il drago vorace, Grathgol il Ladro di Uova.	false
 ancillaries_onscreen_name_vco_anc_follower_ice_vampire	Kattarin la Sanguinaria	false
 ancillaries_colour_text_vco_anc_follower_ice_vampire	Liberata dalla sua prigione congelata e riportata alla non-vita dai von Carstein, Kattarin la Sanguinaria ora serve la sua carissima Isabella con lealtà immortale, massacrando brutalmente quei Kisleviti che ancora resistono al nuovo regime.	false
 ancillaries_onscreen_name_vco_anc_weapon_wand_of_wych_elm	Verga di Olmo Stregone	false
@@ -298,7 +298,7 @@ ancillaries_colour_text_vco_anc_follower_ikit_cauldron_thousand_poxes	Questa rel
 ancillaries_onscreen_name_vco_anc_talisman_wormstone	La Pietra del Verme	false
 ancillaries_colour_text_vco_anc_talisman_wormstone	Forgiata dalle più immonde stregonerie di un Nurglitch morto da tempo, la Pietra del Verme è potere e pestilenza fusi in warpietra.	false
 ancillaries_onscreen_name_vco_main_anc_weapon_sceptre_of_titans_grimgor	Scettro dei Titani	false
-ancillaries_colour_text_vco_main_anc_weapon_sceptre_of_titans_grimgor	Questo scettro incrostato di gemme ancora gocciola del sangue del Supertiranno. Ogni oscillazione è infusa dell'antica forza dei Titani Celesti.	false
+ancillaries_colour_text_vco_main_anc_weapon_sceptre_of_titans_grimgor	Questo scettro incrostato di gemme ancora gocciola del sangue del Grantiranno. Ogni oscillazione è infusa dell'antica forza dei Titani Celesti.	false
 ancillaries_onscreen_name_vco_anc_follower_mushroom_addled_ice_witch	Strega del Ghiaccio Confusa dai Funghi	false
 ancillaries_colour_text_vco_anc_follower_mushroom_addled_ice_witch	"Zi kotzì umano, fai choppa mio bello e freddo."	false
 ancillaries_onscreen_name_vco_anc_armour_blood_forged_gutplate	Piastra Ventrale Forgiata nel Sangue	false
@@ -490,11 +490,11 @@ ancillaries_colour_text_vco_anc_enchanted_item_morathi_stone_of_midnight	Questo 
 ancillaries_onscreen_name_vco_anc_talisman_original_phoenix_crown	La Corona della Fenice Originale	false
 ancillaries_colour_text_vco_anc_talisman_original_phoenix_crown	Il recupero di questo prezioso cimelio ha innalzato il prestigio di Tyrion a vette mai raggiunte prima.	false
 ancillaries_onscreen_name_vco_anc_follower_todbringer_kislevite_warband	Banda di Guerra Kislevita	false
-ancillaries_colour_text_vco_anc_follower_todbringer_kislevite_warband	Inviati dalla Zarina per rendere onore alla furia del Lupo Bianco, questi veterani temprati combattono ora al fianco degli abitanti del Middenland, mentre la loro crociata prosegue nel profondo delle Lande del Caos.	false
+ancillaries_colour_text_vco_anc_follower_todbringer_kislevite_warband	Inviati dalla Zarina per rendere onore alla furia del Lupo Bianco, questi veterani temprati combattono ora al fianco degli abitanti del Middenland, mentre la loro crociata prosegue nel profondo delle Desolazioni del Caos.	false
 ancillaries_onscreen_name_vco_anc_follower_galhardt_gallant	Ser Galhardt il Galante	false
 ancillaries_colour_text_vco_anc_follower_galhardt_gallant	La visione di un lupo bianco di guardia a un Lago Sacro spinse questo cavaliere a mettere la sua lancia benedetta al servizio della nobile crociata degli Ulricani.	false
 ancillaries_onscreen_name_vco_anc_follower_sky_wolf	Il Lupo dei Cieli	false
-ancillaries_colour_text_vco_anc_follower_sky_wolf	Su richiesta del Re Sterminatore, il celebre Ingegnere Sterminatore Malakai Makaisson ha riparato e potenziato questo vecchio velivolo, costruito in origine dai Nani di Middenheim come dono alla città.	false
+ancillaries_colour_text_vco_anc_follower_sky_wolf	Su richiesta del Re Sventratore, il celebre Sventratore ingegnere Malakai Makaisson ha riparato e potenziato questo vecchio velivolo, costruito in origine dai Nani di Middenheim come dono alla città.	false
 ancillaries_onscreen_name_vco_anc_follower_queen_marrisith	Regina Marrisith	false
 ancillaries_colour_text_vco_anc_follower_queen_marrisith	La Regina di Laurelorn è una forza della natura. Pochi possono resisterle una volta che sceglie di scendere in campo.	false
 ancillaries_onscreen_name_vco_anc_enchanted_item_steak_pie	Torta dell'Intervallo	false
