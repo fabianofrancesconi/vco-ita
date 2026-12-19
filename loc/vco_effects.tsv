@@ -468,3 +468,19 @@ effects_description_vco_cylostra_ethereal_charge_bonus	Bonus carica: %+n per le 
 effects_description_vco_bound_spell_deep_krakens_pull	Incantesimo vincolato: "Tiro del Kraken"	false
 effects_description_vco_cymbals_hungry_dummy	Cymbals ha fame – nutrilо con più anime!	false
 effects_description_vco_passive_ability_cymbals_clashing	Abilità passiva: "Cacofonia Incessante"	false
+effects_description_vco_active_ability_cymbals_soul_screech	Abilità: "Stridio delle Anime"	false
+effects_description_vco_active_ability_zhao_ming_warpstone_eruption	Abilità: "Esplosione del Warp"	false
+effects_description_vco_army_ability_todbringer_ulrics_thunder	Abilità d’armata: "Esplosione Tonante"	false
+effects_description_vco_passive_ability_into_the_fray	Abilità passiva: "Scendere in Mischia"	false
+effects_description_vco_effect_ability_summon_sky_wolf	Abilità d’armata: "Evoca il Lupo dei Cieli"	false
+effects_description_vco_todbringer_effect_knights_charge_bonus	Bonus carica: %+n per le unità Cavalieri su Semigrifone, Cavalieri Imperiali, Guardia del Reik, Cavalieri della Rosa Nera, Cavalieri del Sole Splendente, Cavalieri del Lupo Bianco e Cavalieri della Pantera	false
+effects_description_vco_todbringer_effect_knights_glorious_charge	{{tr:effects_description_wh3_dlc26_effect_attribute_enable_glorious_charge}} per le unità Cavalieri su Semigrifone, Cavalieri Imperiali, Guardia del Reik, Cavalieri della Rosa Nera, Cavalieri del Sole Splendente, Cavalieri del Lupo Bianco e Cavalieri della Pantera	false
+effects_description_vco_active_ability_halftime_pie	Abilità: "Torta dell'Intervallo"	false
+effects_description_vco_krell_weapon_strength	Forza dell'arma: %+n% per Krell	false
+effects_description_vco_allegiance_points_undead	Punti fedeltà ottenuti: %+n% per alleanze con Conti Vampiro, Costa dei Vampiri, Re dei Sepolcri e [[img:nag_host_of_nagash]][[/img]]Schiera di Nagash	false
+effects_description_vco_krell_unlock_despair_ability	Abilità: "Mortarca della Disperazione"	false
+effects_description_vco_lzd_maz_geomantic_cataclysm	Sblocca l'[[img:icon_general]][[/img]]abilità del Lord [[col:yellow]]Cataclisma Geomantico[[/col]] per Lord Mazdamundi	false
+effects_additional_tooltip_details_localised_description_vco_lzd_maz_geomantic_cataclysm	[[col:yellow]]Cataclisma Geomantico[[/col]] (Obiettivo: insediamento)\nRade al suolo l'insediamento bersaglio.	false
+rituals_display_name_wh3_dlc29_ritual_cataclysmic_events_devastate_province_volcano	Cataclisma Geomantico	false
+rituals_description_wh3_dlc29_ritual_cataclysmic_events_devastate_province_volcano	Incanala la Rete Geomantica restaurata per far eruttare un vulcano sotto l'insediamento bersaglio, radendolo al suolo.	false
+effects_description_vco_cylostra_spirit_host_weapon_strength	Forza dell'arma: %+n% per tutte le unità Orda di Fantasmi	false

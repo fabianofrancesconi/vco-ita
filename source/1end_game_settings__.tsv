@@ -2,3 +2,9 @@ key	english
 end_game_settings_settings_name_endgame_victory_trigger	Trigger after completion of two routes
 end_game_settings_settings_tooltip_endgame_turn_trigger	When checked, one of the selected endgame scenarios will begin within the turn timer range. If both the two routes and turn timer options are unchecked, scenarios will [[col:red]]not[[/col]] trigger.
 end_game_settings_settings_tooltip_endgame_victory_trigger	When checked, one of the selected endgame scenarios will begin after completion of two routes. If both the two routes and turn timer options are unchecked, scenarios will [[col:red]]not[[/col]] trigger.
+uied_component_texts_localised_string_button_objective_military_Tooltip_3b0068	Incompatible mod has killed VCO / you previously disabled VCO! Reload earlier save!
+uied_component_texts_localised_string_tx_title_military_victory_Text_3b0068	Incompatible mod has killed VCO / you previously disabled VCO! Reload earlier save!
+mission_text_text_mis_destroy_factions	Ensure the following faction(s) are [[img:sword_of_khaine]][[/img]]destroyed or [[img:icon_confederation]][[/img]]absorbed via confederation:
+mission_text_text_mis_destroy_or_subjugate_factions	Ensure the following faction(s) are [[img:sword_of_khaine]][[/img]]destroyed, [[img:icon_vassal]][[/img]]vassalised or [[img:icon_confederation]][[/img]]absorbed via confederation:
+mission_text_text_mis_activity_raze_or_conquer_settlement	Ensure the following settlement is razed, or held by you or a [[img:icon_military_alliance]][[/img]]military ally:
+mission_text_text_mis_activity_raze_or_conquer_settlements	Ensure the following settlements are razed, or held by you or a [[img:icon_military_alliance]][[/img]]military ally:

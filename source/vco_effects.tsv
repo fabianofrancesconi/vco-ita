@@ -468,3 +468,19 @@ effects_description_vco_cylostra_ethereal_charge_bonus	Charge bonus: %+n for Eth
 effects_description_vco_bound_spell_deep_krakens_pull	Bound spell: "Kraken's Pull"
 effects_description_vco_cymbals_hungry_dummy	Cymbals hungers – feed him more souls!
 effects_description_vco_passive_ability_cymbals_clashing	Passive ability: "Ceaseless Cacophony"
+effects_description_vco_active_ability_cymbals_soul_screech	Ability: "Soul Screech"
+effects_description_vco_active_ability_zhao_ming_warpstone_eruption	Ability: "Warp Blast"
+effects_description_vco_army_ability_todbringer_ulrics_thunder	Army ability: "Thunderous Blast"
+effects_description_vco_passive_ability_into_the_fray	Passive ability: "Into the Fray"
+effects_description_vco_effect_ability_summon_sky_wolf	Army ability: "Summon Sky Wolf"
+effects_description_vco_todbringer_effect_knights_charge_bonus	Charge bonus: %+n for Demigryph Knights, Empire Knights, Reiksguard, Knights of the Black Rose, Knights of the Blazing Sun, Knights of the White Wolf, Knights Panther units
+effects_description_vco_todbringer_effect_knights_glorious_charge	{{tr:effects_description_wh3_dlc26_effect_attribute_enable_glorious_charge}} for Demigryph Knights, Empire Knights, Reiksguard, Knights of the Black Rose, Knights of the Blazing Sun, Knights of the White Wolf, Knights Panther units
+effects_description_vco_active_ability_halftime_pie	Ability: "Halftime Pie"
+effects_description_vco_krell_weapon_strength	Weapon strength: %+n% for Krell
+effects_description_vco_allegiance_points_undead	Allegiance points gained: %+n% for alliances with Vampire Counts, Vampire Coast, Tomb Kings and [[img:nag_host_of_nagash]][[/img]]Host of Nagash
+effects_description_vco_krell_unlock_despair_ability	Ability: "Mortarch of Despair"
+effects_description_vco_lzd_maz_geomantic_cataclysm	Unlocks [[img:icon_general]][[/img]]Lord ability: [[col:yellow]]Geomantic Cataclysm[[/col]] for Lord Mazdamundi
+effects_additional_tooltip_details_localised_description_vco_lzd_maz_geomantic_cataclysm	[[col:yellow]]Geomantic Cataclysm[[/col]] (Target: Settlement)\nRazes the target settlement.
+rituals_display_name_wh3_dlc29_ritual_cataclysmic_events_devastate_province_volcano	Geomantic Cataclysm
+rituals_description_wh3_dlc29_ritual_cataclysmic_events_devastate_province_volcano	Channel the restored Geomantic Web to erupt a volcano beneath the target settlement, razing it to the ground.
+effects_description_vco_cylostra_spirit_host_weapon_strength	Weapon strength: %+n% for all Spirit Host units

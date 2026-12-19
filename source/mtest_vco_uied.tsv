@@ -3,3 +3,10 @@ pooled_resources_display_name_yvresse_defence	Ladrielle's Blessings
 campaign_storms_display_name_5storm_dragons_wrath	The Storm Dragon's Wrath
 campaign_storms_display_name_5stromfels_storms_aranessa	Stromfels' Wrath
 scripted_objectives_localised_text_wh2_dlc11_qb_cst_final_battle_main_objective	Kill the Krakenlord and his thralls!
+ui_text_replacements_localised_text_seduce_units_button_txt_wh2_dlc11_sc_cst_vampire_coast	Possess Units
+ui_text_replacements_localised_text_promise_of_perfection_unit_count_wh2_dlc11_sc_cst_vampire_coast	Number of units that can be possessed
+ui_text_replacements_localised_text_promise_of_perfection_unit_limit_wh2_dlc11_sc_cst_vampire_coast	[[col:red]]\nCannot possess this many units.[[/col]]
+ui_text_replacements_localised_text_promise_of_perfection_cannot_afford_wh2_dlc11_sc_cst_vampire_coast	[[col:red]]\nInsufficient funds to possess selected units.[[/col]]
+ui_text_replacements_localised_text_promise_of_perfection_gold_limit_wh2_dlc11_sc_cst_vampire_coast	[[col:red]]\nCannot currently afford to possess selected units.[[/col]]
+ui_text_replacements_localised_text_promise_of_perfection_tooltip_wh2_dlc11_sc_cst_vampire_coast	Left-click to possess selected units. They will join your army for the duration of the battle. If they and the original army survive, they will be returned to them after the battle.||Any {{tr:icon_money}}{{tr:treasury}} spent will be refunded should you retreat from this battle.
+ui_text_replacements_localised_text_seduce_unit_cost_label_tooltip_wh2_dlc11_sc_cst_vampire_coast	Amount of {{tr:icon_money}}{{tr:treasury}} available to possess units\n(current {{tr:icon_treasury}}Total {{tr:treasury}}: %d)

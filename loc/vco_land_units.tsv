@@ -117,3 +117,6 @@ land_units_concealed_name_vco_cst_mon_kharibdyss_ror		false
 land_units_onscreen_name_vco_cst_mon_kharibdyss_ror	Dagannoth (Kharibdyss Marcescente)	false
 land_units_concealed_name_vco_cst_mon_sea_elemental_ror		false
 land_units_onscreen_name_vco_cst_mon_sea_elemental_ror	L’Arconte di Shaanator (Elementale del Mare)	false
+land_units_onscreen_name_vco_emp_mon_giant_thunderball	Palla di Tuono (Gigante)	false
+land_units_onscreen_name_vco_dwf_veh_thunderbarge_sky_wolf	Il Lupo dei Cieli (Schiantatuoni)	false
+land_units_onscreen_name_vco_cst_inf_spirit_host	Orda di Fantasmi	false

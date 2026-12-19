@@ -958,38 +958,38 @@ mission_text_text_vco_def_lok_game_of_reavers_bretonnia	Fill your hold with plun
 mission_text_text_vco_def_lok_game_of_reavers_empire	Fill your hold with plunder for the [[col:yellow]]Game of Reavers[[/col]] by occupying, sacking or razing the cities of the [[col:yellow]]Empire[[/col]].
 mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_nil	<dummy>
 mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_nil	<dummy>
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_0	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_1	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_2	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_3	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_4	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_5	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_6	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_7	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_8	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_9	?
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_10	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_0	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_1	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_2	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_3	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_4	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_5	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_6	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_7	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_8	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_9	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_10	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_11	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_12	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_13	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_14	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_15	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_16	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_17	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_18	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_19	?
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_20	?
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_0	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]0[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_1	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]10[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_2	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]20[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_3	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]30[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_4	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]40[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_5	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]50[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_6	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]60[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_7	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]70[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_8	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]80[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_9	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]90[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_10	Lokhir's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: 100% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_0	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]0[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_1	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]5[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_2	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]10[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_3	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]15[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_4	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]20[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_5	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]25[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_6	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]30[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_7	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]35[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_8	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]40[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_9	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]45[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_10	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]50[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_11	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]55[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_12	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]60[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_13	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]65[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_14	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]70[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_15	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]75[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_16	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]80[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_17	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]85[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_18	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]90[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_19	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: [[col:yellow]]95[[/col]]% filled
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_20	Rakarth's [[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Cargo Hold: 100% filled
 mission_text_text_vco_sla_mas_1	<dummy>Manifesting upon the steaming shores of [[col:subtitle_kairos_past]]Lustria[[/col]], the Masque begins her languid dance among the cold-blooded children of the Old Ones. Within temple-cities sequestered deep within the jungles, stone vaults laden with ancient treasures beckon. While their clumsy guardians struggle to match her every step, the Masque will claim all that is theirs for her beloved Prince.
 mission_text_text_vco_sla_mas_2	<dummy>As her profane [[col:subtitle_azazel]]Cults[[/col]] spread across the world, the Masque hears new patrons calling to her. Perhaps she should make a grand appearance in the final act of a Kislevite opera, or put on a more intimate performance for the fat Burgomeisters of Marienburg? Even the stolid Dwarfs will sway with her, given enough persuasion. Though they are a stubborn, iron-willed people, and many will break before they bend.
 mission_text_text_vco_sla_mas_3	<dummy>The Masque’s revels take her to the [[col:dark_r]]Southern Chaos Wastes[[/col]], her sensuous movements drawing the eye of every daemon, beastman and half-breed who inhabits this blighted expanse. For too long have they loitered here, locked in a banal cycle of killing and rutting that long ago ceased to amuse the Dark Prince. It is time to show them new prey.

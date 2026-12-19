@@ -1,21 +1,28 @@
 key	english
-mission_text_text_vco_achievement_noctilus_1	?
-mission_text_text_vco_achievement_noctilus_2	?
-mission_text_text_vco_achievement_noctilus_3	?
-mission_text_text_vco_achievement_noctilus_4	?
-mission_text_text_vco_achievement_noctilus_5	?
-mission_text_text_vco_achievement_noctilus_6	?
-mission_text_text_vco_achievement_noctilus_7	?
-mission_text_text_vco_achievement_aranessa_1	?
-mission_text_text_vco_achievement_aranessa_2	?
-mission_text_text_vco_achievement_aranessa_3	?
-mission_text_text_vco_achievement_aranessa_4	?
-mission_text_text_vco_achievement_aranessa_5	?
-mission_text_text_vco_achievement_aranessa_6	?
-mission_text_text_vco_achievement_cylostra_1	?
-mission_text_text_vco_achievement_cylostra_2	?
-mission_text_text_vco_achievement_cylostra_3	?
-mission_text_text_vco_achievement_cylostra_4	?
-mission_text_text_vco_achievement_cylostra_5	?
-mission_text_text_vco_achievement_cylostra_6	?
-mission_text_text_vco_achievement_cylostra_7	?
+mission_text_text_vco_achievement_noctilus_1	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_noc_1.png]][[/img]] [[col:yellow]][[b]]Smoke on the Water[[/b]][[/col]] - Defeat all 3 Legendary Pirates
+mission_text_text_vco_achievement_noctilus_2	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_noc_2.png]][[/img]] [[col:yellow]][[b]]The Bloodlight Beckons[[/b]][[/col]] - Unleash Amanar
+mission_text_text_vco_achievement_noctilus_3	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_noc_3.png]][[/img]] [[col:yellow]][[b]]Abyssal Ambitions[[/b]][[/col]] - Plunder a sunken city
+mission_text_text_vco_achievement_noctilus_4	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_noc_4.png]][[/img]] [[col:yellow]][[b]]Change of Heart[[/b]][[/col]] - Give Aranessa Saltspite the Blood Kiss
+mission_text_text_vco_achievement_noctilus_5	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_noc_5.png]][[/img]] [[col:yellow]][[b]]Master and Commander[[/b]][[/col]] - Assemble the Dreadfleet
+mission_text_text_vco_achievement_noctilus_6	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_noc_6.png]][[/img]] [[col:yellow]][[b]]Back in Black[[/b]][[/col]] - Reclaim Castle Drakenhof
+mission_text_text_vco_achievement_noctilus_7	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_noc_7.png]][[/img]] [[col:yellow]][[b]]The Butterfly Effect[[/b]][[/col]] - Write your own history
+mission_text_text_vco_achievement_aranessa_1	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_ara_1.png]][[/img]] [[col:yellow]][[b]]Smoke on the Water[[/b]][[/col]] - Defeat all 3 Legendary Pirates
+mission_text_text_vco_achievement_aranessa_2	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_ara_2.png]][[/img]] [[col:yellow]][[b]]The Bloodlight Beckons[[/b]][[/col]] - Unleash Amanar
+mission_text_text_vco_achievement_aranessa_3	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_ara_3.png]][[/img]] [[col:yellow]][[b]]Jaego’s Revenge[[/b]][[/col]] - Form a Grand Alliance and lead them to victory
+mission_text_text_vco_achievement_aranessa_4	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_ara_4.png]][[/img]] [[col:yellow]][[b]]Ecowarrior[[/b]][[/col]] - Slay the “Monster of Fire and Metal”
+mission_text_text_vco_achievement_aranessa_5	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_ara_5.png]][[/img]] [[col:yellow]][[b]]Saltspite[[/b]][[/col]] - Confront King Ulfric Grondal
+mission_text_text_vco_achievement_aranessa_6	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_ara_6.png]][[/img]] [[col:yellow]][[b]]Any Port In A Storm[[/b]][[/col]] - Maintain an army with units from at least 5 races
+mission_text_text_vco_achievement_cylostra_1	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_cyl_1.png]][[/img]] [[col:yellow]][[b]]Smoke on the Water[[/b]][[/col]] - Defeat all 3 Legendary Pirates
+mission_text_text_vco_achievement_cylostra_2	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_cyl_2.png]][[/img]] [[col:yellow]][[b]]The Bloodlight Beckons[[/b]][[/col]] - Unleash Amanar
+mission_text_text_vco_achievement_cylostra_3	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_cyl_3.png]][[/img]] [[col:yellow]][[b]]Curtain Call[[/b]][[/col]] - Sing for the Phoenix King
+mission_text_text_vco_achievement_cylostra_4	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_cyl_4.png]][[/img]] [[col:yellow]][[b]]Duet[[/b]][[/col]] - Plum the depths of the Underworld Sea
+mission_text_text_vco_achievement_cylostra_5	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_cyl_5.png]][[/img]] [[col:yellow]][[b]]You Are Cordially Invited[[/b]][[/col]] - Accept the Great Enchanter’s invitation
+mission_text_text_vco_achievement_cylostra_6	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_cyl_6.png]][[/img]] [[col:yellow]][[b]]Back in the Saddle[[/b]][[/col]] - Build the Damned Tourney Grounds of Couronne
+mission_text_text_vco_achievement_cylostra_7	[[img:ui/campaign ui/effect_bundles/vco_achievement_cst_cyl_7.png]][[/img]] [[col:yellow]][[b]]Monkey Business[[/b]][[/col]] - Feed Cymbals more souls than he can handle
+mission_text_text_vco_achievement_todbringer_1	[[img:ui/campaign ui/effect_bundles/vco_achievement_emp_mid_1.png]][[/img]] [[col:yellow]][[b]]An Eye for an Eye[[/b]][[/col]] - Slay the Banebeast of Middenland: Khazrak One-Eye
+mission_text_text_vco_achievement_todbringer_2	[[img:ui/campaign ui/effect_bundles/vco_achievement_emp_mid_2.png]][[/img]] [[col:yellow]][[b]]Friend of the Forest[[/b]][[/col]] - Win the favour of the Elves of Laurelorn
+mission_text_text_vco_achievement_todbringer_3	[[img:ui/campaign ui/effect_bundles/vco_achievement_emp_mid_3.png]][[/img]] [[col:yellow]][[b]]Hour of the Wolf[[/b]][[/col]] - Reach Imperial Authority: Prospering
+mission_text_text_vco_achievement_todbringer_4	[[img:ui/campaign ui/effect_bundles/vco_achievement_emp_mid_4.png]][[/img]] [[col:yellow]][[b]]Loaded For Bear[[/b]][[/col]] - Restore Ulric's Thunder to working condition
+mission_text_text_vco_achievement_todbringer_5	[[img:ui/campaign ui/effect_bundles/vco_achievement_emp_mid_5.png]][[/img]] [[col:yellow]][[b]]Keeper of the Flame[[/b]][[/col]] - Rage against the dying of the light
+mission_text_text_vco_achievement_todbringer_6	[[img:ui/campaign ui/effect_bundles/vco_achievement_emp_mid_6.png]][[/img]] [[col:yellow]][[b]]Cult Classic[[/b]][[/col]] - Uncover the truth about the Order of the Axe
+mission_text_text_vco_achievement_todbringer_7	[[img:ui/campaign ui/effect_bundles/vco_achievement_emp_mid_7.png]][[/img]] [[col:yellow]][[b]]Let the Games Begin![[/b]][[/col]] - Kick off the Middenball Premier League

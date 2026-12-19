@@ -1,0 +1,11 @@
+key	english
+uied_component_texts_localised_string_vco_geomantic_cataclysm_header	Geomantic Cataclysm
+uied_component_texts_localised_string_vco_geomantic_cataclysm_explanation	[[i]]With the Solar City's dominion re-established across the Isthmus of Lustria, Lord Mazdamundi's mastery over the Geomantic Web has reached its zenith. With a single thought from atop Zlaaq, the eldest living Slann Mage-Priest can realign the tectonic plates of the world and command the very earth to erupt in molten fury.[[/i]]\n\n[[col:green]]Any settlement within Lord Mazdamundi's geomantic range is marked on the campaign map.[[/col]]\n\n[[col:green]]Click the Geomantic Cataclysm button next to any valid settlement to summon a volcanic eruption beneath its walls, razing the settlement to the ground.[[/col]]\n\n[[col:green]]After unleashing a Geomantic Cataclysm, Lord Mazdamundi requires time to recover (5 turns) before another eruption can be unleashed.[[/col]]
+uied_component_texts_localised_string_vco_geomantic_cataclysm_ready	Cataclysm Ready
+uied_component_texts_localised_string_vco_geomantic_cataclysm_cooldown_tooltip	Turns remaining until Geomantic Cataclysm can be unleashed again
+uied_component_texts_localised_string_vco_geomantic_cataclysm_pin_tooltip	Lord Mazdamundi's Location
+uied_component_texts_localised_string_vco_geomantic_cataclysm_slot_tooltip	Target Settlement within Geomantic Range
+campaign_localised_strings_string_vco_geomantic_cataclysm_button_tooltip_cooldown	Geomantic Cataclysm||[[col:red]]This ability is on cooldown for %d more turn(s).[[/col]]
+campaign_localised_strings_string_vco_geomantic_cataclysm_button_tooltip_ready	Geomantic Cataclysm||Unleash a volcanic eruption beneath this settlement, razing it to the ground (5-turn cooldown).
+campaign_localised_strings_string_vco_geomantic_cataclysm_hud_tooltip_active	Geomantic Cataclysm||Channel the restored Geomantic Web to erupt a volcano beneath a nearby settlement within Lord Mazdamundi's range, razing it to the ground.
+campaign_localised_strings_string_vco_geomantic_cataclysm_hud_tooltip_no_targets	Geomantic Cataclysm||Channel the restored Geomantic Web to erupt a volcano beneath a nearby settlement within Lord Mazdamundi's range, razing it to the ground.\n\n[[col:red]]No valid targets within range of Lord Mazdamundi.[[/col]]

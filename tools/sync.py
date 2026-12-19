@@ -5,6 +5,7 @@
    loc/ (the translation) and source/ (the English they were made from).
 2. Every key of the parent mod is checked:
      - not translated yet               -> todo, status "new"
+     - English empty                    -> skipped
      - English changed since translated -> todo, status "changed"
        (old English and current Italian are shown alongside, to revise from;
        the current Italian stays in loc/ until the revision is merged)
@@ -53,6 +54,8 @@ def main():
         loc_rows, src_rows, todo_rows = [], [], []
         for key, en, tooltip in rows:
             parent_keys.add(key)
+            if not en.strip() and key not in italian:
+                continue   # nothing to translate: the parent's empty string is used
             if key in italian:
                 done_en = english.get(key)
                 if done_en is not None and done_en != en:

@@ -958,38 +958,38 @@ mission_text_text_vco_def_lok_game_of_reavers_bretonnia	Riempi la tua stiva con 
 mission_text_text_vco_def_lok_game_of_reavers_empire	Riempi la tua stiva con bottino per il [[col:yellow]]Gioco dei Predoni[[/col]] occupando, saccheggiando o radendo al suolo le città dell'[[col:yellow]]Impero[[/col]].	false
 mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_nil	<dummy>	false
 mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_nil	<dummy>	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_0	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]0[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_1	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]10[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_2	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]20[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_3	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]30[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_4	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]40[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_5	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]50[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_6	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]60[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_7	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]70[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_8	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]80[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_9	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]90[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_10	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Lokhir: 100% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_0	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]0[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_1	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]5[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_2	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]10[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_3	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]15[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_4	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]20[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_5	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]25[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_6	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]30[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_7	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]35[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_8	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]40[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_9	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]45[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_10	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]50[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_11	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]55[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_12	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]60[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_13	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]65[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_14	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]70[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_15	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]75[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_16	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]80[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_17	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]85[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_18	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]90[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_19	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]95[[/col]]% piena	false
-mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_20	[[img:ui/campaign ui/effect_bundles/cargo.png]][[/img]]Stiva di Rakarth: 100% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_0	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]0[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_1	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]10[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_2	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]20[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_3	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]30[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_4	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]40[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_5	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]50[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_6	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]60[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_7	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]70[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_8	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]80[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_9	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: [[col:yellow]]90[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_lokhir_hold_10	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Lokhir: 100% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_0	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]0[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_1	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]5[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_2	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]10[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_3	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]15[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_4	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]20[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_5	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]25[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_6	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]30[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_7	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]35[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_8	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]40[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_9	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]45[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_10	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]50[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_11	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]55[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_12	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]60[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_13	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]65[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_14	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]70[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_15	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]75[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_16	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]80[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_17	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]85[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_18	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]90[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_19	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: [[col:yellow]]95[[/col]]% piena	false
+mission_text_text_vco_def_lok_game_of_reavers_rakarth_hold_20	[[img:ui/campaign ui/effect_bundles/vco_icon_cargo.png]][[/img]]Stiva di Rakarth: 100% piena	false
 mission_text_text_vco_sla_mas_1	<dummy>Manifestandosi sulle coste fumanti della [[col:subtitle_kairos_past]]Lustria[[/col]], la Maschera inizia la sua danza languida tra i figli a sangue freddo degli Antichi. All'interno delle città-tempio sequestrate nelle profondità delle giungle, volte di pietra cariche di tesori antichi fanno cenno. Mentre i loro goffi guardiani lottano per eguagliare ogni suo passo, la Maschera rivendicherà tutto ciò che è loro per il suo amato Principe.	false
 mission_text_text_vco_sla_mas_2	<dummy>Mentre i suoi profani [[col:subtitle_azazel]]Culti[[/col]] si diffondono attraverso il mondo, la Maschera sente nuovi patroni che la chiamano. Forse dovrebbe fare una grande apparizione nell'atto finale di un'opera Kislevita, o mettere in scena una performance più intima per i grassi Borgomastri di Marienburg? Persino gli stolidi Nani danzera nno con lei, con sufficiente persuasione. Anche se sono un popolo testardo, dalla volontà di ferro, e molti si spezzeranno prima di piegarsi.	false
 mission_text_text_vco_sla_mas_3	<dummy>I festeggiamenti della Maschera la portano alle [[col:dark_r]]Distese del Caos Meridionali[[/col]], i suoi movimenti sensuali che attirano l'occhio di ogni demone, uomo bestia e mezzo-sangue che abita questa distesa contaminata. Per troppo tempo si sono attardati qui, bloccati in un banale ciclo di uccisioni e accoppiamenti che da tempo ha cessato di divertire il Principe Oscuro. È tempo di mostrargli nuove prede.	false

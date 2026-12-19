@@ -8,7 +8,8 @@
       git-ignored).
 
   tools/glossary.py context TABLE [--limit N] [--offset N]
-      For every row of todo/TABLE.tsv print the English, the official Italian
+      For every row of todo/TABLE.tsv print the English, the game's own Italian
+      when VCO overrides a string of the game, the official Italian
       for names and terms found in it (lords, factions, regions, units,
       items...), and the closest strings already translated in this mod
       (translation memory), so new text reuses the established wording.
@@ -116,9 +117,18 @@ def official_for(term, terms):
     return off
 
 
+def official_indexes():
+    by_key, by_en = {}, defaultdict(Counter)
+    for k, en, it in read_tsv(OFFICIAL, ["key", "english", "italian"]):
+        by_key[k] = (en, it)
+        by_en[en][it] += 1
+    return by_key, by_en
+
+
 def context(table, limit, offset):
     terms = load_terms()
     mem = memory()
+    by_key, by_en = official_indexes()
     rows = read_tsv(TODO_DIR / f"{table}.tsv", TODO_HEADER)
     rows = [r for r in rows if not r[5].strip()][offset:offset + limit]
     for key, status, en, old_en, old_it, _ in rows:
@@ -126,6 +136,13 @@ def context(table, limit, offset):
         print(f"EN: {en}")
         if status == "changed":
             print(f"OLD-IT: {old_it}")
+        if key in by_key:   # VCO overrides one of the game's own strings
+            oen, oit = by_key[key]
+            if oen != en:
+                print(f"  GAME-EN: {oen}")
+            print(f"  GAME-IT: {oit}")
+        elif en in by_en:   # the game has the very same English text
+            print(f"  GAME-SAME-EN: {by_en[en].most_common(1)[0][0]}")
         for term in find_terms(en, terms):
             print(f"  term: {term} => {official_for(term, terms)}")
         for r, men, mit, mk in similar(en, mem):

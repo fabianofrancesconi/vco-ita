@@ -215,3 +215,12 @@ unit_abilities_onscreen_name_vco_passive_ability_cymbals_clashing	Cacofonia Ince
 unit_abilities_tooltip_text_vco_passive_ability_cymbals_clashing	«Qualcuno PUÒ FAR TACERE quella scimmia, PER FAVORE?!»	false
 unit_abilities_onscreen_name_vco_active_ability_cymbals_soul_screech	Stridio dell’Anima	false
 unit_abilities_tooltip_text_vco_active_ability_cymbals_soul_screech	«Qualcuno PUÒ FAR TACERE quella scimmia u-aaaggghhh!»	false
+unit_abilities_onscreen_name_vco_active_ability_zhao_ming_warpstone_eruption	Esplosione del Warp	false
+unit_abilities_tooltip_text_vco_active_ability_zhao_ming_warpstone_eruption	La proibita alchimia del Drago di Ferro ha provocato orrende mutazioni nel suo corpo, che nel fervore della battaglia si manifestano spesso come scariche esplosive capaci di ridurre i suoi nemici in cenere irradiata.	false
+unit_abilities_onscreen_name_vco_army_ability_todbringer_ulrics_thunder	Esplosione Tonante	false
+unit_abilities_tooltip_text_vco_army_ability_todbringer_ulrics_thunder	Con un ruggito assordante che scuote fin nelle fondamenta la roccia del Fauschlag, la più grande arma di Middenheim scatena un carico di ferro e fuoco capace di squarciare la terra.	false
+unit_abilities_onscreen_name_vco_effect_ability_summon_sky_wolf	Evoca il Lupo dei Cieli	false
+unit_abilities_tooltip_text_vco_effect_ability_summon_sky_wolf	L'orgoglio di Middenheim scende dalle nuvole per far piovere morte sul nemico!	false
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_summon_sky_wolf	[[col:green]]Evoca il Lupo dei Cieli (Schiantatuoni)[[/col]]	false
+unit_abilities_onscreen_name_vco_active_ability_halftime_pie	Torta dell'Intervallo	false
+unit_abilities_tooltip_text_vco_active_ability_halftime_pie	Farcito con abbastanza denso sugo della Contrada da tappare all'istante una ferita da pugnale sanguinante, questo sostanzioso spuntino è l'unico medico di cui un malconcio giocatore di Middenball abbia bisogno.	false

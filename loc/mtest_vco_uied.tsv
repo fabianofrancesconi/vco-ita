@@ -3,3 +3,10 @@ pooled_resources_display_name_yvresse_defence	Benedizioni di Ladrielle	false
 campaign_storms_display_name_5storm_dragons_wrath	L'Ira del Drago della Tempesta	false
 campaign_storms_display_name_5stromfels_storms_aranessa	L'Ira di Stromfels	false
 scripted_objectives_localised_text_wh2_dlc11_qb_cst_final_battle_main_objective	Uccidi il Signore del Kraken e i suoi schiavi!	false
+ui_text_replacements_localised_text_seduce_units_button_txt_wh2_dlc11_sc_cst_vampire_coast	Possiedi unità	false
+ui_text_replacements_localised_text_promise_of_perfection_unit_count_wh2_dlc11_sc_cst_vampire_coast	Numero di unità che è possibile possedere	false
+ui_text_replacements_localised_text_promise_of_perfection_unit_limit_wh2_dlc11_sc_cst_vampire_coast	[[col:red]]\nImpossibile possedere così tante unità.[[/col]]	false
+ui_text_replacements_localised_text_promise_of_perfection_cannot_afford_wh2_dlc11_sc_cst_vampire_coast	[[col:red]]\nFondi insufficienti per possedere le unità selezionate.[[/col]]	false
+ui_text_replacements_localised_text_promise_of_perfection_gold_limit_wh2_dlc11_sc_cst_vampire_coast	[[col:red]]\nAl momento non puoi permetterti di possedere le unità selezionate.[[/col]]	false
+ui_text_replacements_localised_text_promise_of_perfection_tooltip_wh2_dlc11_sc_cst_vampire_coast	Clicca col tasto sinistro per possedere le unità selezionate. Queste si uniranno al tuo esercito per la durata della battaglia. Se queste e l'esercito d'origine sopravviveranno, si riuniranno a quest'ultimo al termine del combattimento.||Qualora ti ritirassi dalla battaglia, qualunque ammontare di {{tr:icon_money}}{{tr:treasury}} speso ti sarà restituito.	false
+ui_text_replacements_localised_text_seduce_unit_cost_label_tooltip_wh2_dlc11_sc_cst_vampire_coast	Ammontare di {{tr:icon_money}}{{tr:treasury}} a disposizione per possedere unità\n({{tr:icon_treasury}}{{tr:treasury}} totale attuale: %d)	false
