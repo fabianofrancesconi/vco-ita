@@ -377,6 +377,8 @@ ancillaries_onscreen_name_vco_anc_enchanted_item_lotus_bloom_draught	Lotus Bloom
 ancillaries_colour_text_vco_anc_enchanted_item_lotus_bloom_draught	A single drop can heal even the most grevious of wounds.
 ancillaries_onscreen_name_vco_anc_follower_durthu_beast_keeper	Kaelgru the Beast Keeper
 ancillaries_colour_text_vco_anc_follower_durthu_beast_keeper	With his quest complete, the son of Gruarth now fights alongside Durthu's wargrove.
+ancillaries_onscreen_name_vco_anc_dragonscale_cloak_li_dao	Dragonscale Cloak
+ancillaries_colour_text_vco_anc_dragonscale_cloak_li_dao	After glamouring herself as a comely Cathayan noblewoman, Drycha seduced Li Dao and promptly murdered him in his bedchamber. His flayed hide was claimed as a trophy and fashioned into this cloak.
 ancillaries_onscreen_name_vco_anc_follower_ska_kerillian	Kerillian the Waywatcher
 ancillaries_colour_text_vco_anc_follower_ska_kerillian	After succumbing to Drycha's beguiling magics, this she-elf cut down her four companions and slaughtered the garrison at Ubersreik.
 ancillaries_onscreen_name_vco_anc_follower_ska_wychwethyl	Wychwethyl the Wild
@@ -480,3 +482,48 @@ ancillaries_colour_text_vco_anc_follower_cymbals	When not gorging himself on the
 ancillaries_onscreen_name_vco_anc_follower_cymbals_soulstuffed	Cymbals Unbound
 ancillaries_colour_text_vco_anc_follower_cymbals_soulstuffed	Cylostra has fed her pet monkey far too many souls. Keep your distance, lest he blast you to ash with a single screech!
 ancillaries_onscreen_name_vco_anc_follower_finubar_the_fool	Finubar the Fool
+ancillaries_colour_text_vco_anc_follower_finubar_the_fool	Once the proud ruler of all Ulthuan, this drowned monarch now sways to Cylostra’s tune, just one more mummer in her deathless troupe.
+ancillaries_onscreen_name_vco_anc_follower_the_everchild	The Everchild
+ancillaries_colour_text_vco_anc_follower_the_everchild	Ostensibly the progeny of the Everqueen and the Phoenix King, some whisper that Aliathra’s pedigree is... less than certain.
+ancillaries_onscreen_name_vco_anc_enchanted_item_morathi_stone_of_midnight	The Stone of Midnight
+ancillaries_colour_text_vco_anc_enchanted_item_morathi_stone_of_midnight	This jewel was originally gifted to Morathi by Aenarion, before it was stolen by Anar. It cloaks the wearer in shadow.
+ancillaries_onscreen_name_vco_anc_talisman_original_phoenix_crown	The Original Phoenix Crown
+ancillaries_colour_text_vco_anc_talisman_original_phoenix_crown	The reclamation of this treasured heirloom has elevated Tyrion’s prestige to newfound heights.
+ancillaries_onscreen_name_vco_anc_follower_todbringer_kislevite_warband	Kislevite Warband
+ancillaries_colour_text_vco_anc_follower_todbringer_kislevite_warband	Sent by the Tzarina to honour the fury of the White Wolf, these hardened veterans now fight alongside the Middenlanders as they continue their crusade deep into the Chaos Wastes.
+ancillaries_onscreen_name_vco_anc_follower_galhardt_gallant	Sir Galhardt the Gallant
+ancillaries_colour_text_vco_anc_follower_galhardt_gallant	A vision of a white wolf standing sentinel over a Sacred Lake spurred this knight to lend his blessed lance to the Ulricans’ noble crusade.
+ancillaries_onscreen_name_vco_anc_follower_sky_wolf	The Sky Wolf
+ancillaries_colour_text_vco_anc_follower_sky_wolf	At the Slayer King’s behest, the famous Slayer Engineer Malakai Makaisson has repaired and upgraded this ageing vessel, which was originally built by the Dwarfs of Middenheim as a gift to the city.
+ancillaries_onscreen_name_vco_anc_follower_queen_marrisith	Queen Marrisith
+ancillaries_colour_text_vco_anc_follower_queen_marrisith	The Queen of Laurelorn is a force of nature. Few can stand against her once she chooses to take to the field.
+ancillaries_onscreen_name_vco_anc_enchanted_item_steak_pie	Halftime Pie
+ancillaries_colour_text_vco_anc_enchanted_item_steak_pie	A gift, or perhaps a bribe, from the Mootlanders. The rich aromas wafting from it promise a delicious meal.
+ancillaries_onscreen_name_vco_anc_armour_bernabau_breastplate	Bernabau Breastplate
+ancillaries_colour_text_vco_anc_armour_bernabau_breastplate	Forged to commemorate Boris Todbringer’s legendary kick-off at the inaugural Middenball Premier League, this cuirass guarantees its wearer will always hit first and hit hardest.
+ancillaries_onscreen_name_vco_anc_weapon_captain_hargens_greataxe	Captain Hargen’s Greataxe
+ancillaries_colour_text_vco_anc_weapon_captain_hargens_greataxe	A treasured heirloom of the Cult of Ulric, this mighty axe burns with argent fire whenever the thralls of Chaos draw near.
+ancillaries_onscreen_name_vco_anc_weapon_evil_khorne_axe	Crimson Skull Hatchet
+ancillaries_colour_text_vco_anc_weapon_evil_khorne_axe	Hammered into shape by the Blacksmith of Brass Keep, this jagged weapon pulses with a baleful glow that deepens with every skull it claims.
+ancillaries_onscreen_name_vco_anc_talisman_redmaws_pelt	Redmaw’s Pelt
+ancillaries_colour_text_vco_anc_talisman_redmaws_pelt	Though Khazrak managed to slip away, his loyal hound was not so fortunate...
+ancillaries_onscreen_name_vco_anc_follower_travelling_reckoner	Travelling Reckoner
+ancillaries_colour_text_vco_anc_follower_travelling_reckoner	“In the year 685, by the manling counting, Bragi Bolghammer procured six barrels of Grobkaz Best with 10 silver pieces of credit. With 1800 years of compound interest, his clan now owes...”
+ancillaries_onscreen_name_vco_anc_follower_forge_assistant	Forge Assistant
+ancillaries_colour_text_vco_anc_follower_forge_assistant	It takes several human lifetimes to truly master the skills of the forge.
+ancillaries_onscreen_name_vco_anc_follower_workshop_assistant	Workshop Assistant
+ancillaries_colour_text_vco_anc_follower_workshop_assistant	These are more dangerous professions than assistant to Malakai Makaisson, but none that can be done indoors.
+ancillaries_onscreen_name_vco_anc_follower_jungle_porter	Jungle Porter
+ancillaries_colour_text_vco_anc_follower_jungle_porter	“If you can survive the heat, and the biting insects, and the diseases, and the man-eating reptiles, then sure... I can get you where you're going.”
+ancillaries_onscreen_name_vco_anc_magic_standard_shadow_banner	Shadow Banner
+ancillaries_colour_text_vco_anc_magic_standard_shadow_banner	Warriors fighting under the Shadow Banner find themselves imbued with something of their rightful king’s merciless skill and stealth.
+ancillaries_onscreen_name_vco_anc_follower_ogr_bean_counter	Bean Counter
+ancillaries_colour_text_vco_anc_follower_ogr_bean_counter	Rumour has it, he counts more than just beans.
+ancillaries_onscreen_name_vco_anc_follower_ogr_paymaster	Golgfag Paymaster
+ancillaries_colour_text_vco_anc_follower_ogr_paymaster	Ogres are loyal to whoever is paying them, which makes the Paymaster both the most beloved and the most closely watched figure on the battlefield.
+ancillaries_onscreen_name_vco_anc_follower_herald_loss	Herald of Loss
+ancillaries_colour_text_vco_anc_follower_herald_loss	"More worshippers, my shining queen. More tribute for your ever-growing glory."
+ancillaries_onscreen_name_vco_anc_follower_vmp_treasure_hunter	Treasure Hunter
+ancillaries_colour_text_vco_anc_follower_vmp_treasure_hunter	Revenge may drive Aranessa ever onward, but it is plunder that keeps her vampiric thralls loyal, and they make sure no sunken chest goes unopened along the way.
+ancillaries_onscreen_name_vco_anc_cst_follower_nameless	The Nameless
+ancillaries_colour_text_vco_anc_cst_follower_nameless	Stripped of his body, his will and even his name, the spirit once called Drachenfels now drifts in the Lamprey’s wake, heedless of all save the Madame-Captain’s commands.

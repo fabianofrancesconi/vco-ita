@@ -377,6 +377,8 @@ ancillaries_onscreen_name_vco_anc_enchanted_item_lotus_bloom_draught	Pozione di 
 ancillaries_colour_text_vco_anc_enchanted_item_lotus_bloom_draught	Una singola goccia può guarire anche le ferite più terribili.	false
 ancillaries_onscreen_name_vco_anc_follower_durthu_beast_keeper	Kaelgru il Custode delle Bestie	false
 ancillaries_colour_text_vco_anc_follower_durthu_beast_keeper	Con la sua missione completata, il figlio di Gruarth ora combatte al fianco del bosco sacro di Durthu.	false
+ancillaries_onscreen_name_vco_anc_dragonscale_cloak_li_dao	Mantello di Scaglie di Drago	false
+ancillaries_colour_text_vco_anc_dragonscale_cloak_li_dao	Dopo aver assunto con un incantesimo le sembianze di un'avvenente nobildonna del Catai, Drycha sedusse Li Dao e lo assassinò subito dopo nella sua camera da letto. La sua pelle scuoiata fu presa come trofeo e trasformata in questo mantello.	false
 ancillaries_onscreen_name_vco_anc_follower_ska_kerillian	Kerillian la Guardiasentieri	false
 ancillaries_colour_text_vco_anc_follower_ska_kerillian	Dopo aver ceduto alle magie seducenti di Drycha, questa elfa abbatté i suoi quattro compagni e massacrò la guarnigione a Ubersreik.	false
 ancillaries_onscreen_name_vco_anc_follower_ska_wychwethyl	Wychwethyl il Selvaggio	false
@@ -480,3 +482,48 @@ ancillaries_colour_text_vco_anc_follower_cymbals	Quando non si rimpinza degli sp
 ancillaries_onscreen_name_vco_anc_follower_cymbals_soulstuffed	Cymbals Liberato	false
 ancillaries_colour_text_vco_anc_follower_cymbals_soulstuffed	Cylostra ha nutrito la sua scimmia domestica con troppe anime. Tenete le distanze, o vi ridurrà in cenere con un solo grido!	false
 ancillaries_onscreen_name_vco_anc_follower_finubar_the_fool	Finubar lo Sciocco	false
+ancillaries_colour_text_vco_anc_follower_finubar_the_fool	Un tempo fiero sovrano di tutta Ulthuan, questo monarca annegato ora ondeggia al ritmo di Cylostra, un saltimbanco in più nella sua compagnia immortale.	false
+ancillaries_onscreen_name_vco_anc_follower_the_everchild	Il Fanciullo Eterno	false
+ancillaries_colour_text_vco_anc_follower_the_everchild	Ostensibilmente la progenie della Regina Eterna e del Re Fenice, alcuni sussurrano che il pedigree di Aliathra sia... meno che certo.	false
+ancillaries_onscreen_name_vco_anc_enchanted_item_morathi_stone_of_midnight	La Pietra della Mezzanotte	false
+ancillaries_colour_text_vco_anc_enchanted_item_morathi_stone_of_midnight	Questo gioiello fu originariamente donato a Morathi da Aenarion, prima che fosse rubato da Anar. Avvolge il portatore nell'ombra.	false
+ancillaries_onscreen_name_vco_anc_talisman_original_phoenix_crown	La Corona della Fenice Originale	false
+ancillaries_colour_text_vco_anc_talisman_original_phoenix_crown	Il recupero di questo prezioso cimelio ha innalzato il prestigio di Tyrion a vette mai raggiunte prima.	false
+ancillaries_onscreen_name_vco_anc_follower_todbringer_kislevite_warband	Banda di Guerra Kislevita	false
+ancillaries_colour_text_vco_anc_follower_todbringer_kislevite_warband	Inviati dalla Zarina per rendere onore alla furia del Lupo Bianco, questi veterani temprati combattono ora al fianco degli abitanti del Middenland, mentre la loro crociata prosegue nel profondo delle Lande del Caos.	false
+ancillaries_onscreen_name_vco_anc_follower_galhardt_gallant	Ser Galhardt il Galante	false
+ancillaries_colour_text_vco_anc_follower_galhardt_gallant	La visione di un lupo bianco di guardia a un Lago Sacro spinse questo cavaliere a mettere la sua lancia benedetta al servizio della nobile crociata degli Ulricani.	false
+ancillaries_onscreen_name_vco_anc_follower_sky_wolf	Il Lupo dei Cieli	false
+ancillaries_colour_text_vco_anc_follower_sky_wolf	Su richiesta del Re Sterminatore, il celebre Ingegnere Sterminatore Malakai Makaisson ha riparato e potenziato questo vecchio velivolo, costruito in origine dai Nani di Middenheim come dono alla città.	false
+ancillaries_onscreen_name_vco_anc_follower_queen_marrisith	Regina Marrisith	false
+ancillaries_colour_text_vco_anc_follower_queen_marrisith	La Regina di Laurelorn è una forza della natura. Pochi possono resisterle una volta che sceglie di scendere in campo.	false
+ancillaries_onscreen_name_vco_anc_enchanted_item_steak_pie	Torta dell'Intervallo	false
+ancillaries_colour_text_vco_anc_enchanted_item_steak_pie	Un dono, o forse una tangente, da parte degli abitanti della Contrada. I ricchi aromi che ne emanano promettono un pasto delizioso.	false
+ancillaries_onscreen_name_vco_anc_armour_bernabau_breastplate	Pettorale del Bernabau	false
+ancillaries_colour_text_vco_anc_armour_bernabau_breastplate	Forgiata per commemorare il leggendario calcio d'inizio di Boris Todbringer alla prima edizione della Lega Maggiore di Middenball, questa corazza garantisce a chi la indossa di colpire sempre per primo, e più forte di tutti.	false
+ancillaries_onscreen_name_vco_anc_weapon_captain_hargens_greataxe	Grande Ascia del Capitano Hargen	false
+ancillaries_colour_text_vco_anc_weapon_captain_hargens_greataxe	Prezioso cimelio del Culto di Ulric, questa possente ascia arde di fuoco argenteo ogni volta che i servi del Caos si avvicinano.	false
+ancillaries_onscreen_name_vco_anc_weapon_evil_khorne_axe	Accetta del Teschio Scarlatto	false
+ancillaries_colour_text_vco_anc_weapon_evil_khorne_axe	Forgiata a martellate dal Fabbro della Fortezza d'Ottone, quest'arma frastagliata pulsa di un bagliore funesto che si fa più intenso a ogni teschio che reclama.	false
+ancillaries_onscreen_name_vco_anc_talisman_redmaws_pelt	Pelliccia di Fauciarossa	false
+ancillaries_colour_text_vco_anc_talisman_redmaws_pelt	Khazrak è riuscito a svignarsela, ma il suo fedele segugio non è stato altrettanto fortunato...	false
+ancillaries_onscreen_name_vco_anc_follower_travelling_reckoner	Contabile errante	false
+ancillaries_colour_text_vco_anc_follower_travelling_reckoner	“Nell'anno 685, secondo il computo degli uomini-piccoli, Bragi Bolghammer acquistò sei barili di Grobkaz Best con 10 monete d'argento di credito. Con 1800 anni di interessi composti, il suo clan ora deve...”	false
+ancillaries_onscreen_name_vco_anc_follower_forge_assistant	Assistente alla fucina	false
+ancillaries_colour_text_vco_anc_follower_forge_assistant	Occorrono diverse vite umane per padroneggiare davvero l'arte della forgiatura.	false
+ancillaries_onscreen_name_vco_anc_follower_workshop_assistant	Assistente di bottega	false
+ancillaries_colour_text_vco_anc_follower_workshop_assistant	Esistono professioni più pericolose che fare da assistente a Malakai Makaisson, ma nessuna che si possa svolgere al chiuso.	false
+ancillaries_onscreen_name_vco_anc_follower_jungle_porter	Portatore della Giungla	false
+ancillaries_colour_text_vco_anc_follower_jungle_porter	“Se riesci a sopravvivere al caldo, e agli insetti che pungono, e alle malattie, e ai rettili mangiatori di uomini, allora certo... posso portarti dove devi andare.”	false
+ancillaries_onscreen_name_vco_anc_magic_standard_shadow_banner	Stendardo dell'ombra	false
+ancillaries_colour_text_vco_anc_magic_standard_shadow_banner	I guerrieri che combattono sotto lo Stendardo dell'Ombra si ritrovano infusi della perizia e della furtività spietate del loro legittimo re.	false
+ancillaries_onscreen_name_vco_anc_follower_ogr_bean_counter	Contabile	false
+ancillaries_colour_text_vco_anc_follower_ogr_bean_counter	Si dice che conti ben più che semplici fagioli.	false
+ancillaries_onscreen_name_vco_anc_follower_ogr_paymaster	Ufficiale Pagatore di Golgfag	false
+ancillaries_colour_text_vco_anc_follower_ogr_paymaster	Gli Ogri sono fedeli a chiunque li paghi, il che rende l'Ufficiale Pagatore la figura più amata e, al tempo stesso, più sorvegliata del campo di battaglia.	false
+ancillaries_onscreen_name_vco_anc_follower_herald_loss	Araldo della perdita	false
+ancillaries_colour_text_vco_anc_follower_herald_loss	"Altri adoratori, mia splendente regina. Altri tributi per la tua gloria sempre crescente."	false
+ancillaries_onscreen_name_vco_anc_follower_vmp_treasure_hunter	Cacciatore di tesori	false
+ancillaries_colour_text_vco_anc_follower_vmp_treasure_hunter	La vendetta può spingere Aranessa sempre avanti, ma è il bottino a mantenere leali i suoi servi vampirici, che si assicurano che nessun forziere sommerso resti chiuso lungo il cammino.	false
+ancillaries_onscreen_name_vco_anc_cst_follower_nameless	Il senza nome	false
+ancillaries_colour_text_vco_anc_cst_follower_nameless	Privato del corpo, della volontà e persino del nome, lo spirito un tempo chiamato Drachenfels ora vaga nella scia della Lampreda, incurante di tutto tranne che degli ordini della Madame-Capitana.	false
