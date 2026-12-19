@@ -1,0 +1,19 @@
+key	status	english	old_english	old_italian	italian
+building_chains_chain_tooltip_vco_landmark_cylostra_couronne_knights	new	Landmark			
+building_short_description_texts_short_description_vco_landmark_cylostra_couronne_knights	new	The finest knights of Couronne rise from their graves, lured by Cylostra's siren call to serve as her spectral champions for all eternity.			
+building_culture_variants_name_vco_landmark_ulrics_cannon	new	Ulric’s Thunder			
+building_culture_variants_name_vco_landmark_ulrics_cannonwh_main_emp_middenland	new	Ulric’s Thunder			
+building_chains_chain_tooltip_vco_landmark_ulrics_cannon	new	Colossal Cannon			
+building_short_description_texts_short_description_vco_landmark_ulrics_cannon	new	A triumph of Dwarfen and Imperial engineering mounted high atop the walls of Middenheim, Ulric’s Thunder hurls death into the ranks of the foe with earth-shattering force.			
+campaign_localised_strings_string_building_lock_vco_todbringer_ulrics_thunder	new	[[col:red]]Without a Giant to reload it, Middenheim’s mightiest cannon remains silent.[[/col]]			
+building_culture_variants_name_vco_landmark_middenball_stadium	new	Bernabau Stadium			
+building_culture_variants_name_vco_landmark_middenball_stadiumwh_main_emp_middenland	new	Bernabau Stadium			
+building_chains_chain_tooltip_vco_landmark_middenball_stadium	new	The Birthplace of Middenball			
+building_short_description_texts_short_description_vco_landmark_middenball_stadium	new	Altdorf’s scholars dismiss Middenball as organised brawling, a charge the people of Middenheim accept as a compliment.			
+building_effect_context_expressions_display_text_vco_karak_eight_peaks_occupied_by_belegar	new	Has Achieved Route 3 Victory:			
+building_effect_context_expressions_display_text_vco_karak_eight_peaks_occupied_by_skarsnik	new	Has Achieved Route 3 Victory:			
+building_effect_context_expressions_display_text_vco_karak_eight_peaks_occupied_by_queek	new	Has Achieved Route 3 Victory:			
+building_culture_variants_name_vco_landmark_cylostra_castle_drachenfels	new	Castle Drachenfels			
+building_culture_variants_name_vco_landmark_cylostra_castle_drachenfelswh2_dlc11_cst_the_drowned	new	Castle Drachenfels			
+building_chains_chain_tooltip_vco_landmark_cylostra_castle_drachenfels	new	Landmark			
+building_short_description_texts_short_description_vco_landmark_cylostra_castle_drachenfels	new	Constant Drachenfels carved this fortress into the flanks of the Grey Mountains, and for hundreds of years it has thwarted every army sent to raze it.			

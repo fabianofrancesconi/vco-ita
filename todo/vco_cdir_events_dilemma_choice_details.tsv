@@ -1,0 +1,76 @@
+key	status	english	old_english	old_italian	italian
+cdir_events_dilemma_choice_details_localised_choice_title_vco_epilogue_wh3_main_ogr_ogre_kingdomsFIRST	new	Yours is the triumph!			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_epilogue_wh3_main_sla_slaaneshFIRST	new	Yours is the triumph!			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_epilogue_wh3_main_tze_tzeentchFIRST	new	Yours is the triumph!			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_thunderballFIRST	new	Recruit the Giant			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_thunderballFIRST	new	“Send word to Middenheim – we have a Giant! By Ulric, we’ll have to keep him fed somehow...”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_belakorFIRST	new	Continue			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_belakorFIRST	new	“The plot thickens...”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_fay_enchantressFIRST	new	Continue			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_fay_enchantressFIRST	new	“Queen Marrisith will be pleased.”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_karak_kadrinFIRST	new	Continue			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_karak_kadrinFIRST	new	Though puzzled at the Graf’s request, the Slayer King granted it - for he had little need of useless Elven trinkets claimed in centuries past.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_insect_hiveFIRST	new	Victory!			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_insect_hiveFIRST	new	“Go back to the shadows, spawn of the deep!”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_hour_wolf_kf_deadFIRST	new	Play for the Throne			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_hour_wolf_kf_deadFIRST	new	After three days of near-violent debate, the Electors depose Karl Franz and crown Boris Todbringer as Emperor in his stead.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_hour_wolf_kf_deadSECOND	new	Reaffirm Loyalty			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_hour_wolf_kf_deadSECOND	new	Graf Todbringer and the Ar-Ulric placate the squabbling Electors, reaffirming their support for the Emperor Karl Franz in these troubled times.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_hour_wolf_kf_aliveFIRST	new	Secede from the Empire			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_hour_wolf_kf_aliveFIRST	new	In a grand ceremony in the Temple of Ulric, Boris undergoes the Trial of Flame and proclaims himself Emperor of the Northern Realms.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_hour_wolf_kf_aliveSECOND	new	Depose the Emperor			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_hour_wolf_kf_aliveSECOND	new	Boris convenes an emergency session of the Electors, where he is crowned Emperor after Karl Franz is deposed.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_hour_wolf_kf_aliveTHIRD	new	Reaffirm Loyalty			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_hour_wolf_kf_aliveTHIRD	new	Boris journeys to Altdorf, reaffirms his loyalty and announces his intent to begin a new crusade even further north. Karl Franz declares that all of the Empire will march with him.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_civil_war_endsFIRST	new	All Hail Emperor Todbringer!			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_civil_war_endsFIRST	new	Long may he reign!			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_1FIRST	new	Encourage the Game			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_1FIRST	new	The people have taken to Middenball. With proper patronage, this rough pastime could become something worthy of the Empire.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_1SECOND	new	Ignore the Game			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_1SECOND	new	Sports need no lord’s blessing. Leave the people to their game, and see what they make of it.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_2FIRST	new	Send in the Guard			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_2FIRST	new	“This has gotten out of hand! Send in the Teutogen Guard to put an end to this chaos at once!”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_2SECOND	new	Pay for the Damages			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_2SECOND	new	“We must draw from the city coffers to pay for repair works and compensate the innkeepers – and purchase a great deal of convenient forgetfulness...”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_3FIRST	new	Favour the Scholars			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_3FIRST	new	The rulebook is finalised in Verena’s image, tidier and safer, and merchants from as far as Talabheim begin asking about tickets.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_3SECOND	new	Favour the Hooligans			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_3SECOND	new	The grey areas stay grey, the Bernabau stays bloody, and the recruiting sergeants find the crowds unusually keen to enlist.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_4FIRST	new	Embrace the Mootlanders			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_4FIRST	new	“Who are we to turn away good food and drink? Let the halflings stay!”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_4SECOND	new	Tax the Mootlanders			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_4SECOND	new	“If they are to encroach upon local businesses, then they must pay an appropriate levy. It’s only fair.”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_5FIRST	new	Focus on Winning			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_5FIRST	new	“Commission a state team. We’ll beat their ‘tactics’ with Ulrican grit!”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_5SECOND	new	Focus on Profit			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_5SECOND	new	“Half the nation’s noblemen will be coming to see this game. Make sure they all leave with empty coin purses!”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_middenball_6FIRST	new	Play Ball!			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_middenball_6FIRST	new	“May the best team win!”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_puzzle_dilemma_testFIRST	new				
+cdir_events_dilemma_choice_details_localised_choice_label_vco_puzzle_dilemma_testFOURTH	new				
+cdir_events_dilemma_choice_details_localised_choice_label_vco_puzzle_dilemma_testSECOND	new				
+cdir_events_dilemma_choice_details_localised_choice_label_vco_puzzle_dilemma_testTHIRD	new				
+cdir_events_dilemma_choice_details_localised_choice_title_vco_puzzle_dilemma_testFIRST	new				
+cdir_events_dilemma_choice_details_localised_choice_title_vco_puzzle_dilemma_testFOURTH	new				
+cdir_events_dilemma_choice_details_localised_choice_title_vco_puzzle_dilemma_testSECOND	new				
+cdir_events_dilemma_choice_details_localised_choice_title_vco_puzzle_dilemma_testTHIRD	new				
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_khorne_puzzleFIRST	new	Take the Dagger			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_khorne_puzzleFIRST	new	“The traitor in the temple carried one like it. Perhaps this is their weapon of choice?”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_khorne_puzzleSECOND	new	Take the Hammer			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_khorne_puzzleSECOND	new	“A Bloodwolf is still a wolf, and the hammer is the preferred weapon of Ulric’s followers.”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_khorne_puzzleTHIRD	new	Take the Axe			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_khorne_puzzleTHIRD	new	“The Order’s weapon of choice, a weapon the smith must have made countless times.” 			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_khorne_puzzleFOURTH	new	Take the Arrow			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_khorne_puzzleFOURTH	new	“A wolf runs down his prey. Perhaps the Bloodwolf favours the hunter’s weapon, and the kill that comes from afar?”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_ashes_middenheimFIRST	new	Continue			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_ashes_middenheimFIRST	new	“This is Middenheim’s darkest hour...”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_emp_tod_dilemma_trial_by_fireFIRST	new	Continue			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_emp_tod_dilemma_trial_by_fireFIRST	new	“The Cult of the Crimson Skull is no more, but we must always be vigilant, for the thralls of Chaos are nothing if not persistent.”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_ultimate_victory_dilemma_wh_main_emp_middenlandFIRST	new	Claim Victory			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_ultimate_victory_dilemma_wh_main_emp_middenlandFIRST	new	Proceed to the Records screen, where you can choose to return to the main menu or continue playing.			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_dilemma_broken_campaign_warningFIRST	new	Understood			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_dilemma_broken_campaign_warningFIRST	new	Pour one out for the Ironman players!			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_cyl_dilemma_drachenfels_1FIRST	new	Continue			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_cyl_dilemma_drachenfels_1FIRST	new	“Come along, Cymbals. There is work to be done!”			
+cdir_events_dilemma_choice_details_localised_choice_label_vco_cst_cyl_dilemma_drachenfels_2FIRST	new	Subjugate Spirit			
+cdir_events_dilemma_choice_details_localised_choice_title_vco_cst_cyl_dilemma_drachenfels_2FIRST	new	“Drachenfels no longer. Nameless you are, and Nameless shall you ever be.”			

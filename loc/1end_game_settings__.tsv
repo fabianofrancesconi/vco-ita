@@ -1,0 +1,4 @@
+key	text	tooltip
+end_game_settings_settings_name_endgame_victory_trigger	Attiva dopo il completamento di due percorsi	false
+end_game_settings_settings_tooltip_endgame_turn_trigger	Quando selezionato, uno degli scenari di fine partita selezionati inizierà entro l'intervallo del timer dei turni. Se sia l'opzione dei due percorsi che quella del timer dei turni sono deselezionate, gli scenari [[col:red]]non[[/col]] si attiveranno.	false
+end_game_settings_settings_tooltip_endgame_victory_trigger	Quando selezionato, uno degli scenari di fine partita selezionati inizierà dopo il completamento di due percorsi. Se sia l'opzione dei due percorsi che quella del timer dei turni sono deselezionate, gli scenari [[col:red]]non[[/col]] si attiveranno.	false

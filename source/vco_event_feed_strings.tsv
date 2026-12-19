@@ -1,0 +1,17 @@
+key	english
+vco_event_nkari_dreaming_wood_title	The Portal Opens
+vco_event_nkari_dreaming_wood_witchwood_subtitle	The Witchwood
+vco_event_nkari_dreaming_wood_sacred_pools_subtitle	The Sacred Pools
+vco_event_nkari_dreaming_wood_oreons_camp_subtitle	Oreon's Camp
+vco_event_nkari_dreaming_wood_laurelorn_forest_subtitle	Laurelorn Forest
+vco_event_nkari_dreaming_wood_gryphon_wood_subtitle	Gryphon Wood
+vco_event_nkari_dreaming_wood_forest_gloom_subtitle	Forest of Gloom
+vco_event_nkari_dreaming_wood_haunted_forest_subtitle	The Haunted Forest
+vco_event_nkari_dreaming_wood_jungles_chian_subtitle	Jungles of Chi'an
+vco_event_nkari_dreaming_wood_description	A soft tremor ripples through the forest as reality crumbles like old bark. Sensuous whispers rustle the leaves, shadows lengthen, and sweet scents coil through the boughs. A portal to the [[col:subtitle_azazel]]Dreaming Wood[[/col]] yawns open, and hungry daemons step through the breach, tongues flicking through the air as they catch their first hints of Elf-scent on the wind – the promise of a perfect hunt.
+event_feed_strings_text_vco_amanar_summoned_title	Amanar Attacks!
+event_feed_strings_text_vco_amanar_summoned_description	Answering the summons of its new masters, the ancient Merwyrm, Amanar, has emerged from the depths of the ocean and laid waste to this region. Those who survived the initial maelstrom of destruction could only watch in horror as the deathless beast sank back beneath the waves, dragging the rest of the settlement down with it!
+event_feed_strings_text_vco_hef_amanar_destroys_settlement_title	Amanar Attacks!
+event_feed_strings_text_vco_hef_amanar_destroys_settlement_description	The Guardian of Ulthuan has emerged from the depths of the ocean and laid waste to the interlopers occupying this region. Those who survived the initial maelstrom of destruction could only watch in horror as the abyssal beast sank back beneath the waves, dragging the rest of the settlement down with it!
+event_feed_strings_text_vco_hef_amanar_destroys_fleet_title	Fleet Intercepted!
+event_feed_strings_text_vco_hef_amanar_destroys_fleet_description	After shadowing a fleet of interlopers trespassing upon our waters, Amanar has risen from the depths and utterly decimated them. While some ships were smashed to flotsam, others were dragged beneath the waves, never to be seen again. There were no survivors. 

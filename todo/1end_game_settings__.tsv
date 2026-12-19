@@ -1,0 +1,7 @@
+key	status	english	old_english	old_italian	italian
+uied_component_texts_localised_string_button_objective_military_Tooltip_3b0068	new	Incompatible mod has killed VCO / you previously disabled VCO! Reload earlier save!			
+uied_component_texts_localised_string_tx_title_military_victory_Text_3b0068	new	Incompatible mod has killed VCO / you previously disabled VCO! Reload earlier save!			
+mission_text_text_mis_destroy_factions	new	Ensure the following faction(s) are [[img:sword_of_khaine]][[/img]]destroyed or [[img:icon_confederation]][[/img]]absorbed via confederation:			
+mission_text_text_mis_destroy_or_subjugate_factions	new	Ensure the following faction(s) are [[img:sword_of_khaine]][[/img]]destroyed, [[img:icon_vassal]][[/img]]vassalised or [[img:icon_confederation]][[/img]]absorbed via confederation:			
+mission_text_text_mis_activity_raze_or_conquer_settlement	new	Ensure the following settlement is razed, or held by you or a [[img:icon_military_alliance]][[/img]]military ally:			
+mission_text_text_mis_activity_raze_or_conquer_settlements	new	Ensure the following settlements are razed, or held by you or a [[img:icon_military_alliance]][[/img]]military ally:			

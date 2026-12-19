@@ -1,0 +1,6 @@
+# built pack
+dist/
+# Creative Assembly's official texts, extracted locally by tools/glossary.py build
+cache/
+__pycache__/
+*.pyc

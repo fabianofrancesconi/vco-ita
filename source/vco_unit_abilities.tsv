@@ -1,0 +1,217 @@
+key	english
+unit_abilities_onscreen_name_vco_wh3_main_army_abilities_storm_of_fire	Storm of Fire
+unit_abilities_tooltip_text_vco_wh3_main_army_abilities_storm_of_fire	With the power of the Corrupted Wu Xing Compass, flames rain from the sky, turning anything they touch into a pile of ash.
+unit_abilities_onscreen_name_vco_wh3_main_army_abilities_fozzriks_flensing_discharge	Fozzrik's Flensing Discharge
+unit_abilities_tooltip_text_vco_wh3_main_army_abilities_fozzriks_flensing_discharge	A surge of crackling energy and shimmering light streams forth from Fozzrik's Fortress and tears through the battlefield.
+unit_abilities_onscreen_name_vco_wh3_main_army_abilities_fozzriks_verdant_burst	Fozzrik's Verdant Burst
+unit_abilities_tooltip_text_vco_wh3_main_army_abilities_fozzriks_verdant_burst	Fozzrik's Fortress unfolds like a giant flower, bathing the fighters below in an outpouring of life magic.
+unit_abilities_onscreen_name_vco_lord_abilities_lustrian_concoction	Lustrian Concoction
+unit_abilities_tooltip_text_vco_lord_abilities_lustrian_concoction	A potent mixture of extracted Itxi grub humours, crushed Jungle Lotus leaves and Coatl feathers grants the imbiber renewed vitality and an unparalleled mastery of the Winds of Magic... at least until the effects wear off.
+unit_abilities_onscreen_name_vco_lord_abilities_cathayan_concoction	Cathayan Concoction
+unit_abilities_tooltip_text_vco_lord_abilities_cathayan_concoction	A potent mixture of powdered Ki-rin horn, crushed Jade Lion teeth and Onyx Crowmen feathers grants the imbiber renewed vitality and an unparalleled mastery of the Winds of Magic... at least until the effects wear off.
+unit_abilities_onscreen_name_vco_unit_passive_everqueens_touch	Touch of the Everqueen
+unit_abilities_tooltip_text_vco_unit_passive_everqueens_touch	Alarielle's touch, so soothing to the pure-hearted, is anathema to those with even a taint of corruption in their hearts.
+unit_abilities_onscreen_name_vco_lord_passive_withering_idol	Withering Pulse
+unit_abilities_tooltip_text_vco_lord_passive_withering_idol	With a blast of verdant light, flesh calcifies and crumbles, reducing the foe to naught but ash in the wind in a matter of seconds.
+unit_abilities_onscreen_name_vco_wh3_main_army_abilities_railway_gun_barrage	Railway Gun Barrage
+unit_abilities_tooltip_text_vco_wh3_main_army_abilities_railway_gun_barrage	Heavily armed steam trains across the Karaz Ankor can unleash powerful artillery barrages from great distances before continuing on their journeys.
+unit_abilities_onscreen_name_vco_passive_effect_grudgestriker	Grudgestriker
+unit_abilities_tooltip_text_vco_passive_effect_grudgestriker	When the High King enters the fray, his axe does not rest until every last grudgemonger lies dead at his feet!
+unit_abilities_onscreen_name_vco_lord_abilities_aureate_ambrosia	Aureate Ambrosia
+unit_abilities_tooltip_text_vco_lord_abilities_aureate_ambrosia	A product of months of labour by the joint efforts of Cathayan Alchemists and Wizards of the Gold Order, this tincture hardens both one’s body and spirit against all attack.
+unit_abilities_onscreen_name_vco_effect_army_ability_soteks_wrath	Sotek's Wrath
+unit_abilities_tooltip_text_vco_effect_army_ability_soteks_wrath	Sotek's venom sprays out of the heavens, dooming the Red Cult's enemies to a slow, agonising death.
+unit_abilities_onscreen_name_vco_effect_army_ability_crimson_crusade	Crimson Crusaders
+unit_abilities_tooltip_text_vco_effect_army_ability_crimson_crusade	Summoned to the battlefield by the awesome power of the Geomantic Web, this cohort of Red Crests stands ready to do the Prophet's will.
+unit_abilities_additional_ui_effects_localised_text_vco_army_ability_summon_red_crests	[[col:green]]Summons a unit of Red Crested Skinks[[/col]]
+unit_abilities_onscreen_name_vco_effect_ability_writhing_swarm	Writhing Swarm
+unit_abilities_tooltip_text_vco_effect_ability_writhing_swarm	A writhing mass of serpents issue forth from the Iron Golem's rusted joints, their dripping fangs sinking deep into tender flesh.
+unit_abilities_onscreen_name_vco_effect_ability_cleansing_blast	Cleansing Wave
+unit_abilities_tooltip_text_vco_effect_ability_cleansing_blast	Geomantic energy thrums within the crystalline weapon, rising to a crescendo that unmakes the foe in a flash of blinding light.
+unit_abilities_onscreen_name_vco_effect_ability_solar_bolt	Solar Bolt
+unit_abilities_tooltip_text_vco_effect_ability_solar_bolt	A ray of concentrated sunlight bursts forth, incinerating all it touches.
+unit_abilities_onscreen_name_vco_effect_ability_black_arc	The Black Arc
+unit_abilities_tooltip_text_vco_effect_ability_black_arc	He who opens the Black Arc can bring down the wrath of the Horned Rat in a blast of warp-lightning.
+unit_abilities_onscreen_name_vco_effect_ability_death_beam	Death Beam
+unit_abilities_tooltip_text_vco_effect_ability_death_beam	A ray of piercing energy briefly illuminates the foe from within... before scrambling their organs into an unrecognisable slurry.
+unit_abilities_onscreen_name_vco_effect_ability_eldritch_plague	Eldritch Plague
+unit_abilities_tooltip_text_vco_effect_ability_eldritch_plague	The World Engine tears a hole in reality, unleashing an otherworldly plague upon the Pestilent Brotherhood's hapless foes.
+unit_abilities_onscreen_name_vco_effect_ability_eldritch_summoning	Eldritch Summoning
+unit_abilities_tooltip_text_vco_effect_ability_eldritch_summoning	The eldritch power of the World Engine ferries the Pestilent Brotherhood across vast distances in the blink of an eye.
+unit_abilities_onscreen_name_vco_effect_ability_miasmic_aura	Miasmic Aura
+unit_abilities_tooltip_text_vco_effect_ability_miasmic_aura	Lord Skrolk's pestilent aura is now so potent that even standing in his presence is enough to induce bouts of haemorrhagic retching.
+unit_abilities_additional_ui_effects_localised_text_vco_army_ability_summon_plague_censer_bearers	[[col:green]]Summons a unit of Plague Monk Censer Bearers[[/col]]
+unit_abilities_onscreen_name_vco_greasus_ironguts_darkforged_blades	Darkforged Blades
+unit_abilities_tooltip_text_vco_greasus_ironguts_darkforged_blades	Forged by the Daemonsmiths of the Dark Lands, these dread weapons will burst into flame once they are drenched in the blood of the foe.
+unit_abilities_onscreen_name_vco_greasus_effect_ability_hell_on_wheels	Hell on Wheels
+unit_abilities_tooltip_text_vco_greasus_effect_ability_hell_on_wheels	After mounting a daemon engine to the back of his cart, the Overtyrant can blast himself across incredible distances.
+unit_abilities_onscreen_name_vco_ogr_skr_custom_ability_gnoblar_bloodthirsty	Bloodfrenzy
+unit_abilities_tooltip_text_vco_ogr_skr_custom_ability_gnoblar_bloodthirsty	The Great Maw’s ravenous hunger dominates the Gnoblars’ simple minds, driving them to a killing frenzy.
+unit_abilities_onscreen_name_vco_ogr_skr_custom_ability_hungry_tide	Hungry Tide
+unit_abilities_tooltip_text_vco_ogr_skr_custom_ability_hungry_tide	The Sea Maw vomits forth a torrent of seawater to wash away Skrag’s foes.
+unit_abilities_onscreen_name_vco_ogr_skr_custom_ability_spiked_carapace	Spiked Carapace
+unit_abilities_tooltip_text_vco_ogr_skr_custom_ability_spiked_carapace	These Gorgers are protected by a thick carapace studded with dozens of hooked spines.
+unit_abilities_onscreen_name_vco_khazrak_effect_alluring_glamour	Alluring Glamour
+unit_abilities_tooltip_text_vco_khazrak_effect_alluring_glamour	“I can give you what it is you want. I can guide you along the darkling paths that wend and twine...”
+unit_abilities_onscreen_name_vco_effect_ability_azhags_raise_dead	Raise Dead
+unit_abilities_tooltip_text_vco_effect_ability_azhags_raise_dead	In life, they fought off winter’s chill. In death, they march at Azhag’s will.
+unit_abilities_onscreen_name_vco_ability_golgfag_imperial_raiment	Emperor's Blessing
+unit_abilities_tooltip_text_vco_ability_golgfag_imperial_raiment	“How did I get these medals? Well, it's a long story...”
+unit_abilities_onscreen_name_vco_passive_ability_azhag_bane_dead	Bane of the Dead
+unit_abilities_tooltip_text_vco_passive_ability_azhag_bane_dead	Even the most stalwart Undead soul cowers in terror at the sight of Azhag the Slaughterer, he who bested the Great Necromancer in single combat!
+unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_lost_sons	The Lost Sons
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_lost_sons	“Sons of Bretonnia, heed the Lady’s call!”
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_fay_enchantress_lost_sons	[[col:green]]Summons a unit of Lost Sons of Bretonnia[[/col]]
+unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_spiteful_glance	Spiteful Glance
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_spiteful_glance	Those who draw the ire of the Fay Enchantress run the risk of living out the rest of their days as a frog, while those who have especially vexed her are more likely to drop dead on the spot!
+unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_doom_dol	The Doom of Dol
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_doom_dol	The Fay Enchantress pronounces the doom of a foe. Naturally, such a proclamation has knights clamouring over each other to claim the honour of fulfilling the prophecy.
+unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction	Iridescent Concoction
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_iridescent_concoction	This multihued brew simmers with barely constrained power, though not even the Fay Enchantress can predict how that power will manifest.
+unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_passive_blondel	Blondel's Blades
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_passive_blondel	Those struck by these anointed blades are beguiled with visions of verdant meadows and beautiful maidens.
+unit_abilities_onscreen_name_vco_effect_ability_fay_enchantress_passive_chalons	Censers of Châlons
+unit_abilities_tooltip_text_vco_effect_ability_fay_enchantress_passive_chalons	Thick, billowing mist issues forth from these censers, offering the Peasant Bowmen some measure of protection from retaliatory fire.
+special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_doom_dol_1	[[img:stage_one]][[/img]]Doomed
+special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_doom_dol_2	[[img:stage_two]][[/img]]Cheated Fate
+special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction_1	[[img:ui/campaign ui/effect_bundles/vco_fe_chalice_red.png]][[/img]][[col:dark_r]]Red[[/col]]
+special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction_2	[[img:ui/campaign ui/effect_bundles/vco_fe_chalice_yellow.png]][[/img]][[col:subtitle_kairos_future]]Yellow[[/col]]
+special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction_3	[[img:ui/campaign ui/effect_bundles/vco_fe_chalice_white.png]][[/img]][[col:subtitle_daemon_prince]]White[[/col]]
+special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction_4	[[img:ui/campaign ui/effect_bundles/vco_fe_chalice_violet.png]][[/img]][[col:subtitle_azazel]]Violet[[/col]]
+special_ability_phases_onscreen_name_vco_effect_ability_fay_enchantress_iridescent_concoction_5	[[img:ui/campaign ui/effect_bundles/vco_fe_chalice_blue.png]][[/img]][[col:ancillary_rare]]Blue[[/col]]
+unit_abilities_onscreen_name_vco_vmp_red_custom_ability_soulstorm	Soulstorm
+unit_abilities_tooltip_text_vco_vmp_red_custom_ability_soulstorm	Sacrificing even a single soul can generate a tremendous amount of energy, and the Red Duke has harvested scores of them.
+unit_abilities_onscreen_name_vco_vmp_red_custom_ability_bloody_grail_active	The Bloody Grail
+unit_abilities_tooltip_text_vco_vmp_red_custom_ability_bloody_grail_active	To drink is to burn the soul clean - of doubt, of fear, of mercy...
+unit_abilities_onscreen_name_vco_vmp_red_custom_ability_bloody_grail_passive	Guardian of the Grail
+unit_abilities_tooltip_text_vco_vmp_red_custom_ability_bloody_grail_passive	The cup must never run dry...
+unit_abilities_onscreen_name_vco_passive_effect_seeing_red	Weirdling Warpaint
+unit_abilities_tooltip_text_vco_passive_effect_seeing_red	“Dis new paint duz someth'n strange ta da Boyz. Makes em mad, makes em kill-'ungry. More so den usual, I mean...”
+unit_abilities_onscreen_name_vco_ability_morghur_rending_roots	Rending Roots
+unit_abilities_tooltip_text_vco_ability_morghur_rending_roots	Morghur commands the worldroots to burst free of the earth and rip apart his foes.
+unit_abilities_onscreen_name_vco_ability_morghur_worldshard	Worldshard
+unit_abilities_tooltip_text_vco_ability_morghur_worldshard	Morghur summons a spear of splintered worldroot to impale the foe.
+unit_abilities_onscreen_name_vco_ability_morghur_blood_wine	Blood Wine
+unit_abilities_tooltip_text_vco_ability_morghur_blood_wine	The Mage-Queen's godly blood is an intoxicating yet rejuvenating brew.
+unit_abilities_onscreen_name_vco_passive_ability_morghur_gavespawn	Gavespawn
+unit_abilities_tooltip_text_vco_passive_ability_morghur_gavespawn	Morghur’s foul offspring claw their way into the world from writhing blood-slick membranes deep beneath the earth, fully-grown and hungry for prey.
+unit_abilities_onscreen_name_vco_army_ability_morghur_maelstrom_madness	Maelstrom of Madness
+unit_abilities_tooltip_text_vco_army_ability_morghur_maelstrom_madness	As a howling gale touches down upon the battlefield, flesh and bone twist into impossible new shapes, and even the most ordered minds collapse into insanity.
+unit_abilities_onscreen_name_vco_effect_ability_oxyotl_summon	Summon Oxyotl
+unit_abilities_tooltip_text_vco_effect_ability_oxyotl_summon	The legendary Chameleon Skink emerges from a nearby Silent Sanctum to aid your cause!
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_oxyotl_summon	[[col:green]]Summons the legendary Chameleon Skink: Oxyotl[[/col]]
+unit_abilities_onscreen_name_vco_wef_twi_custom_ability_lotus_bloom_draught	Lotus Bloom Draught
+unit_abilities_tooltip_text_vco_wef_twi_custom_ability_lotus_bloom_draught	A single drop can heal even the most grevious of wounds.
+unit_abilities_onscreen_name_vco_wef_twi_passive_daiths_mastercrafted_weapons	Mastercrafted Weapons
+unit_abilities_tooltip_text_vco_wef_twi_passive_daiths_mastercrafted_weapons	Lord Daith's creations are as elegant as they are lethal.
+unit_abilities_onscreen_name_vco_effect_ability_beast_keeper_summon_ice_bears	Summon Ice Bears
+unit_abilities_tooltip_text_vco_effect_ability_beast_keeper_summon_ice_bears	Beast Keeper Kaelgru summons a horde of Ice Bears to fight by your side!
+unit_abilities_onscreen_name_vco_effect_ability_beast_keeper_summon_wolves	Summon Great Wolves
+unit_abilities_tooltip_text_vco_effect_ability_beast_keeper_summon_wolves	Beast Keeper Kaelgru summons a pack of Great Wolves to fight by your side!
+unit_abilities_onscreen_name_vco_effect_ability_beast_keeper_summon_hawks	Summon Giant Hawks
+unit_abilities_tooltip_text_vco_effect_ability_beast_keeper_summon_hawks	Beast Keeper Kaelgru summons a flock of Giant Hawks to fight by your side!
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_beast_keeper_summon_ice_bears	[[col:green]]Summons a unit of Ice Bears[[/col]]
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_beast_keeper_summon_wolves	[[col:green]]Summons a unit of Great Wolves[[/col]]
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_beast_keeper_summon_hawks	[[col:green]]Summons a unit of Giant Hawks[[/col]]
+unit_abilities_onscreen_name_vco_passive_ability_avelorn_forest_spirits_radiant	Radiant
+unit_abilities_tooltip_text_vco_passive_ability_avelorn_forest_spirits_radiant	As the Winds of Magic rustle through their branches, the forest spirits of Avelorn are infused with newfound strength.
+unit_abilities_onscreen_name_vco_passive_ability_dragonscale	Dragonscale
+unit_abilities_tooltip_text_vco_passive_ability_dragonscale	There are few things in this world that can pierce a dragon's hide.
+unit_abilities_onscreen_name_vco_passive_ability_final_charge	Final Charge
+unit_abilities_tooltip_text_vco_passive_ability_final_charge	Though bloodied, broken and reeling in horror, Drycha's glamour compels them to charge back into the fray - one last time.
+unit_abilities_onscreen_name_vco_passive_ability_bloodthirsty	Bloodthirsty
+unit_abilities_tooltip_text_vco_passive_ability_bloodthirsty	Those who soak their roots in mortal blood soon develop a thirst for it.
+unit_abilities_onscreen_name_vco_wychwethyl_orc_drums	Wychwethyl's Drum
+unit_abilities_tooltip_text_vco_wychwethyl_orc_drums	This drum was made from the flayed skin of an Orc Warlord who was slain in battle at the Glade of Woe.
+unit_abilities_onscreen_name_vco_wh3_main_army_abilities_coastal_barrage	Artillery Barrage
+unit_abilities_tooltip_text_vco_wh3_main_army_abilities_coastal_barrage	Cathayan mastery of gunpowder allows their cannons to be fired from great distances. The resulting explosion is still enough to pierce armour and shatter bone.
+unit_abilities_onscreen_name_vco_passive_ability_primal_rage_generic	Primal Rage
+unit_abilities_tooltip_text_vco_passive_ability_primal_rage_generic	When the beast within takes hold, all reasoned thought vanishes, replaced with an irresistible need to rend and tear with tooth and claw.
+unit_abilities_onscreen_name_vco_passive_ability_nkari_soul_harvest	Soul Harvest
+unit_abilities_tooltip_text_vco_passive_ability_nkari_soul_harvest	N’Kari crushes the soul-jewels adorning his form, devouring the shrieking spirits within to bind his essence tighter to the mortal plane.
+unit_abilities_onscreen_name_vco_passive_ability_nkari_shadow_walker	Shadow Walker
+unit_abilities_tooltip_text_vco_passive_ability_nkari_shadow_walker	N’Kari flits through the forest on wings of shadow, buoyed by the last gasps of Asrai soulstuff that swirl about him.
+unit_abilities_onscreen_name_vco_passive_ability_nkari_vortex_siphon	Vortex Siphon
+unit_abilities_tooltip_text_vco_passive_ability_nkari_vortex_siphon	N’Kari draws upon the sputtering energies of the unravelling Great Vortex, siphoning its power to swell his own sorcery.
+unit_abilities_onscreen_name_vco_wulfrik_ability_irresistible_challenge	Irresistible Challenge
+unit_abilities_tooltip_text_vco_wulfrik_ability_irresistible_challenge	Wulfrik’s barbed taunts, spoken flawlessly in the foe’s own tongue, cut too deep to be ignored.
+unit_abilities_onscreen_name_vco_wulfrik_ability_wind_blast	Wind Blast
+unit_abilities_tooltip_text_vco_wulfrik_ability_wind_blast	At Wulfrik’s command, his shackled Wind Elemental tears across the battlefield with such speed that it strips flesh from bone.
+unit_abilities_onscreen_name_vco_passive_ability_wrathful_aura	Wrathful Aura
+unit_abilities_tooltip_text_vco_passive_ability_wrathful_aura	Skarbrand's rage can no longer be contained. It ripples out from him in waves, driving his Blood Hosts to new heights of slaughter.
+unit_abilities_onscreen_name_vco_passive_ability_abyssal_cloak	Abyssal Cloak
+unit_abilities_tooltip_text_vco_passive_ability_abyssal_cloak	Fashioned from the flayed corpse of Amanar, this cloak is a walking blasphemy to the Asur. Blades slide from its surface like water, unable to pierce the scales of Lothern’s fallen guardian.
+unit_abilities_onscreen_name_vco_lokhir_ability_summon_merwyrm	Rouse the Deep
+unit_abilities_tooltip_text_vco_lokhir_ability_summon_merwyrm	Ancient things sleep in the lightless depths. Wake them, and they will feast.
+unit_abilities_onscreen_name_vco_sla_dec_custom_ability_elixir_of_excess	Elixir of Excess
+unit_abilities_tooltip_text_vco_sla_dec_custom_ability_elixir_of_excess	As the vile fluids rot the body from within, pain is transmuted into pure, reckless power. All thoughts of self-preservation are gone, replaced only with a frantic need to kill in Dechala’s name.
+unit_abilities_onscreen_name_vco_wh3_main_army_abilities_ishas_rain	Isha's Rain
+unit_abilities_tooltip_text_vco_wh3_main_army_abilities_ishas_rain	Several arrows rain down swiftly from the sky, striking anything caught within their area of effect.
+unit_abilities_onscreen_name_vco_passive_ability_shock_collars	Shock Collars
+unit_abilities_tooltip_text_vco_passive_ability_shock_collars	A dark marvel of Hell Pit ingenuity, these collars discharge searing warp-currents at the first sign of hesitation, overriding the Orc’s survival instinct with a mindless, agonising rage.
+unit_abilities_onscreen_name_vco_effect_ability_yrellian_summon_symiel	Summon Symiel
+unit_abilities_tooltip_text_vco_effect_ability_yrellian_summon_symiel	Prince Yrellian sends his draconic ally to fight by your side!
+unit_abilities_onscreen_name_vco_effect_ability_yrellian_summon_aragnir	Summon Aragnir
+unit_abilities_tooltip_text_vco_effect_ability_yrellian_summon_aragnir	Prince Yrellian sends his draconic ally to fight by your side!
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_yrellian_summon_symiel	[[col:green]]Summons the legendary Dragon, Symiel[[/col]]
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_yrellian_summon_aragnir	[[col:green]]Summons the legendary Dragon, Aragnir[[/col]]
+unit_abilities_onscreen_name_vco_aranessa_ability_mallet_strike	Mallet Strike
+unit_abilities_tooltip_text_vco_aranessa_ability_mallet_strike	Like a rogue wave crashing against a floundering galleon, this overhead swing leaves nothing but wreckage in its wake.
+unit_abilities_onscreen_name_vco_aranessa_ability_summon_oceanids	The Seafather's Call
+unit_abilities_tooltip_text_vco_aranessa_ability_summon_oceanids	Even amidst the glamour of pitched battle, Aranessa’s enemies are haunted by the beguiling tones of the Oceanids' song, moments before being utterly overwhelmed by them.
+unit_abilities_onscreen_name_vco_passive_ability_eternal_servitude_summon_mob	Eternal Servitude
+unit_abilities_tooltip_text_vco_passive_ability_eternal_servitude_summon_mob	The Pirate Queen does not permit her crew the luxury of death while there is still loot to be won and blood to be spilled.
+unit_abilities_onscreen_name_vco_passive_ability_eternal_servitude_summon_hulk	Eternal Servitude
+unit_abilities_tooltip_text_vco_passive_ability_eternal_servitude_summon_hulk	The Pirate Queen does not permit her crew the luxury of death while there is still loot to be won and blood to be spilled.
+unit_abilities_additional_ui_effects_localised_text_vco_effect_ability_summon_animated_hulks	[[col:green]]Summons a unit of Animated Hulks[[/col]]
+unit_abilities_onscreen_name_vco_ability_ga_conjure_spirits	Conjure Spirits
+unit_abilities_tooltip_text_vco_ability_ga_conjure_spirits	With a deft twist of an ancient seal, the Golden Magus unstoppers a gilded urn, unleashing the howling wrath of bound elemental djinn upon the battlefield.
+unit_abilities_onscreen_name_vco_ability_ga_sigmars_wrath	Sigmar’s Wrath
+unit_abilities_tooltip_text_vco_ability_ga_sigmars_wrath	A deafening roar echoes across the waves as the Heldenhammer’s thrice-blessed cannons unleash a thunderous broadside!
+unit_abilities_onscreen_name_vco_ability_ga_iron_will	Iron Will
+unit_abilities_tooltip_text_vco_ability_ga_iron_will	Bathed in the radiant, holy glow emanating from the ship’s towering statue of Sigmar, men fight on with unbreakable resolve and fanatical devotion.
+unit_abilities_onscreen_name_vco_ability_ga_thunderous_barrage	Thunderous Barrage
+unit_abilities_tooltip_text_vco_ability_ga_thunderous_barrage	The ancestral runic cannons of Grimnir’s Thunder speak with a world-shaking bellow, arcing explosive ruin down upon those foolish enough to draw Red Brokk’s ire.
+unit_abilities_onscreen_name_vco_ability_ga_deploy_gyrocopters	Deploy Gyrocopter Squadron
+unit_abilities_tooltip_text_vco_ability_ga_deploy_gyrocopters	At Red Brokk’s command, a swarm of steam-powered rotorcraft launch from the flight deck of Grimnir’s Thunder to bring ruin to those who would stand against the Dawi.
+special_ability_phases_onscreen_name_vco_ability_ga_conjure_spirits_1	[[img:ui/campaign ui/effect_bundles/vco_ability_djinn_lightning.png]][[/img]][[col:ancillary_rare]]Tempest Djinn[[/col]]
+special_ability_phases_onscreen_name_vco_ability_ga_conjure_spirits_2	[[img:ui/campaign ui/effect_bundles/vco_ability_djinn_fire.png]][[/img]][[col:yellow]]Fire Efreet[[/col]]
+special_ability_phases_onscreen_name_vco_ability_ga_conjure_spirits_3	[[img:ui/campaign ui/effect_bundles/vco_ability_djinn_ice.png]][[/img]][[col:subtitle_ursun]]Ice Nymph[[/col]]
+unit_abilities_onscreen_name_vco_active_ability_celestial_alignment	Celestial Alignment
+unit_abilities_tooltip_text_vco_active_ability_celestial_alignment	By aligning the moondial with the twin moons, the user calibrates the exact trajectories of the army’s cannons, ensuring devastatingly precise bombardments.
+unit_abilities_onscreen_name_vco_passive_ability_restless_timbers	Dread Awakening
+unit_abilities_tooltip_text_vco_passive_ability_restless_timbers	Van Hel’s incantations rouse rotting wood, forcefully binding them together into an iron-hard barricade that violently impales any who dare come too close.
+unit_abilities_onscreen_name_vco_active_ability_skabrus_warp_lightning_blast	Warp Lightning Blast
+unit_abilities_tooltip_text_vco_active_ability_skabrus_warp_lightning_blast	The Skabrus’ cannons fire not cannonballs, but crackling arcs of warp energy that vaporise timber and flesh alike.
+unit_abilities_onscreen_name_vco_summon_ability_skabrus_verminous_boarding_action	Verminous Boarding Action
+unit_abilities_tooltip_text_vco_summon_ability_skabrus_verminous_boarding_action	A chittering tide of ratmen spills forth from the leviathan's rotting bowels, hacking and slashing with rusted blades and dirty claws.
+unit_abilities_onscreen_name_vco_passive_ability_skabrus_warpstone_bell	Warpstone Bell
+unit_abilities_tooltip_text_vco_passive_ability_skabrus_warpstone_bell	Each baleful toll echoes with a sickening resonance, sapping the sanity from all who hear it.
+unit_abilities_onscreen_name_vco_active_ability_zandri_light_ptra	Light of Ptra
+unit_abilities_tooltip_text_vco_active_ability_zandri_light_ptra	The sun god’s wrath bursts forth from the Jewel of the River Mortis in a searing beam, reducing the enemies of Nehekhara to scattered ash upon the wind.
+unit_abilities_onscreen_name_vco_summon_ability_zandri_march_ushabti	March of the Ushabti
+unit_abilities_tooltip_text_vco_summon_ability_zandri_march_ushabti	Imposing monoliths of carved malachite awaken at King Amanhotep’s command, marching forth from the Curse of Zandri to scythe down the foe with their curved blades.
+unit_abilities_onscreen_name_vco_active_ability_zandri_skull_barrage	Screaming Skull Barrage
+unit_abilities_tooltip_text_vco_active_ability_zandri_skull_barrage	A volley of cursed skulls rains down from the great warship’s catapult batteries, wreaking untold carnage across the battlefield.
+unit_abilities_onscreen_name_vco_active_ability_vangheist_revenge	Vangheist's Revenge
+unit_abilities_tooltip_text_vco_active_ability_vangheist_revenge	Every mariner has heard the tale of Vangheist, and now his restless spirit is summoned on board the Shadewraith to deliver a devastating broadside.
+unit_abilities_onscreen_name_vco_passive_ability_bhashiva_bloodsteel_armour	Kamau’s Wrath
+unit_abilities_tooltip_text_vco_passive_ability_bhashiva_bloodsteel_armour	The ancient armour seems to drink the blood spilt upon it, awakening a bestial fury that does not cease until the battle is won.
+unit_abilities_onscreen_name_vco_passive_ability_vangheist_shadewraiths_curse	The Shadewraith’s Curse
+unit_abilities_tooltip_text_vco_passive_ability_vangheist_shadewraiths_curse	A chilling wave of dread bleeds forth from the spectral ship, flaying the minds and sapping the life force of any mortals who gaze upon it for too long.
+unit_abilities_onscreen_name_vco_active_ability_black_kraken_barrage	Missile Barrage
+unit_abilities_tooltip_text_vco_active_ability_black_kraken_barrage	Cannon batteries ranged along the Black Kraken’s metallic bulk unleash a hail of hellforged missiles down upon the battlefield.
+unit_abilities_onscreen_name_vco_army_ability_vortic_blast	Vortical Blast
+unit_abilities_tooltip_text_vco_army_ability_vortic_blast	A surge of crackling energy and shimmering light heralds a blast of magic, as the power of the Vortex explodes into the world.
+unit_abilities_onscreen_name_vco_passive_ability_sigmar_red_thirst	The Red Thirst
+unit_abilities_tooltip_text_vco_passive_ability_sigmar_red_thirst	Not even the infamous Konrad can rival Sigmar’s thirst for blood – especially in the heat of battle.
+unit_abilities_onscreen_name_vco_passive_ability_touch_abyss	Touch of the Abyss
+unit_abilities_tooltip_text_vco_passive_ability_touch_abyss	“Yes, yes, come closer, mortal. Just one more step...”
+unit_abilities_onscreen_name_vco_active_ability_edge_madness	Edge of Madness
+unit_abilities_tooltip_text_vco_active_ability_edge_madness	To be cut by this cold steel is to have one’s mind violently submerged into the nightmares of the primordial abyss. Few can return from such an experience with their sanity intact.
+unit_abilities_onscreen_name_vco_bound_spell_deep_krakens_pull	Kraken's Pull
+unit_abilities_tooltip_text_vco_bound_spell_deep_krakens_pull	Few have the strength to break free once the Kraken has them within its horrid, betentacled grasp.
+unit_abilities_onscreen_name_vco_passive_ability_cymbals_clashing	Ceaseless Cacophony
+unit_abilities_tooltip_text_vco_passive_ability_cymbals_clashing	“Will somebody PLEASE shut that monkey up?!”
+unit_abilities_onscreen_name_vco_active_ability_cymbals_soul_screech	Soul Screech
+unit_abilities_tooltip_text_vco_active_ability_cymbals_soul_screech	“Will somebody PLEASE shut that monkey u-aaggghhh!”

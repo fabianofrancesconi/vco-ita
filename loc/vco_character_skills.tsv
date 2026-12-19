@@ -1,0 +1,54 @@
+key	text	tooltip
+character_skills_localised_name_vco_wh_main_skill_grn_lord_battle_tunnel_boss	Capo Tunnel	false
+character_skills_localised_description_vco_wh_main_skill_grn_lord_battle_tunnel_boss	I capi tunnel zono Ragatzi che zono bravi a urlare e zbraitare alle matze quandozsottoterra, dove zpazio e vizibilità zono un problema.	false
+character_skills_localised_name_vco_wh_dlc08_skill_grn_lord_unique_grimgor_0	Il Meglio del Meglio	false
+character_skills_localised_description_vco_wh_dlc08_skill_grn_lord_unique_grimgor_0	Grimgor non teme nessuna ferita, ma nonostante il suo aspetto devastato dalla guerra ha un talento ineguagliabile nell'evitarle.	false
+character_skills_localised_name_vco_wh_dlc08_skill_grn_lord_unique_grimgor_1	Di Ritorno coi Ragatzi!	false
+character_skills_localised_description_vco_wh_dlc08_skill_grn_lord_unique_grimgor_1	Prima della Ribellione degli Orchi Neri, Grimgor non era estraneo al lavoro duro. Può insegnare ai ragazzi una cosa o due.	false
+character_skills_localised_name_vco_wh_dlc08_skill_grn_lord_unique_grimgor_2	Più grotzo e piu duro	false
+character_skills_localised_description_vco_wh_dlc08_skill_grn_lord_unique_grimgor_2	"Grimgor è più grotzo e più forte e più meglio di tutti voi altri git!!!"	false
+character_skills_localised_name_vco_skill_chd_grimgor_ironbound_1_da_alpha_orc	L'Orco Alfa	false
+character_skills_localised_description_vco_skill_chd_grimgor_ironbound_1_da_alpha_orc	Si scopre che spaccare rocce non è troppo diverso da spaccare teste!	false
+character_skills_localised_name_vco_skill_chd_grimgor_ironbound_2_chain_gang	Banda Incatenata	false
+character_skills_localised_description_vco_skill_chd_grimgor_ironbound_2_chain_gang	"Va bene, ragatzi. Moztriamo al dio-toro ki è il meglio!"	false
+character_skills_localised_name_vco_skill_chd_grimgor_ironbound_3_duck_weave	Schiva e Scansa	false
+character_skills_localised_description_vco_skill_chd_grimgor_ironbound_3_duck_weave	"Tieni giù la tezta e non zmetti di korrere, git!"	false
+character_skills_localised_name_vco_skill_chd_grimgor_ironbound_4_hard_fast	Duro e Veloce	false
+character_skills_localised_description_vco_skill_chd_grimgor_ironbound_4_hard_fast	"La fruzta ti fa forte. Ma quando gli ztuntiez non mollano, beh... non zi muovono troppo veloce zu quelle gambe."	false
+character_skills_localised_name_vco_skill_chd_grimgor_ironbound_5_waaagh	Waaagh!	false
+character_skills_localised_description_vco_skill_chd_grimgor_ironbound_5_waaagh	"Ze muori kon un choppa pulito ti buttzo il kadavere nelle Gotzze!"	false
+character_skills_localised_name_vco_skill_chd_grimgor_ironbound_6_grimgors_clankers	Gli Sbattitori di Grimgor	false
+character_skills_localised_description_vco_skill_chd_grimgor_ironbound_6_grimgors_clankers	Il tumulto cacofonico di un'orda di Pelleverde incatenati è spesso il primo segno di un imminente attacco dei Nani del Caos.	false
+character_skills_localised_name_vco_wh_main_skill_innate_grn_grimgor_ironhide	Legato dal Ferro	false
+character_skills_localised_description_vco_wh_main_skill_innate_grn_grimgor_ironhide	Mentalmente soggiogato dalle magie oscure di Astragoth, Grimgor vive solo per servire la volontà del suo brutale padrone.	false
+character_skills_localised_name_vco_skill_innate_hef_alarielle	La Radiosa	false
+character_skills_localised_description_vco_skill_innate_hef_alarielle	Ogni forma di vita risponde al suo tocco, e ogni forma di Caos ne rifugge.	false
+character_skills_localised_name_vco_skill_hef_alarielle_verdant_wrath	Ira Verdeggiante	false
+character_skills_localised_description_vco_skill_hef_alarielle_verdant_wrath	Alarielle è una cosa sola con la trama vivente di Ghyran; al suo comando, le radici erompono dalla terra per strangolare, impalare e trascinare urlanti i suoi nemici nel suolo.	false
+character_skills_localised_name_vco_skill_hef_alarielle_court_spites	Spiritelli Guardiani	false
+character_skills_localised_description_vco_skill_hef_alarielle_court_spites	Uno stuolo di spiritelli etherei volteggia intorno ad Alarielle in sciami scintillanti, le loro sottili magie deviano le lame, fermano i proiettili e dissolvono gli incantesimi ostili prima che possano colpire nel segno.	false
+character_skills_localised_name_vco_skill_hef_alarielle_tradition_dictates	La Tradizione Impone	false
+character_skills_localised_description_vco_skill_hef_alarielle_tradition_dictates	Sebbene Alarielle stessa sia vista come una forza radicale, è vincolata a certi doveri cerimoniali, ancora di più ora che si è unita agli Asrai.	false
+character_skills_localised_name_vco_skill_hef_alarielle_leader_court	Guida della Corte	false
+character_skills_localised_description_vco_skill_hef_alarielle_leader_court	Gli Alti Elfi sono creature politiche, ma l'Eterna Regina esiste al di sopra di simili nozioni corrotte; quando parla, tutti ascoltano e mettono da parte le loro piccole macchinazioni.	false
+character_skills_localised_name_vco_skill_hef_alarielle_servant_isha	Serva di Isha	false
+character_skills_localised_description_vco_skill_hef_alarielle_servant_isha	Come paragone della Madre Terra e regina di Avelorn, promuove la crescita e la resilienza della terra stessa.	false
+character_skills_localised_name_vco_skill_hef_alarielle_spiritual_defender	Difensore Spirituale	false
+character_skills_localised_description_vco_skill_hef_alarielle_spiritual_defender	La difesa spirituale e il benessere degli Elfi sono il dovere tradizionale dell'Eterna Regina.	false
+character_skills_localised_name_vco_skill_hef_alarielle_beacon_hope	Faro di Speranza	false
+character_skills_localised_description_vco_skill_hef_alarielle_beacon_hope	Come prova vivente della grazia di Isha, l'Eterna Regina è un faro di speranza in questi tempi turbolenti.	false
+character_skills_localised_name_vco_skill_hef_alarielle_gifts_isha	Doni di Isha	false
+character_skills_localised_description_vco_skill_hef_alarielle_gifts_isha	Un dono di Isha; nessuna ferita è al di là delle abilità di Alarielle e i suoi incantesimi di protezione non hanno rivali.	false
+character_skills_localised_name_vco_skill_hef_alarielle_guardian_land	Guardiana della Terra	false
+character_skills_localised_description_vco_skill_hef_alarielle_guardian_land	Come guardiana delle terre, l'Eterna Regina può manipolare gli Arcani della Vita e della Luce con abilità ineguagliabile.	false
+character_skills_localised_name_vco_skill_hef_alarielle_everqueen_averlorn	Eterna Regina di Athel Avelorn	false
+character_skills_localised_description_vco_skill_hef_alarielle_everqueen_averlorn	Attirati dall'amore e dalla reverenza per Alarielle, gli Elfi si radunano sotto il suo vessillo in gran numero.	false
+character_skills_localised_name_vco_skill_hef_alarielle_ulthuani_teachings	Insegnamenti di Ulthuan	false
+character_skills_localised_description_vco_skill_hef_alarielle_ulthuani_teachings	Sebbene siano arcieri senza pari nel loro genere, gli Elfi Silvani possono ancora beneficiare di uno scambio culturale con i loro parenti dell'isola.	false
+character_skills_localised_name_vco_skill_hef_alarielle_thrill_hunt	Il Brivido della Caccia	false
+character_skills_localised_description_vco_skill_hef_alarielle_thrill_hunt	Quando Alarielle combatte al loro fianco, un'ondata di furia primordiale si impossessa della Caccia Selvaggia, accelerando il loro passo e conferendo forza devastante alla loro carica.	false
+character_skills_localised_name_vco_skill_hef_alarielle_alarielles_aegis	L'Egida di Alarielle	false
+character_skills_localised_description_vco_skill_hef_alarielle_alarielles_aegis	Magie smeraldine si irradiano dall'Eterna Regina, indurendo la pelle in corteccia vivente e deviando i colpi che abbatterebbero guerrieri meno valorosi.	false
+character_skills_localised_name_vco_skill_hef_alarielle_whispers_leaves	Sussurri tra le Foglie	false
+character_skills_localised_description_vco_skill_hef_alarielle_whispers_leaves	Attraverso il suo sacro legame con Isha, Alarielle percepisce ogni tremore in radici e foglie; nessun nemico può nascondersi, e nessuno può colpire inosservato.	false
+character_skills_localised_name_vco_skill_hef_alarielle_ishas_embrace	L'Abbraccio di Isha	false

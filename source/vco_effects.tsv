@@ -1,0 +1,470 @@
+key	english
+effects_description_vco_all_campaign_victory_dummy	Campaign Victory
+effects_description_vco_all_movement_range_post_raze_port	Replenishes %+n% campaign movement range after razing a coastal region
+effects_description_vco_brt_alb_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_brt_alberic_vow_melee_attack	Melee attack: %+n for Alberic de Bordeleaux
+effects_description_vco_brt_alberic_vow_melee_damage	Weapon strength: %+n for Alberic de Bordeleaux
+effects_description_vco_brt_alberic_vow_melee_damage_ap	Armour-piercing weapon damage: %+n for Alberic de Bordeleaux
+effects_description_vco_brt_alberic_vow_resistance_physical	Physical resistance: %n% for Alberic de Bordeleaux
+effects_description_vco_chs_arc_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_cst_zombie_deckhands_missile_strength	Missile strength: %+n% for Zombie Deckhand units
+effects_description_vco_cth_miao_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_cth_zhao_compass_upgraded	Enables [[col:yellow]]Burning Alignment[[/col]] for Wu Xing War Compass units
+effects_description_vco_def_morathi_missile_resistance	Missile resistance: %+n% for Morathi
+effects_description_vco_def_morathi_slaanesh_unlock_dummy	Unlocks new Slaanesh units: Fiends and Keepers of Secrets
+effects_description_vco_def_morathi_ward_save	Ward save: %+n% for Morathi
+effects_description_vco_dwf_gro_dilemma_elves	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_dwf_grombrindal_allegiance_points_mod_wef_hef	Allegiance points gained: %+n% for alliances with High Elves and Wood Elves
+effects_description_vco_dwf_per_turn_oathgold_gain	Oathgold generated: %n per turn
+effects_description_vco_grn_black_orcs_frostbite	Enables frostbite attacks for Black Orcs
+effects_description_vco_grn_per_turn_salvage_gain	Scrap: %+n per turn
+effects_description_vco_grn_per_turn_waaagh	Reputation: %+n per turn
+effects_description_vco_hef_tyr_dummy_wef_forcible_vassalisation	Most Wood Elf factions are forcibly vassalised
+effects_description_vco_hef_tyrion_allegiance_points_mod_wood_elves	Allegiance points gained: %+n% for alliances with Wood Elves
+effects_description_vco_ksl_drunk_tzars	Enables Liquid Fortification for Tzar Guard units
+effects_description_vco_ksl_kat_dilemma_call_for_aid	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_ksl_kat_dilemma_call_for_aid_unlock_artillery	Unlocks new Empire units: Mortars and Great Cannons
+effects_description_vco_ksl_kat_dilemma_call_for_aid_unlock_slayers	Unlocks new Dwarf units: Slayers and Giant Slayers
+effects_description_vco_ksl_tgo_luminark_unlock_dummy	Unlocks new unit: Orthodoxy Flagellants
+effects_description_vco_nor_wul_enable_rampage_ability	Ability: "Irresistible Challenge" for Wulfrik the Wanderer
+effects_description_vco_nor_wul_marauder_melee_poison	Enables poison attacks for all Marauder infantry units
+effects_description_vco_nor_wul_marauder_spear_hunter_bonus_large	Bonus vs Large: %+n for Marauder Spearmen and Hunters
+effects_description_vco_nor_wul_marauder_spear_hunter_primal_instincts	Passive ability: "Primal Instincts" for Marauder Spearmen and Hunters
+effects_description_vco_nor_wul_movement_range_post_raze_port	Campaign movement range: %+n% after razing a port settlement
+effects_description_vco_nor_wul_units_unlock_dummy	Unlocks new Daemonic units after pledging to a Chaos God
+effects_description_vco_skv_clan_moulder_strength	Weapon strength: %+n% for all Clan Moulder units
+effects_description_vco_skv_clans_impressed	News of the swift Cathayan demise has reached the Clans, and try as they might they cannot hide how impressed they are!
+effects_description_vco_skv_food	Food generated: %n
+effects_description_vco_skv_melee_attack_vs_vampires	Melee Attack: %+n against Vampires
+effects_description_vco_skv_melee_defence_vs_vampires	Melee Defence: %+n against Vampires
+effects_description_vco_skv_per_turn_growth_vat	Growth Juice: %+n per turn
+effects_description_vco_skv_per_turn_mutagen	Mutagen: %+n per turn
+effects_description_vco_skv_snikch_melee_damage_ap	Armour-piercing weapon damage: %+n for Deathmaster Snikch
+effects_description_vco_skv_ultimate_harvest_dilemma_dummy_text	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_sla_devotees	Devotees: %+n per turn
+effects_description_vco_sla_nkari_weapon_strength	Weapon strength: %+n% for N'Kari
+effects_description_vco_tmb_arkhan_allegiance_points_mod_vampire_coast	Allegiance points gained: %+n% for alliances with Vampire Coast
+effects_description_vco_vmp_kem_melee_defence	Melee defence: %+n for Heinrich Kemmler
+effects_description_vco_vmp_kem_missile_resistance	Missile resistance: %+n% for Heinrich Kemmler
+effects_description_vco_vmp_man_dilemma_soulgate	A portal to Sylvania will become available to Mannfred's army
+effects_description_vco_vmp_man_ward_save	Ward save: %+n% for Mannfred von Carstein
+effects_description_vco_vmp_man_weapon_strength	Weapon strength: %+n% for Mannfred von Carstein
+effects_description_vco_chs_aza_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_chs_fes_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_chs_vil_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_chs_val_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_vmp_hel_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_lzd_nak_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_archaon_vilitch_dummy_mind	Archaon the Everslave will become available for recruitment.
+effects_description_vco_archaon_vilitch_dummy_body	Archaon the Everslave will become available for recruitment.
+effects_description_vco_vil_arch_rampage	Passive ability: "Berserk" for Archaon the Everslave
+effects_description_vco_vil_arch_weapon_strength	Weapon strength: %+n% for Archaon the Everslave
+effects_description_vco_hef_tyrion_force_vassalisation_wef	All Elven Wood Elf factions will be forcibly vassalised
+effects_description_vco_ogr_skr_gorger_armour	Armour: %+n for Gorgers units
+effects_description_vco_ogr_skr_gorger_speed	Speed: %+n for Gorgers units
+effects_description_vco_ogr_skr_gorger_missile_resistance	Missile Resistance: %+n% for Gorgers units
+effects_description_vco_hef_imrik_dragon_speed	Speed: %+n for Dragons
+effects_description_vco_hef_imrik_flammable_contact	Enables [[col:yellow]]Flammable![[/col]] [[col:green]]attacks for Dragon Princes[[/col]]
+effects_description_vco_vil_altars_upgraded	Enables [[col:yellow]]Burning Alignment[[/col]] for Chaos Warshrine of Tzeentch units
+effects_description_vco_cst_rotting_units_weapon_strength	Weapon strength: %n% for Rotting Prometheans and Rotting Leviathans
+effects_description_vco_cst_cyl_bretonnia_unlock	Unlocks new units: Damned Knights Errant, Damned Knights of the Realm, Damned Questing Knights
+effects_description_vco_cst_cyl_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_cylostra_zp_weapon_strength	Weapon Strength: %+n% for Zombie Pirates
+effects_description_vco_cylostra_zp_leadership	Leadership: %+n for Zombie Pirates
+effects_description_vco_cylostra_zp_charge_bonus	Charge bonus: %+n for Zombie Pirates
+effects_description_vco_cylostra_zp_speed	Speed: %+n% for Zombie Pirates
+effects_description_vco_cylostra_zp_physical_resistance	Physical resistance: %+n% for Zombie Pirates
+effects_description_vco_cylostra_zp_frostbite_attacks	Enables frostbite attacks for Zombie Pirates
+effects_description_vco_cylostra_zp_dazed_attacks	Enables "Dazed" contact effect (reduced Speed and Melee Defence) for Zombie Pirates
+effects_description_vco_cylostra_zp_vigour_loss_reduction	Vigour loss reduction: %+n% for Zombie Pirates
+effects_description_vco_brt_rep_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_repanse_peasant_weapon_strength	Weapon Strength: %+n% for Peasant Mob, Men-at-Arms, and Spearmen-at-Arms units
+effects_description_vco_repanse_peasant_physical_resistance	Physical resistance: %+n% for Peasant Mob, Men-at-Arms, and Spearmen-at-Arms units
+effects_description_vco_zhatan_black_orcs_dummy	Unlocks new unit: Perfected Black Orcs
+effects_description_vco_astragoth_labourer_weapon_strength	Weapon Strength: %+n% for Labourers
+effects_description_vco_drazhoath_infernal_guard_weapon_strength	Weapon Strength: %+n% for Infernal Guard and Infernal Ironsworn units
+effects_description_vco_chd_ast_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_chd_dra_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_chd_zha_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_grimgor_ironbound_labourer_recruit_rank	Recruit rank: %+n for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_bonus_large	Bonus vs Large: %+n for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_leadership	Leadership: %+n for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_experience	Unit experience gain: %+n% for Labourers
+effects_description_vco_grimgor_ironbound_labourer_melee_attack	Melee attack: %+n for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_weapon_strength	Weapon strength: %+n% for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_missile_resistance	Missile resistance: %n% for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_vigour	Vigour loss reduction: %+n% for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_speed	Speed: %+n% for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_melee_defence	Melee defence: %+n for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_charge_bonus	Charge bonus: %+n for Orc Labourer units
+effects_description_vco_grimgor_ironbound_labourer_ward_save	Ward save: %n% for Labourer units
+effects_description_vco_grimgor_ironbound_labourer_vanguard	Attribute: Vanguard Deployment for Labourer units
+effects_description_vco_emp_vol_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_chs_bel_everchosen_dominated	Archaon and the Godslayer will be forcibly vassalised
+effects_description_vco_chs_bel_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_wh3_main_army_abilities_storm_of_fire	Army ability: "Storm of Fire"
+effects_description_vco_wh3_main_army_abilities_fozzriks_flensing_discharge	Army ability: "Fozzrik's Flensing Discharge"
+effects_description_vco_wh3_main_army_abilities_fozzriks_verdant_burst	Army ability: "Fozzrik's Verdant Burst"
+effects_description_vco_bst_mal_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_harbinger_harpies_unbreakable	Attribute: Unbreakable for Harpy units
+effects_description_vco_malagor_gor_armour	Armour: %+n for Ungor, Gor and Bestigor units
+effects_description_vco_malagor_gor_primal_instincts	Attribute: Primal Instincts for Ungor, Gor and Bestigor units
+effects_description_vco_lzd_hex_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_emp_mar_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_skv_tre_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_def_hel_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_ksl_mot_malediction_dummy_1	Mother Ostankya will unleash the "Malediction of Ruin" Hex
+effects_description_vco_lord_abilities_lustrian_concoction	Ability: "Lustrian Concoction"
+effects_description_vco_lord_abilities_cathayan_concoction	Ability: "Cathayan Concoction"
+effects_description_vco_skv_sni_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_dwf_ung_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_vmp_vla_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_unit_passive_everqueens_touch	Passive ability: "Touch of the Everqueen" for Alarielle
+effects_description_vco_hef_alarialle_ariel_dummy	The Tears of Isha quest battle will begin!
+effects_description_vco_mdr_throt_ghoritch_dummy	The Siege of Hell Pit quest battle will begin!
+effects_description_vco_skv_mdr_ghoritch_weapon_strength	Weapon strength: %+n% for Ghoritch
+effects_description_vco_skv_mdr_ghoritch_missile_resistance	Missile resistance: %n% for Ghoritch
+effects_description_vco_skv_ghoritch_paragon_carnage	Passive ability: "Paragon of Carnage" for Ghoritch
+effects_description_vco_hef_nag_shadows_missile_strength	Missile strength: %+n% for Shadow Warriors and Shadow-walkers units
+effects_description_vco_nor_thr_marauder_melee_frostbite	Enables frostbite attacks for all Marauder infantry units
+effects_description_vco_nor_thr_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_nor_thr_troll_weapon_strength	Weapon strength: %+n% for all Troll units
+effects_description_vco_nor_thr_troll_recruit_rank	Recruit rank: %+n for all Troll units
+effects_description_vco_nor_thr_troll_speed	Speed: %+n% for all Troll units
+effects_description_vco_nor_thr_troll_leadership	Leadership: %+n for all Troll units
+effects_description_vco_nor_thr_troll_melee_defence	Melee defence: %+n for all Troll units
+effects_description_vco_nor_thr_troll_physical_resistance	Physical resistance: %+n% for all Troll units
+effects_description_vco_nor_thr_troll_recruitment_cost	Recruitment cost: %+n% for all Troll units
+effects_description_vco_nor_thr_troll_charge_bonus	Charge bonus: %+n% for all Troll units
+effects_description_vco_nor_thr_troll_vigour_loss_reduction	Vigour loss reduction: %+n% for all Troll units
+effects_description_vco_throgg_thorns_aura	Ability: "Thorn's Aura"
+effects_description_vco_dwf_bel_siege_skavenblight_dummy	The Day of Reckoning quest battle will begin!
+effects_description_vco_grn_ska_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_grn_ska_squig_weapon_strength	Weapon strength: %+n% for Squig units
+effects_description_vco_grn_ska_squig_recruit_rank	Recruit rank: %+n for Squig units
+effects_description_vco_grn_ska_squig_speed	Speed: %+n% for Squig units
+effects_description_vco_skv_mor_stormvermin_weapon_strength	Weapon strength: %+n% for Stormvermin units
+effects_description_vco_lord_passive_withering_idol	Passive ability: "Withering Pulse"
+effects_description_vco_skv_mor_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_emp_karl_storm_chaos_dummy	The Storm of Chaos quest battle will begin!
+effects_description_vco_belegar_corruption_skaven_events	Skaven corruption: %+n
+effects_description_vco_hef_ala_forest_spirits_replenishment	Casualty replenishment rate: %+n% for Forest Spirit units
+effects_description_vco_hef_ala_forest_spirits_recruit_rank	Recruit rank: %+n for Forest Spirit units
+effects_description_vco_hef_ala_forest_spirits_weapon_strength	Weapon strength: %+n% for Forest Spirit units
+effects_description_vco_throt_against_wood_elves_weapon_strength	Weapon strength: %+n% when fighting against Wood Elves
+effects_description_vco_effect_force_stat_ward_save_vs_daemons	Ward save: %n% when fighting against Daemons of Chaos
+effects_description_vco_def_malus_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_effect_force_stat_weapon_strength_vs_chaos_warmbloods	Weapon strength: %+n% when fighting against Skaven, Beastmen, Norsca, Warriors of Chaos and Chaos Dwarfs
+effects_description_vco_lzd_oxyotl_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_cth_yua_crowmen_weapon_strength	Weapon strength: %+n% for Crowmen units
+effects_description_vco_lzd_oxy_lost_priest_pahuax_dummy	The Attack on Nurgle’s Garden quest battle will begin!
+effects_description_vco_lzd_oxy_pahuax_skinks_upkeep	Upkeep %+n% for Chameleon Skink and Chameleon Stalker units
+effects_description_vco_lzd_oxy_pahuax_skinks_speed	Speed: %+n% for Chameleon Skink and Chameleon Stalker units
+effects_description_vco_lzd_oxy_pahuax_skinks_missile_strength	Missile strength: %+n% for Chameleon Skink units
+effects_description_vco_lzd_oxy_pahuax_skinks_melee_attack	Melee attack: %+n for Chameleon Stalker units
+effects_description_vco_ability_golden_blowpipe_cooldown	Cooldown: %+n% to "{{tr:unit_abilities_onscreen_name_wh2_dlc17_weapon_abilities_the_golden_blowpipe_of_ptoohee}}"
+effects_description_vco_effect_character_stat_missile_resistance_bad	Missile resistance: %n%
+effects_description_vco_bst_tau_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_wef_twi_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_enable_primal_instincts	Passive ability: "Primal Instincts"
+effects_description_vco_dwf_thorek_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_wh3_main_army_abilities_railway_gun_barrage_enable	Army ability: "Railway Gun Barrage"
+effects_description_vco_dwf_thorgrim_assault_black_skull_dummy	The Assault on Black Skull Mountain quest battle will begin!
+effects_description_vco_dwf_thorgrim_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_effect_diplomatic_relations_forces_of_order	Diplomatic relations: %+n with the Forces of Order
+effects_description_vco_enable_passive_ability_grudgestriker	Passive ability: "Grudgestriker"
+effects_description_vco_effect_corruption_khorne_characters_good	{{tr:corruption_effect_prefix_khorne}}[[col:green]]Khorne corruption: %+n (all characters)[[/col]]
+effects_description_vco_effect_recruitment_cost_reduction_nurgle_mortals	Recruitment cost: %-n% for Marauders of Nurgle, Chaos Warriors of Nurgle and Chosen of Nurgle units
+effects_description_vco_passive_nexus_of_the_elemental_winds	Passive ability: "Nexus of the Elemental Winds"
+effects_description_vco_lord_abilities_aureate_ambrosia	Ability: "Aureate Ambrosia"
+effects_description_vco_gelt_power_stone_dummy	Power Stones can now be collected by recruiting Battle Wizards
+effects_description_vco_tamurkhan_toad_dragon_upkeep	Upkeep %+n% for Toad Dragon units
+effects_description_vco_tamurkhan_toad_dragon_replenishment	Casualty replenishment rate: %+n% for Toad Dragon units
+effects_description_vco_tamurkhan_toad_dragon_ward_save	Ward save: %n% for Toad Dragon units
+effects_description_vco_tamurkhan_plague_ogre_recruit_rank	Recruit rank: %+n for Plague Ogre units
+effects_description_vco_tamurkhan_plague_ogre_weapon_strength	Weapon strength: %+n% for Plague Ogre units
+effects_description_vco_grn_gro_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_hef_elt_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_grom_chariot_weapon_strength	Weapon Strength: %+n% for Chariots and Pump Wagon units
+effects_description_vco_grom_chariot_charge_bonus	Charge bonus: %+n for Chariot and Pump Wagon units
+effects_description_vco_lzd_teh_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_tehenhauin_red_crest_buff	Armour-piercing weapon damage: %+n for Red Crested Skink units
+effects_description_vco_tehenhauin_sotek_buff	Ward save: %n% for Bastiladon (Ark of Sotek) units
+effects_description_vco_effect_army_ability_soteks_wrath	Army ability: "Sotek's Wrath"
+effects_description_vco_effect_army_ability_crimson_crusade	Army ability: "Crimson Crusaders"
+effects_description_vco_effect_ability_writhing_swarm	Ability: "Writhing Swarm"
+effects_description_vco_effect_ability_cleansing_blast	Ability: "Cleansing Blast"
+effects_description_vco_effect_ability_solar_bolt	Ability: "Solar Bolt"
+effects_description_vco_skv_iki_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_skv_iki_qb_dummy	The Battle of La Maisontaal quest battle will begin!
+effects_description_vco_skv_iki_wlc_missile_strength	Missile strength: %+n% for Warp Lightning Cannon units
+effects_description_vco_skv_iki_wlc_reload_time_reduction	Reload time reduction: %+n% for Warp Lightning Cannon units
+effects_description_vco_skv_iki_wlc_range	Range: %+n% for Warp Lightning Cannon units
+effects_description_vco_skv_iki_parasite_engine_dummy	Grants the [[col:yellow]]Parasite Engine[[/col]] follower to your faction
+effects_description_vco_effect_ability_black_arc	Ability: "The Black Arc"
+effects_description_vco_effect_ability_death_beam	Ability: "Death Beam"
+effects_description_vco_skv_skrolk_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_skrolk_plague_all_physical_resistance	Physical resistance: %n% for Plague Monks, Plague Monk Censer Bearers, Plagueclaw Catapult and Plague Priest units
+effects_description_vco_skrolk_plague_all_armour_piercing	Armour-piercing weapon damage: %+n% for Plague Monks, Plague Monk Censer Bearers, Plagueclaw Catapult and Plague Priest units
+effects_description_vco_effect_ability_miasmic_aura	Passive ability: "Miasmic Aura" for Lord Skrolk
+effects_description_vco_skrolk_plague_spells_targeting_range	Targeting range: %+n% for Lore of Plague spells
+effects_description_vco_skrolk_plague_spells_cooldown	Cooldown: %+n% to Lore of Plague spells
+effects_description_vco_skrolk_plague_spells_magic_cost	Winds of Magic cost: %+n% for Lore of Plague spells
+effects_description_vco_effect_ability_eldritch_plague	Ability: "Eldritch Plague"
+effects_description_vco_effect_ability_eldritch_summoning	Ability: "Eldritch Summoning"
+effects_description_vco_grn_gri_dummy_1	The Bull’s Last Charge quest battle will begin!
+effects_description_vco_grn_gri_dummy_2	Three Legendary Missions become available
+effects_description_vco_grn_gri_vassal_dummy	All Ogre Kingdoms factions will be forcibly vassalised
+effects_description_vco_grn_gri_immune_kislev_attrition	Immune to The Motherland attrition
+effects_description_vco_greasus_ironguts_weapon_strength	Weapon strength: %+n% for Ironguts units
+effects_description_vco_greasus_ironguts_physical_resistance	Physical resistance: %+n% for Ironguts units
+effects_description_vco_greasus_ironguts_darkforged_blades	Passive ability: "Darkforged Blades" for Ironguts units
+effects_description_vco_greasus_effect_ability_hell_on_wheels	Ability: "Hell on Wheels"
+effects_description_vco_effect_ogr_skr_qb_dummy	The Into the Maelstrom quest battle will begin!
+effects_description_vco_ogr_skr_butcher_upkeep	Upkeep: %+n% for Butchers
+effects_description_vco_ogr_skr_lore_great_maw_cost	Winds of Magic cost: %+n% for Lore of the Great Maw spells
+effects_description_vco_ogr_skr_lore_great_maw_cooldown	Cooldown: %+n% to Lore of the Great Maw spells
+effects_description_vco_ogr_skr_custom_ability_hungry_tide	Ability: "Hungry Tide"
+effects_description_vco_ogr_skr_custom_ability_gnoblar_bloodthirsty	Passive ability: "Bloodfrenzy" for Gnoblar units
+effects_description_vco_ogr_skr_custom_ability_spiked_carapace	Passive ability: "Spiked Carapace" for Gorger units
+effects_description_vco_lzd_nak_qb_dummy	The Battle for Itza quest battle will begin!
+effects_description_vco_effect_dwf_mal_qb_dummy	The Dance of Death and Decay quest battle will begin!
+effects_description_vco_effect_emp_els_qb_dummy	The Siege of Nuln quest battle will begin!
+effects_description_vco_khazrak_warhound_weapon_strength	Weapon strength: %+n% for Chaos Warhound units
+effects_description_vco_khazrak_warhound_leadership	Leadership: %+n for Chaos Warhound units
+effects_description_vco_khazrak_warhound_charge_bonus	Charge bonus: %+n for Chaos Warhound units
+effects_description_vco_khazrak_centigor_ward_save	Ward Save: %+n% for Centigor units
+effects_description_vco_khazrak_centigor_unit_mass	Unit mass: %+n% for Centigor units
+effects_description_vco_khazrak_centigor_murderous_charge	Passive ability: "Murderous Charge" for Centigor units
+effects_description_vco_unlock_frostmaw_dummy	Unlocks Regiment of Renown: Frostmaw
+effects_description_vco_bst_kha_dilemma_hashut_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_effect_diplomatic_relations_khazrak_forces_of_chaos	Diplomatic relations: %+n with Warriors of Chaos, Daemons of Chaos and Norsca
+effects_description_vco_khazrak_shamans_hashut_unlock	Unlocks the Lore of Hashut for all Bray-Shamans
+effects_description_vco_khazrak_taurus_unlock	Unlocks new units: Great Tauruses and Bale Tauruses
+effects_description_vco_khazrak_apocalyptic_charge_unlock	Ability: "Apocalyptic Charge"
+effects_description_vco_khazrak_inert_jewel_dummy	Perhaps there is a way to empower it?
+effects_description_vco_khazrak_glamorous_jewel_dummy	Ability: "Alluring Glamour"
+effects_description_vco_emp_mid_qb_dummy	The Death in the Drakwald quest battle will begin!
+effects_description_vco_emp_mid_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_todbringer_unlock_ghost_striders_dummy	Unlocks new unit: Ghost Striders
+effects_description_vco_emp_mid_laurelorn_dummy	The fate of the forest will be decided!
+effects_description_vco_wurrzag_mask_heavens_unbreakable	Unbreakable for Feral Wyverns, Arachnarok Spiders, Lava Arachnarok Spiders, Squig Herds, Spider Hatchlings and Feral Hydrae
+effects_description_vco_grn_wur_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_wurrzag_savage_frenzy	Passive ability: "Frenzy" for Savage Orc units
+effects_description_vco_wurrzag_savage_physical_resistance	Physical resistance: %n% for Savage Orc units
+effects_description_vco_wurrzag_savage_speed	Speed: %+n% for Savage Orc units
+effects_description_vco_wurrzag_spell_cooldown	Winds of Magic cost: %+n% for Big Waaagh! spells
+effects_description_vco_wurrzag_spell_cost	Winds of Magic cost: %+n% for Big Waaagh! and Little Waaagh! spells
+effects_description_vco_grn_aza_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_effect_enable_attrition_supernatural_blizzard	Causes attrition to enemy armies within your territory
+effects_description_vco_effect_enable_attrition_arcane_firestorms	Causes attrition to enemy armies within your territory
+effects_description_vco_effect_enable_attrition_railgun_bombardment	Causes attrition to enemy armies within your territory
+effects_description_vco_effect_enable_attrition_azhags_undead	Causes attrition to enemy armies within your territory
+effects_description_vco_effect_ability_azhags_raise_dead	Ability: "Raise Dead"
+effects_description_vco_spell_targeting_range_enemy	Targeting range: %+n% for all enemy spellcasters
+effects_description_vco_spell_cooldown_enemy	Cooldown: %+n% for all enemy spellcasters
+effects_description_vco_effect_enable_guardian_shield	Ability: "Guardian Shield"
+effects_description_vco_effect_maneaters_unit_mass	Unit mass: %+n% for Maneater units
+effects_description_vco_effect_maneaters_liquid_fortification	Passive ability: "Liquid Fortification" for Maneater units
+effects_description_vco_effect_maneaters_weapon_strength	Weapon strength: %+n% for Maneater units
+effects_description_vco_effect_golgfag_contract_enemy_loot	Income from post-battle loot %+n% when fighting against a Contract enemy
+effects_description_vco_effect_golgfag_contract_dummy	Golgfag will be offered his most lucrative contract yet!
+effects_description_vco_effect_golgfag_campaign_movement	Campaign movement range: %+n% when in foreign territory
+effects_description_vco_ability_golgfag_imperial_raiment	Passive ability: "Emperor's Blessing"
+effects_description_vco_amanar_storms_dummy	Passive ability: "Amanar's Storm" \n(when at sea)
+effects_description_vco_passive_ability_azhag_bane_dead	Passive ability: "Bane of the Dead"
+effects_description_vco_summon_amanar_dummy_text_1	Amanar will raze this settlement upon building completion
+effects_description_vco_summon_amanar_dummy_text_2	The Pirate Cove will be destroyed upon building completion
+effects_description_vco_wh2_main_effect_force_stat_weapon_strength_at_sea	Weapon strength: %+n% when fighting at sea
+effects_description_vco_fay_qb_dummy	The Battle of Elfincourt quest battle will begin!
+effects_description_vco_fay_incident_dummy	The crazed king's fate will be decided!
+effects_description_vco_effect_recruit_rank_damsels_prophetesses	Recruit rank: %+n for Damsels and Prophetesses
+effects_description_vco_effect_spell_cooldown_damsels_prophetesses	Cooldown: %+n% for spells cast by Damsels and Prophetesses
+effects_description_vco_effect_spell_range_damsels_prophetesses	Targeting range: %+n% for spells cast by Damsels and Prophetesses
+effects_description_vco_effect_ability_fay_enchantress_lost_sons	Ability: "The Lost Sons"
+effects_description_vco_effect_ability_fay_enchantress_spiteful_glance	Ability: "Spiteful Glance"
+effects_description_vco_effect_ability_fay_enchantress_doom_dol	Ability: "Doom of Dol"
+effects_description_vco_effect_ability_fay_enchantress_iridescent_concoction	Ability: "Iridescent Concoction"
+effects_description_vco_effect_ability_fay_enchantress_passive_blondel	Passive ability: "Blondel's Blades" for Grail Knights and Grail Guardians
+effects_description_vco_effect_ability_fay_enchantress_passive_chalons	Passive ability: "Censers of Châlons" for Peasant Bowmen
+effects_description_vco_effect_ability_ostankya_wild_things_frenzy	Passive ability: "Frenzy" for Things in the Woods, Incarnate Elemental of Beasts and Forest Animal units
+effects_description_vco_brt_bergerac_bowmen_range	Range: %+n% for Peasant Bowmen
+effects_description_vco_brt_bergerac_bowmen_strength	Missile strength: %+n% for Peasant Bowmen
+effects_description_vco_louen_qb_dummy	The Red Dawn quest battle will begin!
+effects_description_vco_louen_incident_dummy	The fate of Bretonnia will be decided!
+effects_description_vco_louen_effect_knights_recruit_rank	Recruit rank: %+n for Knights Errant, Knights of the Realm, Grail Knights, Questing Knights and Grail Guardian units
+effects_description_vco_louen_effect_knights_recruit_time	Global and Local Recruitment duration: %+n turn for Knights Errant, Knights of the Realm, Grail Knights, Questing Knights and Grail Guardian units
+effects_description_vco_louen_effect_knights_charge_bonus	Charge bonus: %+n for Knights Errant, Knights of the Realm, Grail Knights, Questing Knights and Grail Guardian units
+effects_description_vco_louen_effect_knights_glorious_charge	{{tr:effects_description_wh3_dlc26_effect_attribute_enable_glorious_charge}} for Knights Errant, Knights of the Realm, Grail Knights, Questing Knights and Grail Guardian units
+effects_description_vco_vmp_red_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_effect_duration_lord_of_souls	Effect duration: %+n% for spells
+effects_description_vco_effect_red_duke_knights_charge_bonus	Charge bonus: %+n for Hexwraiths, Black Knights and Blood Knights
+effects_description_vco_effect_red_duke_knights_murderous_charge	Passive ability: "Murderous Charge" for Hexwraiths, Black Knights and Blood Knights
+effects_description_vco_effect_red_duke_knights_recruit_rank	Recruit rank: %+n for Hexwraiths, Black Knights and Blood Knights
+effects_description_vco_effect_red_duke_knights_recruitment_cost	Recruitment and Raise Dead cost: %+n% for Hexwraiths, Black Knights and Blood Knights
+effects_description_vco_vmp_red_custom_ability_soulstorm	Ability: "Soulstorm"
+effects_description_vco_vmp_red_custom_ability_bloody_grail_active	Ability: "The Bloody Grail"
+effects_description_vco_vmp_red_custom_ability_bloody_grail_passive	Passive ability: "Guardian of the Grail"
+effects_description_vco_passive_effect_seeing_red	Passive ability: "Weirdling Warpaint" for Savage Orc units
+effects_description_vco_morghur_qb_dummy	The Last Stand of the Asrai quest battle will begin!
+effects_description_vco_ability_morghur_rending_roots	Ability: "Rending Roots"
+effects_description_vco_ability_morghur_worldshard	Ability: "Worldshard"
+effects_description_vco_ability_morghur_blood_wine	Ability: "Blood Wine"
+effects_description_vco_morghur_monsters_charge_bonus	Charge bonus: %+n for Chaos Spawn, Jabberslythe, Ghorgon, Cygor, Giant, Cockatrice and Incarnate Elemental of Beasts units
+effects_description_vco_passive_ability_morghur_gavespawn	Attribute: Gavespawn for Ungor, Gor and Bestigor units
+effects_description_vco_army_ability_morghur_maelstrom_madness	Army ability: "Maelstrom of Madness"
+effects_description_vco_wef_orion_qb_dummy	The Battle of the Black Pit quest battle will begin!
+effects_description_vco_wef_orion_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_forest_battle_weapon_strength	Weapon strength: %+n% during forest battles
+effects_description_vco_effect_ability_oxyotl_summon	Ability: "Summon Oxyotl"
+effects_description_vco_effect_orion_range_missile_units	Range: %+n% for all Missile units
+effects_description_vco_effect_orion_reload_missile_units	Reload time reduction: %+n% for all Missile units
+effects_description_vco_victory_payload_wef_ori_2_qb_incident	Constant Drachenfels will face the king's justice!
+effects_description_vco_wef_twi_zoat_physical_resistance	Physical resistance: %+n% for Zoats units
+effects_description_vco_wef_twi_custom_ability_lotus_bloom_draught	Ability: "Lotus Bloom Draught"
+effects_description_vco_wef_twi_passive_daiths_mastercrafted_weapons	Passive ability: "Mastercrafted Weapons" for Elven units
+effects_description_vco_ward_save_against_foc	Ward save: %n% when fighting against the Forces of Chaos
+effects_description_vco_weapon_strength_against_foc	Weapon strength: %n% when fighting against the Forces of Chaos
+effects_description_vco_durthu_forest_spirits_weapon_strength	Weapon strength: %+n% for Forest Spirit units
+effects_description_vco_durthu_avelorn_forest_spirits_dummy	Durthu can now build Sacred Groves throughout Ulthuan
+effects_description_vco_effect_ability_beast_keeper_summon_ice_bears	Ability: "Summon Ice Bears"
+effects_description_vco_effect_ability_beast_keeper_summon_wolves	Ability: "Summon Great Wolves"
+effects_description_vco_effect_ability_beast_keeper_summon_hawks	Ability: "Summon Giant Hawks"
+effects_description_vco_victory_payload_wef_dry_3_dilemma	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_weapon_strength_against_men	Weapon strength: %n% when fighting against men
+effects_description_vco_drycha_perfect_vigour_wild_things	Attribute: Perfect Vigour for Cave Bats, Feral Manticore, Giant Spiders, Great Hawks, Giant Wolves and Feral Bears units
+effects_description_vco_drycha_unbreakable_elves	Attribute: Unbreakable for Elven units
+effects_description_vco_drycha_elves_weapon_strength	Weapon strength: %+n% for Elven units
+effects_description_vco_drycha_elves_recruitment_reduction	Recruitment cost: %+n% for Elven units
+effects_description_vco_drycha_forest_spirits_speed	Speed: %+n% for Forest Spirit units
+effects_description_vco_drycha_forest_spirits_recruitment_reduction	Recruitment cost: %+n% for all Forest Spirit units
+effects_description_vco_passive_ability_dragonscale	Passive ability: "Dragonscale"
+effects_description_vco_passive_ability_final_charge	Passive ability: "Final Charge" for Elven units
+effects_description_vco_passive_ability_bloodthirsty	Passive ability: "Bloodthirsty" for all Forest Spirit units
+effects_description_vco_drycha_treekins_physical_resistance	Physical resistance: %+n% for Treekin units
+effects_description_vco_drycha_waydancers_weapon_strength	Weapon strength: %+n% for Wardancer and Bladesinger units
+effects_description_vco_wychwethyl_orc_drums	Passive ability: "Wychwethyl's Drum"
+effects_description_vco_disable_agent_action_daemonsmith_sorcerer_hashuts_blood	Cannot use the Blood of Hashut
+effects_description_vco_wh3_main_army_abilities_coastal_barrage_enable	Army ability: "Artillery Barrage"
+effects_description_vco_def_lokhir_game_reavers_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_sla_mas_daemonettes_weapon_strength	Weapon strength: %+n% for Daemonettes of Slaanesh and Exalted Daemonettes of Slaanesh units
+effects_description_vco_passive_ability_primal_rage_generic	Passive ability: "Primal Rage"
+effects_description_vco_allegiance_points_mod_beastmen	Allegiance points gained %+n% for alliances and vassalage with Beastmen
+effects_description_vco_passive_ability_nkari_soul_harvest	Passive ability: "Soul Harvest"
+effects_description_vco_passive_ability_nkari_shadow_walker	Passive ability: "Shadow Walker"
+effects_description_vco_passive_ability_nkari_vortex_siphon	Passive ability: "Vortex Siphon"
+effects_description_vco_wulfrik_summoned_dilemma_dummy	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_wulfrik_ability_irresistible_challenge	Ability: "Irresistible Challenge"
+effects_description_vco_force_stat_missile_strength_at_sea	Missile strength: %+n% when fighting at sea
+effects_description_vco_physical_resistance_at_sea	Physical resistance: %n% when fighting at sea
+effects_description_vco_campaign_movement_at_sea	Campaign movement range: %+n% when at sea
+effects_description_vco_wulfrik_ability_wind_blast	Ability: "Wind Blast"
+effects_description_vco_wulfrik_harpoon_bonus	Bonus vs Large: +%n when fighting at sea
+effects_description_vco_preyton_upkeep	Upkeep %+n% for Preyton units
+effects_description_vco_masque_slaangor_charge_bonus	Charge bonus: %+n for Slaangor units
+effects_description_vco_masque_beasts_bonus_infantry	Bonus vs Infantry: %+n for Chaos Furies, Spawn of Slaanesh, Fiends of Slaanesh, Preyton and Slaangor units
+effects_description_vco_effect_diplomatic_relations_forces_of_chaos	Diplomatic relations: %+n with the Forces of Chaos
+effects_description_vco_effect_attribute_perfect_vigour_vs_order_factions	Attribute: Perfect Vigour when fighting against the Forces of Order
+effects_description_vco_effect_attribute_unbreakable_vs_order_factions	Attribute: Unbreakable when fighting against the Forces of Order
+effects_description_vco_passive_ability_wrathful_aura	Passive ability: "Wrathful Aura"
+effects_description_vco_effect_flaming_attacks_huntsmen_archers	Enables flaming attacks for all Huntsmen and Archer units
+effects_description_wh3_dlc24_effect_attribute_enable_executor	Attribute: Executioner
+effects_description_vco_passive_ability_abyssal_cloak	Passive ability: "Abyssal Cloak" for Black Ark Corsairs units
+effects_description_vco_lokhir_ability_summon_merwyrm	Ability: "Rouse the Deep"
+effects_description_vco_aislin_sea_caves_dummy	Aislinn will learn the secrets of the sea caves
+effects_description_vco_aislin_amanar_dummy	Mission Unlocked: "Rouse Amanar"
+effects_description_vco_elven_trade_outposts_modifier	Elven Trade provided by Sea Patrol Outposts: %+n%
+effects_description_vco_aislin_amanar_1_dummy	Amanar will prey upon interloping fleets and occupied port settlements in Ulthuan
+effects_description_vco_main_effect_ability_cooldown_lore_of_shadows	Cooldown: %+n% to Lore of Shadows spells
+effects_description_vco_tides_of_torment_qb_dummy	The Tides of Torment quest battle will begin!
+effects_description_vco_pr_treeman_sap	Treeman Sap: +10 per turn
+effects_description_vco_pr_draconic_blood	Draconic Blood: +10 per turn
+effects_description_vco_pr_bone_marrow	Bone Marrow: +10 per turn
+effects_description_vco_pr_molten_flesh	Molten Flesh: +10 per turn
+effects_description_vco_sla_dec_custom_ability_elixir_of_excess	Ability: "Elixir of Excess"
+effects_description_vco_nor_sayl_dr_dummy_1	Sayl will perform the Rite of the Faithless
+effects_description_vco_nor_sayl_dr_dummy_2	Four Legendary Missions will become available
+effects_description_vco_effect_force_stat_barrier_against_chaos	Barrier hit points: %n when fighting against the Forces of Chaos
+effects_description_vco_ocd_character_stat_enable_flaming_attacks	Enables flaming attacks
+effects_description_vco_ocd_enemy_fire_resistance	Weakness to Fire Damage: +20%%
+effects_description_vco_sayls_observatory_dummy	Gain complete visibility over Cathay
+effects_description_vco_weapon_strength_against_foc1	Weapon strength: %n% when fighting against armies that spread corruption
+effects_description_vco_effect_enable_attrition_durthu_spite_swarms	Enables Spite Swarms [[img:icon_attrition]][[/img]]attrition (enemy armies in region)
+effects_description_vco_effect_enable_attrition_miao_lingering_storms	Miao Ying will unleash powerful storms when sacking or razing regions
+effects_description_vco_effect_durthu_lingering_bonus_dummy	Durthu will leave lingering Spite Swarms at regions he visits (when in own territory)
+effects_description_vco_effect_miao_lingering_bonus_dummy	Miao Ying will bring nourishing rains to regions she visits (when in own territory)
+effects_description_vco_wh3_main_army_abilities_ishas_rain	Army ability: "Isha's Rain"
+effects_description_vco_effect_force_stat_armour_forest_spirits	Armour: %+n for Forest Spirit units
+effects_description_vco_effect_force_stat_melee_attack_forest_spirits	Melee attack: %+n for Forest Spirit units
+effects_description_vco_alarielle_elf_buffs_range	Range: %+n% for all Elf units
+effects_description_vco_alarielle_elf_buffs_reload	Reload time reduction: %+n% for all Elf units
+effects_description_vco_alarielle_elf_buffs_charge	Charge bonus: %+n% for all Elf units
+effects_description_vco_alarielle_elf_buffs_mass	Unit mass: %+n% for all Elf units
+effects_description_vco_alarielle_elf_buffs_speed	Speed: %+n% for all Elf units
+effects_description_vco_alarielle_elf_buffs_melee_defence	Melee defence: %+n for all Elf units
+effects_description_vco_alarielle_elf_buffs_armour	Armour: %+n for all Elf units
+effects_description_vco_alarielle_elf_buffs_physical_resistance	Physical resistance: %n% for all Elf units
+effects_description_vco_alarielle_elf_buffs_vigour_loss	Vigour loss reduction: %+n% for all Elf units
+effects_description_vco_awakened_forest_attrition_ulthuan_dummy	Enables Awakened Forest [[img:icon_attrition]][[/img]]attrition for all regions belonging to you
+effects_description_vco_effect_trees_deathblow	Passive ability: "Deathblow" for Dryads, Tree Kin and Treeman units
+effects_description_vco_effect_recruit_rank_wef_elves	Recruit rank: %+n for all Elf units
+effects_description_vco_effect_charge_bonus_elves	Charge bonus: %+n% for all Elf units
+effects_description_vco_pr_warpstone	Warpstone: +10 per turn
+effects_description_vco_pr_warpstone_20	Warpstone: +20 per turn
+effects_description_vco_effect_ability_yrellian_summon_symiel	Ability: "Summon Symiel"
+effects_description_vco_effect_ability_yrellian_summon_aragnir	Ability: "Summon Aragnir"
+effects_description_vco_aranessa_ability_mallet_strike	Ability: "Mallet Strike"
+effects_description_vco_victory_payload_cst_ara_dummy_1	A dilemma will offer a choice between powerful rewards!
+effects_description_vco_victory_payload_cst_ara_dummy_2	The fate of King Ulfric Grondal will be decided!
+effects_description_vco_aranessa_ability_summon_oceanids	Ability: "The Seafather's Call"
+effects_description_vco_passive_ability_eternal_servitude	Passive ability: "Eternal Servitude" for all Living units
+effects_description_vco_passive_ability_eternal_servitude_hidden	Hidden effect that gives the Ogres Animated Hulk instead
+effects_description_vco_effect_aranessa_living_casualty_replenishment	Casualty replenishment rate: %+n% for all Living units
+effects_description_vco_effect_aranessa_living_charge_bonus	Charge bonus: %+n for all Living units
+effects_description_vco_effect_aranessa_living_physical_resistance	Physical resistance: %n% for all Living units
+effects_description_vco_effect_aranessa_living_speed	Speed: %+n% for all Living units
+effects_description_vco_effect_aranessa_living_weapon_strength	Weapon strength: %+n% for all Living units
+effects_description_vco_aranessa_ogre_upkeep	Upkeep: %+n% for all Ogre units
+effects_description_vco_aranessa_ogre_weapon_strength	Weapon strength: %+n% for all Ogre units
+effects_description_vco_effect_enable_attrition_aranessa_stromfels_storms	Aranessa will unleash powerful storms when sacking or razing regions
+effects_description_vco_ability_ga_conjure_spirits	Ability: "Conjure Spirits"
+effects_description_vco_ability_ga_sigmars_wrath	Army ability: "Sigmar’s Wrath"
+effects_description_vco_ability_ga_iron_will	Passive ability: "Iron Will" for all Living units
+effects_description_vco_ability_ga_thunderous_barrage	Army ability: "Thunderous Barrage"
+effects_description_vco_ability_ga_deploy_gyrocopters	Ability: "Deploy Gyrocopter Squadron"
+effects_description_vco_active_ability_celestial_alignment	Ability: "Celestial Alignment"
+effects_description_vco_bhashiva_tiger_warrior_upkeep	Upkeep: %+n% for all Tiger Warrior units
+effects_description_vco_bhashiva_tiger_warrior_recruit_rank	Recruit rank: %+n for all Tiger Warrior units
+effects_description_vco_bhashiva_md_when_in_own_territory	Melee defence: %+n when in own territory
+effects_description_vco_victory_payload_cst_noc_dummy_1	Count Noctilus will rewrite history!
+effects_description_vco_effect_noctilus_depth_guard_ward_save	Ward save: %n% for Depth Guard units
+effects_description_vco_effect_noctilus_depth_guard_perfect_vigour	Attribute: Perfect Vigour for Depth Guard units
+effects_description_vco_effect_noctilus_depth_guard_recruit_rank	Recruit rank: %+n for Depth Guard units
+effects_description_vco_passive_ability_restless_timbers	Passive ability: "Dread Awakening" for Necrofex Colossus units
+effects_description_vco_ability_swordfysh_blessing_manann	Ability: "Manann's Luck"
+effects_description_vco_active_ability_skabrus_warp_lightning_blast	Ability: "Warp Lightning Blast"
+effects_description_vco_summon_ability_skabrus_verminous_boarding_action	Ability: "Verminous Boarding Action"
+effects_description_vco_passive_ability_skabrus_warpstone_bell	Passive ability: "Warpstone Bell"
+effects_description_vco_active_ability_zandri_light_ptra	Ability: "Light of Ptra"
+effects_description_vco_summon_ability_zandri_march_ushabti	Ability: "March of the Ushabti"
+effects_description_vco_active_ability_zandri_skull_barrage	Ability: "Screaming Skull Barrage"
+effects_description_vco_active_ability_vangheist_revenge	Bound spell: "Vangheist's Revenge"
+effects_description_vco_passive_ability_bhashiva_bloodsteel_armour	Passive ability: "Kamau’s Wrath"
+effects_description_vco_passive_ability_vangheist_shadewraiths_curse	Passive ability: "The Shadewraith’s Curse"
+effects_description_vco_campaign_movement_range_at_sea_enemy	Campaign movement range: %+n% whilst at sea
+effects_description_vco_active_ability_black_kraken_barrage	Ability: "Missile Barrage"
+effects_description_vco_army_ability_vortic_blast	Army ability: "Vortical Blast"
+effects_description_vco_active_ability_corpse_king_dolorous_blade	Ability: "Dolorous Blade"
+effects_description_vco_passive_ability_sigmar_red_thirst	Passive ability: "The Red Thirst"
+effects_description_vco_passive_effect_frenzy_at_sea	Passive ability: "Frenzy" when fighting at sea
+effects_description_vco_passive_ability_touch_abyss	Passive ability: "Touch of the Abyss"
+effects_description_vco_active_ability_edge_madness	Ability: "Edge of Madness"
+effects_description_vco_missile_resistance_at_sea	Missile resistance: %n% when fighting at sea
+effects_description_vco_force_stat_ammunition_at_sea	Ammunition: %+n% when fighting at sea
+effects_description_vco_armour_piercing_damage_at_sea	Armour-piercing missile damage: %+n when fighting at sea
+effects_description_vco_dummy_text_cst_cyl_2_undersea_encounter	Things are about to get interesting...
+effects_description_vco_main_effect_ability_cooldown_lore_of_deep	Cooldown: %+n% to Lore of the Deep spells
+effects_description_vco_cylostra_ethereal_charge_bonus	Charge bonus: %+n for Ethereal units
+effects_description_vco_bound_spell_deep_krakens_pull	Bound spell: "Kraken's Pull"
+effects_description_vco_cymbals_hungry_dummy	Cymbals hungers – feed him more souls!
+effects_description_vco_passive_ability_cymbals_clashing	Passive ability: "Ceaseless Cacophony"

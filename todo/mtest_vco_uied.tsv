@@ -1,0 +1,8 @@
+key	status	english	old_english	old_italian	italian
+ui_text_replacements_localised_text_seduce_units_button_txt_wh2_dlc11_sc_cst_vampire_coast	new	Possess Units			
+ui_text_replacements_localised_text_promise_of_perfection_unit_count_wh2_dlc11_sc_cst_vampire_coast	new	Number of units that can be possessed			
+ui_text_replacements_localised_text_promise_of_perfection_unit_limit_wh2_dlc11_sc_cst_vampire_coast	new	[[col:red]]\nCannot possess this many units.[[/col]]			
+ui_text_replacements_localised_text_promise_of_perfection_cannot_afford_wh2_dlc11_sc_cst_vampire_coast	new	[[col:red]]\nInsufficient funds to possess selected units.[[/col]]			
+ui_text_replacements_localised_text_promise_of_perfection_gold_limit_wh2_dlc11_sc_cst_vampire_coast	new	[[col:red]]\nCannot currently afford to possess selected units.[[/col]]			
+ui_text_replacements_localised_text_promise_of_perfection_tooltip_wh2_dlc11_sc_cst_vampire_coast	new	Left-click to possess selected units. They will join your army for the duration of the battle. If they and the original army survive, they will be returned to them after the battle.||Any {{tr:icon_money}}{{tr:treasury}} spent will be refunded should you retreat from this battle.			
+ui_text_replacements_localised_text_seduce_unit_cost_label_tooltip_wh2_dlc11_sc_cst_vampire_coast	new	Amount of {{tr:icon_money}}{{tr:treasury}} available to possess units\n(current {{tr:icon_treasury}}Total {{tr:treasury}}: %d)			
